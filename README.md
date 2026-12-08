@@ -1,5 +1,7 @@
 # Rainbow hexagons in balanced 6-colourings
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24987537.svg)](https://doi.org/10.5281/zenodo.24987537)
+
 Colour the edges of a complete graph with six colours so that every vertex meets the same number of edges
 of each colour. Must some 6-cycle have six different colours? Erdős and Tuza asked this in 1993 and
 suspected the answer was no. This repository proves that the answer is yes for all large graphs, and
@@ -133,7 +135,7 @@ can rebuild, or on the proofs in the paper together with the certificates, which
 
 ## Citing
 
-Samson Fraser, *Every balanced 6-colouring of a large complete graph contains a rainbow hexagon*, 2026
-(arXiv identifier to be added).
+Samson Fraser, *Every balanced 6-colouring of a large complete graph contains a rainbow hexagon*, 2026.
+Zenodo. [https://doi.org/10.5281/zenodo.24987537](https://doi.org/10.5281/zenodo.24987537)
 
 Code is under the MIT licence, and the paper text is under CC BY 4.0 (see `LICENSE`).
