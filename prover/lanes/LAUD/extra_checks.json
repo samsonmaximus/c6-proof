@@ -1,0 +1,56 @@
+{
+ "referee_queue_todo3": {
+  "unrefereed_certified_batches": 149,
+  "queue_entries": 149,
+  "unrefereed_not_in_queue": [],
+  "queue_not_unrefereed": [],
+  "md5_differs": []
+ },
+ "pc_records": {
+  "records": 133,
+  "certified": 133,
+  "missing_in_lane_file": [],
+  "md5_or_header_differs": []
+ },
+ "engine_verdicts_live": {
+  "feasible_depth1_some_run": 910,
+  "feasible_depth1_inside_certified_depth1_cube_MUST_BE_0": 0,
+  "feasible_depth1_inside_certified_depth2_cube": 477,
+  "marked_covered_by_the_driver_but_in_no_certified_depth1_cube": 0,
+  "outside_certified_cubes__feasible_depth1": 433,
+  "outside_certified_cubes__unknown_only": [
+   47637
+  ],
+  "outside_certified_cubes__never_processed": 0,
+  "depth2_feasible_inside_certified_depth2_cube": {
+   "s6": [
+    2889,
+    2998
+   ]
+  }
+ },
+ "sample200": {
+  "not_in_class_list": 0,
+  "distinct_classes": 200,
+  "outside_certified_cubes": {
+   "0": 47637,
+   "5": 0,
+   "8": 10,
+   "21": 11,
+   "23": 3,
+   "30": 47638,
+   "38": 5405,
+   "39": 55976,
+   "42": 47645,
+   "55": 79,
+   "57": 417
+  },
+  "lead_note_mapping_ok": true
+ },
+ "s7_0_89_equal_s6_0_89": true,
+ "only_unrefereed_cubes": {
+  "classes": 5681,
+  "with_a_certified_depth1_cube": 5504,
+  "depth2_cubes_only": 177
+ }
+}

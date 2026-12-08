@@ -1,0 +1,6 @@
+{"cls": 47647, "region": "{1,4}", "m_le": null, "runs": [["full", false, 318.2, "SING: [] C1 cand 157 runs 70 unknown 4 budget_hit True 316.0"]], "closed": false}
+{"cls": 8494, "region": "{1,2}", "m_le": "2/5", "runs": [["diag", false, 103.8, "OSING: [] C1 cand 84 runs 14 unknown 4 budget_hit True 102.1"], ["full", false, 302.6, "SING: [] C1 cand 354 runs 22 unknown 3 budget_hit True 300.5"]], "closed": false}
+{"cls": 8494, "region": "{2,4}", "m_le": "2/5", "runs": [["diag", true, 58.1, "1.json')] C1 cand 84 runs 22 unknown 1 budget_hit False 56.7"]], "closed": true}
+{"cls": 47650, "region": "{0,5}", "m_le": null, "runs": [["full", false, 507.1, "OSING: [] C1 cand 164 runs 0 unknown 0 budget_hit True 505.7"]], "closed": false}
+{"cls": 5104, "region": "{1,5}", "m_le": "3/5", "runs": [["diag", false, 99.2, "LOSING: [] C1 cand 6 runs 12 unknown 4 budget_hit False 97.6"], ["full", false, 331.3, "LOSING: [] C1 cand 18 runs 0 unknown 0 budget_hit True 329.5"]], "closed": false}
+{"cls": 5104, "region": "{2,5}", "m_le": "3/5", "runs": [["diag", false, 62.9, "LOSING: [] C1 cand 6 runs 12 unknown 2 budget_hit False 61.7"], ["full", false, 276.6, "OSING: [] C1 cand 6 runs 12 unknown 2 budget_hit False 275.0"]], "closed": false}

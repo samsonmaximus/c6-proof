@@ -1,0 +1,20 @@
+ℹ [18370/18428] Built Erdos811.Cert.CoverSingles.C8493 (9.7s)
+ℹ [18371/18428] Built Erdos811.Cert.CoverSingles.C47639 (10s)
+ℹ [18376/18432] Built Erdos811.Cert.CoverSingles.C47651 (4.9s)
+ℹ [18378/18434] Built Erdos811.Cert.CoverSingles.C5103 (15s)
+ℹ [18384/18436] Built Erdos811.Cert.CoverSingles.C47640 (11s)
+ℹ [18387/18438] Built Erdos811.Cert.CoverSingles.C2 (2.5s)
+ℹ [18394/18440] Built Erdos811.Cert.CoverSingles.C3 (2.8s)
+ℹ [18397/18442] Built Erdos811.Cert.CoverSingles.C12 (2.7s)
+ℹ [18402/18444] Built Erdos811.Cover.Test (6.2s)
+ℹ [18408/18450] Built Erdos811.Cert.CoverSingles.C23 (4.5s)
+ℹ [18411/18450] Built Erdos811.Cert.CoverSingles.C47645 (2.8s)
+ℹ [18413/18450] Built Erdos811.Cert.CoverSingles.C47638 (6.5s)
+ℹ [18441/18450] Built Erdos811.Cert.CoverSingles.C49934 (16s)
+ℹ [18443/18450] Built Erdos811.Cert.CoverSingles.C54549 (5.4s)
+ℹ [18445/18450] Built Erdos811.Cert.CoverSingles.C250988 (5.0s)
+TIMEMEM wall 40.43 user 62.78 sys 8.64 maxrss_MB 4084 exit 1
+⚠ [18447/18450] Built Erdos811.Cert.CoverSingles.All (4.3s)
+⚠ [18449/18450] Built Erdos811.Cover.Axioms (4.9s)
+TIMEMEM wall 17.35 user 13.11 sys 4.53 maxrss_MB 4102 exit 0
+TIMEMEM wall 12.67 user 9.15 sys 3.63 maxrss_MB 4029 exit 0

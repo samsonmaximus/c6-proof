@@ -1,0 +1,4 @@
+{"cert": "starlem_12_12345_both_hand_vcol.json", "k": 5, "n": [1, 1, 1, 1, 1], "centre": 0, "result": "UNSAT", "N": 30, "vars": 17531, "clauses": 60683, "sec": 0.7}
+{"cert": "starlem_12_12345_both_hand_vcol.json", "k": 6, "n": [1, 1, 1, 1, 2], "centre": 0, "result": "UNSAT", "N": 36, "vars": 24288, "clauses": 76268, "sec": 1.5}
+{"cert": "starlem_12_12345_both_hand_vcol.json", "k": 7, "n": [1, 1, 1, 1, 3], "centre": 0, "result": "UNSAT", "N": 42, "vars": 32205, "clauses": 94173, "sec": 0.7}
+{"cert": "starlem_12_12345_both_hand_vcol.json", "k": 7, "n": [1, 1, 1, 2, 2], "centre": 0, "result": "UNSAT", "N": 42, "vars": 32205, "clauses": 94173, "sec": 0.8}

@@ -1,0 +1,2 @@
+{"cert": "cert_rgl_0_0.json", "clauses_tested": 27739, "of": 27739}
+{"source": "random balanced words (design RG: the words of a diagonal cell are forced on one row) (design RGL, NEGATIVE CONTROL: conditional words do not cover; false clauses are expected)", "configurations": 60, "clause_evaluations": 1664340, "FALSE": 0, "control_false_without_neg_s": 608150, "control_false_without_guard_G": 0, "control_false_without_pos_s": 202, "skipped_missing_word": 0, "conditional_words": 13317, "control_false_without_trigger": 98583}

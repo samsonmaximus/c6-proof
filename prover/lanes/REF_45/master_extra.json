@@ -1,0 +1,19 @@
+{
+ "ref24_compare": {
+  "m33": {
+   "blocking_equal": true,
+   "extra_S_only_clauses": 20,
+   "extra_all_positive": true
+  },
+  "m6": {
+   "blocking_equal": true,
+   "extra_S_only_clauses": 20,
+   "extra_all_positive": true
+  }
+ },
+ "adm_test": {
+  "supports": 6000,
+  "admissible": 2589,
+  "disagreements": 0
+ }
+}

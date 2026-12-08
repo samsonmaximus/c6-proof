@@ -1,0 +1,12 @@
+random-balanced seed=1 n=13 colour-degree range [2,2] rainbow_C6=2306 (fraction of all 6-cycles 0.02240; uniform random colouring: 0.01543) nearest_split_bad_edges<=21
+random-balanced seed=2 n=13 colour-degree range [2,2] rainbow_C6=2288 (fraction of all 6-cycles 0.02222; uniform random colouring: 0.01543) nearest_split_bad_edges<=21
+random-balanced seed=3 n=13 colour-degree range [2,2] rainbow_C6=2254 (fraction of all 6-cycles 0.02189; uniform random colouring: 0.01543) nearest_split_bad_edges<=21
+random-balanced seed=1 n=25 colour-degree range [4,4] rainbow_C6=205540 (fraction of all 6-cycles 0.01934; uniform random colouring: 0.01543) nearest_split_bad_edges<=94
+random-balanced seed=2 n=25 colour-degree range [4,4] rainbow_C6=205235 (fraction of all 6-cycles 0.01931; uniform random colouring: 0.01543) nearest_split_bad_edges<=98
+random-balanced seed=3 n=25 colour-degree range [4,4] rainbow_C6=205841 (fraction of all 6-cycles 0.01937; uniform random colouring: 0.01543) nearest_split_bad_edges<=104
+random-balanced seed=1 n=37 colour-degree range [6,6] rainbow_C6=2521859 (fraction of all 6-cycles 0.01808; uniform random colouring: 0.01543) nearest_split_bad_edges<=243
+random-balanced seed=2 n=37 colour-degree range [6,6] rainbow_C6=2522104 (fraction of all 6-cycles 0.01808; uniform random colouring: 0.01543) nearest_split_bad_edges<=247
+random-balanced seed=3 n=37 colour-degree range [6,6] rainbow_C6=2517892 (fraction of all 6-cycles 0.01805; uniform random colouring: 0.01543) nearest_split_bad_edges<=245
+random-balanced seed=1 n=49 colour-degree range [8,8] rainbow_C6=14588967 (fraction of all 6-cycles 0.01739; uniform random colouring: 0.01543) nearest_split_bad_edges<=452
+random-balanced seed=2 n=49 colour-degree range [8,8] rainbow_C6=14603721 (fraction of all 6-cycles 0.01741; uniform random colouring: 0.01543) nearest_split_bad_edges<=452
+random-balanced seed=3 n=49 colour-degree range [8,8] rainbow_C6=14598350 (fraction of all 6-cycles 0.01740; uniform random colouring: 0.01543) nearest_split_bad_edges<=462

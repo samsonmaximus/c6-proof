@@ -1,0 +1,326 @@
+c62 frees diag CLOSING: [('c62_frees_C1_z55a3_u01v01_none.json', 'c62_frees_C2_t22c4_z55r5.json')] C1 cand 30 runs 25 unknown 0 budget_hit False 25.1
+c63 frees diag CLOSING: [('c63_frees_C1_z55a3_u01v01_ac.json', 'c63_frees_C2_t22c4_z55r5.json')] C1 cand 30 runs 42 unknown 0 budget_hit False 40.0
+c64 frees diag CLOSING: [('c64_frees_C1_z55a3_u01v01_ac.json', 'c64_frees_C2_t22c4_z55r5.json')] C1 cand 36 runs 30 unknown 0 budget_hit False 28.9
+c79 frees diag CLOSING: [('c79_frees_C1_z55a2_u03v03_ac.json', 'c79_frees_C2_t11c4_z55r5.json')] C1 cand 27 runs 44 unknown 0 budget_hit False 40.7
+c80 frees diag CLOSING: [('c80_frees_C1_z55a3_u01v01_none.json', 'c80_frees_C2_t22c4_z55r5.json')] C1 cand 21 runs 21 unknown 0 budget_hit False 13.4
+c81 frees diag CLOSING: [('c81_frees_C1_z55a3_u01v01_none.json', 'c81_frees_C2_t22c4_z55r5.json')] C1 cand 21 runs 35 unknown 0 budget_hit False 23.6
+c129 frees diag CLOSING: [('c129_frees_C1_z55a3_u01v01_ac.json', 'c129_frees_C2_t22c4_z55r5.json')] C1 cand 21 runs 36 unknown 0 budget_hit False 21.1
+c417 frees diag CLOSING: [] C1 cand 9 runs 10 unknown 0 budget_hit False 16.6
+c10 frees diag CLOSING: [] C1 cand 18 runs 18 unknown 0 budget_hit False 8.4
+c2867 frees diag CLOSING: [] C1 cand 21 runs 42 unknown 0 budget_hit False 19.0
+c5103 frees diag CLOSING: [] C1 cand 6 runs 10 unknown 2 budget_hit True 63.7
+c5104 frees diag CLOSING: [] C1 cand 6 runs 12 unknown 2 budget_hit False 54.2
+c5405 frees diag CLOSING: [] C1 cand 6 runs 10 unknown 1 budget_hit False 27.8
+c8492 frees diag CLOSING: [('c8492_frees_C1_z44a1_u02v02_ac.json', 'c8492_frees_C2_t33c5_z44r4.json')] C1 cand 42 runs 40 unknown 0 budget_hit False 25.3
+c8493 frees diag CLOSING: [] C1 cand 36 runs 72 unknown 2 budget_hit False 78.8
+c8494 frees diag CLOSING: [] C1 cand 36 runs 72 unknown 2 budget_hit False 78.0
+c47638 frees diag CLOSING: [] C1 cand 0 runs 0 unknown 0 budget_hit False 3.4
+c47639 frees diag CLOSING: [] C1 cand 3 runs 4 unknown 0 budget_hit False 5.1
+c47640 frees diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 12.3
+c47645 frees diag CLOSING: [] C1 cand 36 runs 24 unknown 0 budget_hit False 10.3
+c47647 frees diag CLOSING: [] C1 cand 36 runs 72 unknown 0 budget_hit False 28.9
+c47650 frees diag CLOSING: [] C1 cand 36 runs 38 unknown 0 budget_hit False 17.5
+c49934 frees diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 6.2
+c54549 frees diag CLOSING: [] C1 cand 36 runs 42 unknown 0 budget_hit False 16.6
+c55976 frees diag CLOSING: [] C1 cand 36 runs 40 unknown 0 budget_hit False 18.2
+c62 frees diag already done, closed = True
+c63 frees diag already done, closed = True
+c64 frees diag already done, closed = True
+c79 frees diag already done, closed = True
+c80 frees diag already done, closed = True
+c81 frees diag already done, closed = True
+c129 frees diag already done, closed = True
+c417 frees diag already done, closed = False
+c2841 frees diag CLOSING: [('c2841_frees_C1_z33a4_u01v01_ac.json', 'c2841_frees_C2_t22c5_z33r3.json')] C1 cand 21 runs 24 unknown 0 budget_hit False 39.7
+c2842 frees diag CLOSING: [('c2842_frees_C1_z33a4_u01v01_ac.json', 'c2842_frees_C2_t22c5_z33r3.json')] C1 cand 21 runs 14 unknown 0 budget_hit False 18.8
+c2868 frees diag CLOSING: [] C1 cand 18 runs 36 unknown 0 budget_hit False 15.3
+c2869 frees diag CLOSING: [] C1 cand 9 runs 12 unknown 0 budget_hit False 6.7
+c2870 frees diag CLOSING: [] C1 cand 9 runs 18 unknown 0 budget_hit False 9.7
+c2958 frees diag CLOSING: [] C1 cand 9 runs 18 unknown 0 budget_hit False 10.1
+c3088 frees diag CLOSING: [('c3088_frees_C1_z22a3_u01v01_ac.json', 'c3088_frees_C2_t44c5_z22r2.json')] C1 cand 57 runs 26 unknown 1 budget_hit False 57.5
+c5409 frees diag CLOSING: [] C1 cand 12 runs 22 unknown 3 budget_hit True 70.4
+c8230 frees diag CLOSING: [('c8230_frees_C1_z44a1_u02v02_ac.json', 'c8230_frees_C2_t33c5_z44r4.json')] C1 cand 45 runs 38 unknown 1 budget_hit False 45.0
+c55977 frees diag CLOSING: [] C1 cand 36 runs 38 unknown 0 budget_hit False 18.7
+c55979 frees diag CLOSING: [] C1 cand 36 runs 72 unknown 0 budget_hit False 37.1
+c250988 frees diag CLOSING: [] C1 cand 36 runs 72 unknown 0 budget_hit False 29.4
+c2840 frees diag CLOSING: [('c2840_frees_C1_z33a4_u01v01_none.json', 'c2840_frees_C2_t22c5_z33r3.json')] C1 cand 21 runs 13 unknown 0 budget_hit False 16.6
+c2843 frees diag CLOSING: [('c2843_frees_C1_z44a1_u05v05_ac.json', 'c2843_frees_C2_t22c3_z44r4.json')] C1 cand 24 runs 30 unknown 0 budget_hit False 35.6
+c2911 frees diag CLOSING: [('c2911_frees_C1_z22a3_u01v01_ac.json', 'c2911_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 14 unknown 0 budget_hit False 5.8
+c2929 frees diag CLOSING: [('c2929_frees_C1_z22a3_u01v01_ac.json', 'c2929_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 8 unknown 0 budget_hit False 4.9
+c4070 frees diag CLOSING: [('c4070_frees_C1_z22a4_u01v01_none.json', 'c4070_frees_C2_t33c5_z22r2.json')] C1 cand 30 runs 15 unknown 0 budget_hit False 8.5
+c4083 frees diag CLOSING: [('c4083_frees_C1_z22a3_u01v01_ac.json', 'c4083_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 10 unknown 0 budget_hit False 5.4
+c4107 frees diag CLOSING: [('c4107_frees_C1_z22a3_u01v01_ac.json', 'c4107_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 8 unknown 0 budget_hit False 3.3
+c4122 frees diag CLOSING: [('c4122_frees_C1_z33a4_u01v01_ac.json', 'c4122_frees_C2_t22c5_z33r3.json')] C1 cand 15 runs 16 unknown 0 budget_hit False 14.9
+c3045 frees diag CLOSING: [] C1 cand 18 runs 18 unknown 2 budget_hit False 49.7
+c3200 frees diag CLOSING: [('c3200_frees_C1_z22a4_u01v01_ac.json', 'c3200_frees_C2_t33c5_z22r2.json')] C1 cand 54 runs 22 unknown 1 budget_hit False 34.6
+c3201 frees diag CLOSING: [('c3201_frees_C1_z22a4_u01v01_ac.json', 'c3201_frees_C2_t33c5_z22r2.json')] C1 cand 39 runs 22 unknown 0 budget_hit False 25.5
+c3204 frees diag CLOSING: [('c3204_frees_C1_z22a4_u01v01_ac.json', 'c3204_frees_C2_t33c5_z22r2.json')] C1 cand 30 runs 22 unknown 1 budget_hit False 31.9
+c4271 frees diag CLOSING: [('c4271_frees_C1_z22a3_u01v01_ac.json', 'c4271_frees_C2_t44c5_z22r2.json')] C1 cand 27 runs 16 unknown 0 budget_hit False 8.0
+c4299 frees diag CLOSING: [('c4299_frees_C1_z22a3_u01v01_ac.json', 'c4299_frees_C2_t44c5_z22r2.json')] C1 cand 33 runs 14 unknown 0 budget_hit False 11.8
+c4395 frees diag CLOSING: [('c4395_frees_C1_z22a3_u01v01_ac.json', 'c4395_frees_C2_t44c5_z22r2.json')] C1 cand 33 runs 14 unknown 0 budget_hit False 10.9
+c4455 frees diag CLOSING: [('c4455_frees_C1_z22a3_u01v01_ac.json', 'c4455_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 14 unknown 0 budget_hit False 11.0
+c4486 frees diag CLOSING: [('c4486_frees_C1_z55a1_u03v03_ac.json', 'c4486_frees_C2_t22c4_z55r5.json')] C1 cand 21 runs 18 unknown 0 budget_hit False 14.7
+c5107 frees diag CLOSING: [] C1 cand 12 runs 24 unknown 3 budget_hit False 71.4
+c5231 frees diag CLOSING: [('c5231_frees_C1_z22a5_u01v01_ac.json', 'c5231_frees_C2_t33c4_z22r2.json')] C1 cand 33 runs 24 unknown 0 budget_hit False 21.8
+c5239 frees diag CLOSING: [('c5239_frees_C1_z22a3_u01v01_ac.json', 'c5239_frees_C2_t44c5_z22r2.json')] C1 cand 33 runs 14 unknown 0 budget_hit False 13.8
+c5278 frees diag CLOSING: [('c5278_frees_C1_z22a4_u01v01_none.json', 'c5278_frees_C2_t33c5_z22r2.json')] C1 cand 27 runs 9 unknown 0 budget_hit False 6.4
+c5408 frees diag CLOSING: [] C1 cand 12 runs 14 unknown 2 budget_hit False 45.7
+c5480 frees diag CLOSING: [('c5480_frees_C1_z11a3_u02v02_ac.json', 'c5480_frees_C2_t44c5_z11r1.json')] C1 cand 51 runs 20 unknown 0 budget_hit False 22.2
+c5847 frees diag CLOSING: [('c5847_frees_C1_z33a2_u01v01_ac.json', 'c5847_frees_C2_t44c5_z33r3.json')] C1 cand 30 runs 22 unknown 0 budget_hit False 24.7
+c6433 frees diag CLOSING: [('c6433_frees_C1_z11a3_u02v02_none.json', 'c6433_frees_C2_t44c5_z11r1.json')] C1 cand 81 runs 19 unknown 0 budget_hit False 10.3
+c6807 frees diag CLOSING: [('c6807_frees_C1_z44a3_u02v02_ac.json', 'c6807_frees_C2_t11c5_z44r4.json')] C1 cand 21 runs 22 unknown 0 budget_hit False 19.8
+c7289 frees diag CLOSING: [('c7289_frees_C1_z44a2_u01v01_ac.json', 'c7289_frees_C2_t33c5_z44r4.json')] C1 cand 18 runs 8 unknown 0 budget_hit False 13.7
+c8503 frees diag CLOSING: [('c8503_frees_C1_z44a3_u01v01_ac.json', 'c8503_frees_C2_t22c5_z44r4.json')] C1 cand 18 runs 22 unknown 2 budget_hit False 71.5
+c11687 frees diag CLOSING: [('c11687_frees_C1_z22a5_u01v01_ac.json', 'c11687_frees_C2_t33c4_z22r2.json')] C1 cand 27 runs 24 unknown 0 budget_hit False 23.2
+c16551 frees diag CLOSING: [('c16551_frees_C1_z44a2_u01v01_ac.json', 'c16551_frees_C2_t33c5_z44r4.json')] C1 cand 21 runs 18 unknown 0 budget_hit False 13.8
+c16575 frees diag CLOSING: [('c16575_frees_C1_z44a2_u01v01_ac.json', 'c16575_frees_C2_t33c5_z44r4.json')] C1 cand 24 runs 22 unknown 0 budget_hit False 18.1
+c17052 frees diag CLOSING: [('c17052_frees_C1_z22a3_u01v01_ac.json', 'c17052_frees_C2_t44c5_z22r2.json')] C1 cand 30 runs 14 unknown 0 budget_hit False 14.0
+c20244 frees diag CLOSING: [('c20244_frees_C1_z22a3_u01v01_ac.json', 'c20244_frees_C2_t44c5_z22r2.json')] C1 cand 42 runs 18 unknown 0 budget_hit False 15.9
+c43451 frees diag CLOSING: [('c43451_frees_C1_z22a3_u01v01_ac.json', 'c43451_frees_C2_t44c5_z22r2.json')] C1 cand 30 runs 14 unknown 0 budget_hit False 15.3
+c43617 frees diag CLOSING: [('c43617_frees_C1_z44a2_u01v01_ac.json', 'c43617_frees_C2_t33c5_z44r4.json')] C1 cand 27 runs 26 unknown 0 budget_hit False 21.8
+c43891 frees diag CLOSING: [('c43891_frees_C1_z22a3_u01v01_ac.json', 'c43891_frees_C2_t44c5_z22r2.json')] C1 cand 24 runs 10 unknown 0 budget_hit False 10.4
+c45660 frees diag CLOSING: [('c45660_frees_C1_z11a4_u23v23_ac.json', 'c45660_frees_C2_t00c5_z11r1.json')] C1 cand 45 runs 16 unknown 0 budget_hit False 15.5
+c45718 frees diag CLOSING: [('c45718_frees_C1_z22a5_u01v01_ac.json', 'c45718_frees_C2_t33c4_z22r2.json')] C1 cand 33 runs 18 unknown 0 budget_hit False 10.8
+c45948 frees diag CLOSING: [('c45948_frees_C1_z44a2_u01v01_ac.json', 'c45948_frees_C2_t33c5_z44r4.json')] C1 cand 42 runs 18 unknown 0 budget_hit False 16.3
+c45954 frees diag CLOSING: [('c45954_frees_C1_z22a4_u01v01_ac.json', 'c45954_frees_C2_t33c5_z22r2.json')] C1 cand 30 runs 12 unknown 0 budget_hit False 10.0
+c47843 frees diag CLOSING: [('c47843_frees_C1_z44a3_u01v01_ac.json', 'c47843_frees_C2_t22c5_z44r4.json')] C1 cand 33 runs 28 unknown 0 budget_hit False 13.0
+c47845 frees diag CLOSING: [] C1 cand 12 runs 24 unknown 0 budget_hit False 11.5
+c47847 frees diag CLOSING: [('c47847_frees_C1_z44a3_u01v01_ac.json', 'c47847_frees_C2_t22c5_z44r4.json')] C1 cand 21 runs 28 unknown 0 budget_hit False 14.5
+c48232 frees diag CLOSING: [('c48232_frees_C1_z00a3_u12v12_none.json', 'c48232_frees_C2_t44c5_z00r0.json')] C1 cand 117 runs 25 unknown 0 budget_hit False 12.3
+c50036 frees diag CLOSING: [('c50036_frees_C1_z44a2_u01v01_ac.json', 'c50036_frees_C2_t33c5_z44r4.json')] C1 cand 21 runs 26 unknown 0 budget_hit False 15.4
+c50124 frees diag CLOSING: [('c50124_frees_C1_z55a2_u01v01_ac.json', 'c50124_frees_C2_t33c4_z55r5.json')] C1 cand 15 runs 24 unknown 2 budget_hit False 52.3
+c50619 frees diag CLOSING: [('c50619_frees_C1_z22a3_u01v01_ac.json', 'c50619_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 14 unknown 0 budget_hit False 9.4
+c50665 frees diag CLOSING: [('c50665_frees_C1_z22a3_u01v01_ac.json', 'c50665_frees_C2_t44c5_z22r2.json')] C1 cand 36 runs 14 unknown 0 budget_hit False 10.1
+c52409 frees diag CLOSING: [('c52409_frees_C1_z11a3_u24v24_ac.json', 'c52409_frees_C2_t00c5_z11r1.json')] C1 cand 33 runs 10 unknown 0 budget_hit False 22.1
+c52614 frees diag CLOSING: [('c52614_frees_C1_z11a4_u02v02_ac.json', 'c52614_frees_C2_t33c5_z11r1.json')] C1 cand 39 runs 12 unknown 0 budget_hit False 8.0
+c52653 frees diag CLOSING: [('c52653_frees_C1_z55a1_u04v04_ac.json', 'c52653_frees_C2_t22c3_z55r5.json')] C1 cand 15 runs 20 unknown 0 budget_hit False 22.2
+c53203 frees diag CLOSING: [('c53203_frees_C1_z55a2_u01v01_ac.json', 'c53203_frees_C2_t33c4_z55r5.json')] C1 cand 15 runs 20 unknown 2 budget_hit False 52.2
+c55523 frees diag CLOSING: [('c55523_frees_C1_z55a4_u01v01_ac.json', 'c55523_frees_C2_t22c3_z55r5.json')] C1 cand 15 runs 30 unknown 2 budget_hit False 68.8
+c55984 frees diag CLOSING: [('c55984_frees_C1_z55a1_u02v02_ac.json', 'c55984_frees_C2_t33c4_z55r5.json')] C1 cand 21 runs 28 unknown 0 budget_hit False 21.8
+c55993 frees diag CLOSING: [] C1 cand 15 runs 30 unknown 1 budget_hit False 37.9
+c135999 frees diag CLOSING: [('c135999_frees_C1_z55a1_u02v02_ac.json', 'c135999_frees_C2_t33c4_z55r5.json')] C1 cand 24 runs 26 unknown 0 budget_hit False 22.1
+c140192 frees diag CLOSING: [('c140192_frees_C1_z44a2_u01v01_ac.json', 'c140192_frees_C2_t33c5_z44r4.json')] C1 cand 18 runs 14 unknown 0 budget_hit False 9.3
+c84562 frees diag CLOSING: [('c84562_frees_C1_z33a0_u12v12_ac.json', 'c84562_frees_C2_t44c5_z33r3.json')] C1 cand 24 runs 2 unknown 0 budget_hit False 11.7
+c5103 frees diag CLOSING: [] C1 cand 6 runs 5 unknown 2 budget_hit False 218.3
+c5104 frees diag CLOSING: [] C1 cand 6 runs 6 unknown 0 budget_hit False 90.8
+c5405 frees diag CLOSING: [] C1 cand 6 runs 5 unknown 0 budget_hit False 39.0
+c8493 frees diag CLOSING: [] C1 cand 36 runs 36 unknown 0 budget_hit False 91.1
+c8494 frees diag CLOSING: [] C1 cand 36 runs 36 unknown 0 budget_hit False 91.1
+c5409 frees diag CLOSING: [('c5409_frees_C1_z55a2_u04v04_ac.json', 'c5409_frees_C2_t11c3_z55r5.json')] C1 cand 12 runs 10 unknown 0 budget_hit False 97.5
+c3045 frees diag CLOSING: [('c3045_frees_C1_z55a1_u04v04_ac.json', 'c3045_frees_C2_t22c3_z55r5.json')] C1 cand 18 runs 8 unknown 0 budget_hit False 64.4
+c5107 frees diag CLOSING: [('c5107_frees_C1_z55a3_u01v01_ac.json', 'c5107_frees_C2_t22c4_z55r5.json')] C1 cand 12 runs 11 unknown 1 budget_hit False 152.8
+c5408 frees diag CLOSING: [('c5408_frees_C1_z55a2_u04v04_ac.json', 'c5408_frees_C2_t11c3_z55r5.json')] C1 cand 12 runs 7 unknown 1 budget_hit False 167.3
+c55993 frees diag CLOSING: [('c55993_frees_C1_z55a4_u01v01_ac.json', 'c55993_frees_C2_t22c3_z55r5.json')] C1 cand 15 runs 15 unknown 0 budget_hit False 65.1
+c417 act01s diag CLOSING: [('c417_act01s_C1_z00a1_u23v23_none.json', 'c417_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.0
+c417 act02s diag CLOSING: [('c417_act02s_C1_z00a1_u23v23_none.json', 'c417_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.8
+c417 act03s diag CLOSING: [('c417_act03s_C1_z00a1_u23v23_none.json', 'c417_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.2
+c417 act04s diag CLOSING: [('c417_act04s_C1_z55a2_u01v01_ac.json', 'c417_act04s_C2_t33c4_z55r5.json')] C1 cand 30 runs 46 unknown 1 budget_hit False 60.4
+c417 act23s diag CLOSING: [('c417_act23s_C1_z55a2_u01v01_ac.json', 'c417_act23s_C2_t33c4_z55r5.json')] C1 cand 21 runs 28 unknown 1 budget_hit False 36.9
+c417 act34s diag CLOSING: [] C1 cand 9 runs 10 unknown 0 budget_hit False 10.1
+c2868 act01s diag CLOSING: [('c2868_act01s_C1_z00a1_u23v23_none.json', 'c2868_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.8
+c2868 act02s diag CLOSING: [('c2868_act02s_C1_z00a1_u23v23_none.json', 'c2868_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.9
+c2868 act03s diag CLOSING: [('c2868_act03s_C1_z00a1_u23v23_none.json', 'c2868_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.8
+c2868 act12s diag CLOSING: [] C1 cand 27 runs 12 unknown 3 budget_hit True 68.3
+c2868 act13s diag CLOSING: [('c2868_act13s_C1_z00a1_u23v23_none.json', 'c2868_act13s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.4
+c2868 act23s diag CLOSING: [] C1 cand 18 runs 36 unknown 0 budget_hit False 30.5
+c2868 act34s diag CLOSING: [] C1 cand 18 runs 36 unknown 0 budget_hit False 23.0
+c2869 act01s diag CLOSING: [('c2869_act01s_C1_z00a1_u23v23_none.json', 'c2869_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.7
+c2869 act03s diag CLOSING: [('c2869_act03s_C1_z00a1_u23v23_none.json', 'c2869_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.8
+c2869 act12s diag CLOSING: [] C1 cand 30 runs 16 unknown 3 budget_hit True 70.2
+c2869 act13s diag CLOSING: [] C1 cand 27 runs 54 unknown 0 budget_hit False 42.0
+c2869 act34s diag CLOSING: [] C1 cand 9 runs 12 unknown 0 budget_hit False 7.0
+c2870 act01s diag CLOSING: [('c2870_act01s_C1_z00a1_u23v23_none.json', 'c2870_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.1
+c2870 act02s diag CLOSING: [('c2870_act02s_C1_z00a1_u23v23_none.json', 'c2870_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.6
+c2870 act03s diag CLOSING: [('c2870_act03s_C1_z00a1_u23v23_none.json', 'c2870_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.2
+c2870 act12s diag CLOSING: [] C1 cand 30 runs 18 unknown 3 budget_hit True 70.9
+c2870 act13s diag CLOSING: [('c2870_act13s_C1_z00a1_u23v23_none.json', 'c2870_act13s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.9
+c2870 act23s diag CLOSING: [] C1 cand 18 runs 36 unknown 0 budget_hit False 49.0
+c2870 act34s diag CLOSING: [] C1 cand 9 runs 18 unknown 0 budget_hit False 11.8
+c2958 act01s diag CLOSING: [('c2958_act01s_C1_z00a1_u23v23_none.json', 'c2958_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.4
+c2958 act03s diag CLOSING: [('c2958_act03s_C1_z00a1_u23v23_none.json', 'c2958_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.3
+c2958 act12s diag CLOSING: [] C1 cand 30 runs 18 unknown 3 budget_hit True 72.6
+c2958 act13s diag CLOSING: [] C1 cand 18 runs 36 unknown 0 budget_hit False 34.6
+c2958 act34s diag CLOSING: [] C1 cand 9 runs 18 unknown 0 budget_hit False 12.1
+c47845 act01s diag CLOSING: [('c47845_act01s_C1_z00a1_u23v23_none.json', 'c47845_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.9
+c47845 act02s diag CLOSING: [('c47845_act02s_C1_z00a1_u23v23_none.json', 'c47845_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.7
+c47845 act03s diag CLOSING: [('c47845_act03s_C1_z00a1_u23v23_none.json', 'c47845_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.0
+c47845 act04s diag CLOSING: [('c47845_act04s_C1_z00a1_u23v23_none.json', 'c47845_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.7
+c47845 act05s diag CLOSING: [('c47845_act05s_C1_z00a2_u14v14_ac.json', 'c47845_act05s_C2_t33c5_z00r0.json')] C1 cand 48 runs 8 unknown 0 budget_hit False 18.2
+c47845 act12s diag CLOSING: [('c47845_act12s_C1_z00a1_u23v23_none.json', 'c47845_act12s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.1
+c47845 act13s diag CLOSING: [('c47845_act13s_C1_z00a1_u23v23_none.json', 'c47845_act13s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.1
+c47845 act14s diag CLOSING: [('c47845_act14s_C1_z33a5_u02v02_ac.json', 'c47845_act14s_C2_t11c4_z33r3.json')] C1 cand 42 runs 18 unknown 0 budget_hit False 33.6
+c47845 act15s diag CLOSING: [('c47845_act15s_C1_z00a1_u23v23_none.json', 'c47845_act15s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.0
+c47845 act23s diag CLOSING: [] C1 cand 42 runs 18 unknown 3 budget_hit True 73.3
+c47845 act24s diag CLOSING: [('c47845_act24s_C1_z00a1_u23v23_none.json', 'c47845_act24s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.0
+c47845 act25s diag CLOSING: [('c47845_act25s_C1_z00a1_u23v23_none.json', 'c47845_act25s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.4
+c47845 act34s diag CLOSING: [('c47845_act34s_C1_z33a2_u01v01_ac.json', 'c47845_act34s_C2_t44c5_z33r3.json')] C1 cand 18 runs 20 unknown 0 budget_hit False 16.1
+c47845 act35s diag CLOSING: [] C1 cand 45 runs 40 unknown 2 budget_hit True 64.7
+c47845 act45s diag CLOSING: [('c47845_act45s_C1_z00a4_u12v12_ac.json', 'c47845_act45s_C2_t33c5_z00r0.json')] C1 cand 30 runs 10 unknown 0 budget_hit False 32.5
+c10 frees full CLOSING: [] C1 cand 18 runs 18 unknown 0 budget_hit False 20.4
+c2867 frees full CLOSING: [] C1 cand 21 runs 42 unknown 0 budget_hit False 74.3
+c5103 frees full CLOSING: [] C1 cand 14 runs 16 unknown 5 budget_hit True 153.5
+c5104 frees full CLOSING: [] C1 cand 6 runs 12 unknown 2 budget_hit False 124.6
+c5405 frees full CLOSING: [] C1 cand 6 runs 10 unknown 1 budget_hit False 79.5
+c8493 frees full CLOSING: [] C1 cand 104 runs 132 unknown 0 budget_hit True 150.8
+c2868 frees full CLOSING: [] C1 cand 18 runs 36 unknown 0 budget_hit False 81.2
+c2869 frees full CLOSING: [('c2869_frees_C1_z33a4_u12_ac.json', 'c2869_frees_C2_t04c5_z33r3.json')] C1 cand 52 runs 40 unknown 0 budget_hit False 110.2
+c2870 frees full CLOSING: [('c2870_frees_C1_z33a4_v12_ac.json', 'c2870_frees_C2_t40c5_z33r3.json')] C1 cand 51 runs 70 unknown 1 budget_hit False 227.5
+c2958 frees full CLOSING: [('c2958_frees_C1_z33a4_u12_ac.json', 'c2958_frees_C2_t04c5_z33r3.json')] C1 cand 51 runs 44 unknown 0 budget_hit False 118.3
+c47845 frees full CLOSING: [('c47845_frees_C1_z33a5_u01v12_ac.json', 'c47845_frees_C2_t20c4_z33r3.json')] C1 cand 56 runs 28 unknown 0 budget_hit False 121.3
+c8494 frees full CLOSING: [] C1 cand 110 runs 50 unknown 0 budget_hit True 150.0
+c47638 frees full CLOSING: [] C1 cand 0 runs 0 unknown 0 budget_hit False 22.4
+c47639 frees full CLOSING: [] C1 cand 3 runs 4 unknown 0 budget_hit False 48.8
+c47640 frees full CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 107.3
+c47645 frees full CLOSING: [] C1 cand 100 runs 64 unknown 0 budget_hit False 48.0
+c47647 frees full CLOSING: [] C1 cand 106 runs 144 unknown 0 budget_hit False 149.1
+c47650 frees full CLOSING: [] C1 cand 112 runs 114 unknown 0 budget_hit False 111.2
+c49934 frees full CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 59.9
+c54549 frees full CLOSING: [] C1 cand 112 runs 106 unknown 0 budget_hit False 83.9
+c55976 frees full CLOSING: [] C1 cand 112 runs 120 unknown 0 budget_hit False 110.3
+c55977 frees full CLOSING: [] C1 cand 112 runs 114 unknown 0 budget_hit False 100.1
+c55979 frees full CLOSING: [] C1 cand 118 runs 108 unknown 0 budget_hit True 150.4
+c250988 frees full CLOSING: [] C1 cand 124 runs 120 unknown 0 budget_hit False 104.9
+c47645 act01s diag CLOSING: [('c47645_act01s_C1_z00a1_u23v23_none.json', 'c47645_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.6
+c47645 act02s diag CLOSING: [('c47645_act02s_C1_z00a1_u23v23_none.json', 'c47645_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c47645 act04s diag CLOSING: [('c47645_act04s_C1_z00a1_u23v23_none.json', 'c47645_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c47645 act23s diag CLOSING: [('c47645_act23s_C1_z22a3_u01v01_none.json', 'c47645_act23s_C2_t44c5_z22r2.json')] C1 cand 60 runs 9 unknown 0 budget_hit False 5.4
+c47645 act24s diag CLOSING: [('c47645_act24s_C1_z22a3_u01v01_none.json', 'c47645_act24s_C2_t44c5_z22r2.json')] C1 cand 60 runs 9 unknown 0 budget_hit False 7.9
+c47645 act45s diag CLOSING: [('c47645_act45s_C1_z44a2_u01v01_ac.json', 'c47645_act45s_C2_t33c5_z44r4.json')] C1 cand 48 runs 28 unknown 0 budget_hit False 13.3
+c47647 act01s diag CLOSING: [('c47647_act01s_C1_z00a1_u23v23_none.json', 'c47647_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c47647 act02s diag CLOSING: [('c47647_act02s_C1_z00a1_u23v23_none.json', 'c47647_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c47647 act04s diag CLOSING: [('c47647_act04s_C1_z00a1_u23v23_none.json', 'c47647_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c47647 act05s diag CLOSING: [('c47647_act05s_C1_z00a1_u23v23_none.json', 'c47647_act05s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.7
+c47647 act12s diag CLOSING: [('c47647_act12s_C1_z00a1_u23v23_none.json', 'c47647_act12s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.5
+c47647 act14s diag CLOSING: [] C1 cand 63 runs 66 unknown 3 budget_hit True 68.1
+c47647 act15s diag CLOSING: [('c47647_act15s_C1_z00a1_u23v23_none.json', 'c47647_act15s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.5
+c47647 act23s diag CLOSING: [('c47647_act23s_C1_z22a3_u01v01_none.json', 'c47647_act23s_C2_t44c5_z22r2.json')] C1 cand 60 runs 25 unknown 0 budget_hit False 16.9
+c47647 act24s diag CLOSING: [('c47647_act24s_C1_z22a3_u01v01_none.json', 'c47647_act24s_C2_t44c5_z22r2.json')] C1 cand 60 runs 17 unknown 0 budget_hit False 13.8
+c47647 act25s diag CLOSING: [('c47647_act25s_C1_z22a3_u01v01_none.json', 'c47647_act25s_C2_t44c5_z22r2.json')] C1 cand 60 runs 17 unknown 0 budget_hit False 15.3
+c47647 act45s diag CLOSING: [('c47647_act45s_C1_z44a2_u01v01_ac.json', 'c47647_act45s_C2_t33c5_z44r4.json')] C1 cand 48 runs 74 unknown 0 budget_hit False 27.4
+c5103 act01s diag CLOSING: [('c5103_act01s_C1_z00a1_u23v23_none.json', 'c5103_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.0
+c5103 act02s diag CLOSING: [('c5103_act02s_C1_z00a1_u23v23_none.json', 'c5103_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c5103 act05s diag CLOSING: [('c5103_act05s_C1_z00a1_u23v23_none.json', 'c5103_act05s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.8
+c5103 act12s diag CLOSING: [('c5103_act12s_C1_z11a3_u02v02_none.json', 'c5103_act12s_C2_t44c5_z11r1.json')] C1 cand 60 runs 15 unknown 1 budget_hit False 31.9
+c5103 act13s diag CLOSING: [('c5103_act13s_C1_z11a3_u02v02_none.json', 'c5103_act13s_C2_t44c5_z11r1.json')] C1 cand 36 runs 13 unknown 0 budget_hit False 18.9
+c5103 act15s diag CLOSING: [] C1 cand 6 runs 10 unknown 3 budget_hit False 49.7
+c5103 act24s diag CLOSING: [('c5103_act24s_C1_z22a4_u01v01_none.json', 'c5103_act24s_C2_t33c5_z22r2.json')] C1 cand 42 runs 25 unknown 3 budget_hit False 56.3
+c5103 act25s diag CLOSING: [] C1 cand 6 runs 12 unknown 4 budget_hit False 71.7
+c47650 act01s diag CLOSING: [('c47650_act01s_C1_z00a1_u23v23_none.json', 'c47650_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.7
+c47650 act02s diag CLOSING: [('c47650_act02s_C1_z00a1_u23v23_none.json', 'c47650_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c47650 act04s diag CLOSING: [('c47650_act04s_C1_z00a1_u23v23_none.json', 'c47650_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.5
+c47650 act05s diag CLOSING: [] C1 cand 60 runs 70 unknown 3 budget_hit True 69.1
+c47650 act23s diag CLOSING: [('c47650_act23s_C1_z22a3_u01v01_none.json', 'c47650_act23s_C2_t44c5_z22r2.json')] C1 cand 60 runs 13 unknown 0 budget_hit False 7.6
+c47650 act24s diag CLOSING: [('c47650_act24s_C1_z22a3_u01v01_none.json', 'c47650_act24s_C2_t44c5_z22r2.json')] C1 cand 48 runs 17 unknown 0 budget_hit False 12.7
+c47650 act45s diag CLOSING: [('c47650_act45s_C1_z44a2_u01v01_ac.json', 'c47650_act45s_C2_t33c5_z44r4.json')] C1 cand 48 runs 46 unknown 0 budget_hit False 19.5
+c49934 act01s diag CLOSING: [('c49934_act01s_C1_z00a1_u23v23_none.json', 'c49934_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c49934 act02s diag CLOSING: [('c49934_act02s_C1_z00a1_u23v23_none.json', 'c49934_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c49934 act05s diag CLOSING: [('c49934_act05s_C1_z55a0_u12v12_none.json', 'c49934_act05s_C2_t33c4_z55r5.json')] C1 cand 15 runs 1 unknown 0 budget_hit False 7.0
+c49934 act12s diag CLOSING: [('c49934_act12s_C1_z11a2_u03v03_ac.json', 'c49934_act12s_C2_t44c5_z11r1.json')] C1 cand 54 runs 14 unknown 0 budget_hit False 23.2
+c49934 act14s diag CLOSING: [('c49934_act14s_C1_z11a5_u02v02_ac.json', 'c49934_act14s_C2_t33c4_z11r1.json')] C1 cand 27 runs 20 unknown 1 budget_hit False 51.4
+c49934 act15s diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 6.1
+c49934 act23s diag CLOSING: [('c49934_act23s_C1_z22a1_u03v03_ac.json', 'c49934_act23s_C2_t44c5_z22r2.json')] C1 cand 33 runs 30 unknown 0 budget_hit False 28.7
+c49934 act25s diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 6.6
+c5104 act01s diag CLOSING: [('c5104_act01s_C1_z00a1_u23v23_none.json', 'c5104_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c5104 act02s diag CLOSING: [('c5104_act02s_C1_z00a1_u23v23_none.json', 'c5104_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c5104 act04s diag CLOSING: [('c5104_act04s_C1_z00a1_u23v23_none.json', 'c5104_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c5104 act05s diag CLOSING: [('c5104_act05s_C1_z00a1_u23v23_none.json', 'c5104_act05s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c5104 act12s diag CLOSING: [('c5104_act12s_C1_z11a3_u02v02_ac.json', 'c5104_act12s_C2_t44c5_z11r1.json')] C1 cand 48 runs 16 unknown 1 budget_hit False 32.4
+c5104 act13s diag CLOSING: [('c5104_act13s_C1_z11a3_u02v02_ac.json', 'c5104_act13s_C2_t44c5_z11r1.json')] C1 cand 36 runs 16 unknown 0 budget_hit False 26.8
+c5104 act14s diag CLOSING: [('c5104_act14s_C1_z00a1_u23v23_none.json', 'c5104_act14s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c5104 act15s diag CLOSING: [] C1 cand 6 runs 12 unknown 4 budget_hit False 68.9
+c5104 act24s diag CLOSING: [('c5104_act24s_C1_z22a1_u05v05_ac.json', 'c5104_act24s_C2_t33c4_z22r2.json')] C1 cand 45 runs 38 unknown 1 budget_hit False 39.3
+c5104 act25s diag CLOSING: [] C1 cand 6 runs 12 unknown 2 budget_hit False 39.6
+c5104 act45s diag CLOSING: [('c5104_act45s_C1_z00a1_u23v23_none.json', 'c5104_act45s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c54549 act01s diag CLOSING: [('c54549_act01s_C1_z00a1_u23v23_none.json', 'c54549_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.8
+c54549 act02s diag CLOSING: [('c54549_act02s_C1_z00a1_u23v23_none.json', 'c54549_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.8
+c54549 act03s diag CLOSING: [('c54549_act03s_C1_z00a1_u23v23_none.json', 'c54549_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c54549 act12s diag CLOSING: [('c54549_act12s_C1_z11a0_u23v23_ac.json', 'c54549_act12s_C2_t44c5_z11r1.json')] C1 cand 90 runs 6 unknown 0 budget_hit False 19.9
+c54549 act13s diag CLOSING: [('c54549_act13s_C1_z11a3_u02v02_ac.json', 'c54549_act13s_C2_t44c5_z11r1.json')] C1 cand 60 runs 18 unknown 0 budget_hit False 18.9
+c54549 act14s diag CLOSING: [('c54549_act14s_C1_z11a3_u02v02_ac.json', 'c54549_act14s_C2_t44c5_z11r1.json')] C1 cand 60 runs 18 unknown 0 budget_hit False 15.3
+c54549 act23s diag CLOSING: [('c54549_act23s_C1_z33a1_u02v02_ac.json', 'c54549_act23s_C2_t44c5_z33r3.json')] C1 cand 63 runs 56 unknown 2 budget_hit False 57.4
+c54549 act35s diag CLOSING: [('c54549_act35s_C1_z33a1_u02v02_ac.json', 'c54549_act35s_C2_t44c5_z33r3.json')] C1 cand 48 runs 26 unknown 0 budget_hit False 14.2
+c5405 act01s diag CLOSING: [('c5405_act01s_C1_z00a1_u23v23_none.json', 'c5405_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.8
+c5405 act02s diag CLOSING: [('c5405_act02s_C1_z00a1_u23v23_none.json', 'c5405_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c5405 act05s diag CLOSING: [('c5405_act05s_C1_z00a1_u23v23_none.json', 'c5405_act05s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.8
+c5405 act12s diag CLOSING: [('c5405_act12s_C1_z11a3_u02v02_ac.json', 'c5405_act12s_C2_t44c5_z11r1.json')] C1 cand 48 runs 16 unknown 1 budget_hit False 34.6
+c5405 act13s diag CLOSING: [('c5405_act13s_C1_z11a3_u02v02_ac.json', 'c5405_act13s_C2_t44c5_z11r1.json')] C1 cand 36 runs 14 unknown 0 budget_hit False 13.4
+c5405 act15s diag CLOSING: [] C1 cand 6 runs 10 unknown 1 budget_hit False 21.1
+c5405 act24s diag CLOSING: [] C1 cand 30 runs 42 unknown 1 budget_hit False 27.6
+c5405 act25s diag CLOSING: [] C1 cand 6 runs 12 unknown 2 budget_hit False 42.0
+c55976 act01s diag CLOSING: [('c55976_act01s_C1_z00a1_u23v23_none.json', 'c55976_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c55976 act02s diag CLOSING: [('c55976_act02s_C1_z00a1_u23v23_none.json', 'c55976_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.8
+c55976 act03s diag CLOSING: [('c55976_act03s_C1_z00a1_u23v23_none.json', 'c55976_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c55976 act05s diag CLOSING: [] C1 cand 63 runs 76 unknown 3 budget_hit True 70.1
+c55976 act13s diag CLOSING: [('c55976_act13s_C1_z11a3_u02v02_ac.json', 'c55976_act13s_C2_t44c5_z11r1.json')] C1 cand 48 runs 10 unknown 0 budget_hit False 10.7
+c55976 act14s diag CLOSING: [('c55976_act14s_C1_z11a3_u02v02_ac.json', 'c55976_act14s_C2_t44c5_z11r1.json')] C1 cand 60 runs 14 unknown 0 budget_hit False 13.6
+c55976 act15s diag CLOSING: [('c55976_act15s_C1_z11a4_u02v02_none.json', 'c55976_act15s_C2_t33c5_z11r1.json')] C1 cand 48 runs 11 unknown 0 budget_hit False 8.1
+c55976 act35s diag CLOSING: [('c55976_act35s_C1_z33a1_u02v02_ac.json', 'c55976_act35s_C2_t44c5_z33r3.json')] C1 cand 48 runs 24 unknown 0 budget_hit False 13.8
+c8493 act01s diag CLOSING: [('c8493_act01s_C1_z00a1_u23v23_none.json', 'c8493_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c8493 act02s diag CLOSING: [('c8493_act02s_C1_z00a1_u23v23_none.json', 'c8493_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c8493 act04s diag CLOSING: [('c8493_act04s_C1_z00a1_u23v23_none.json', 'c8493_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c8493 act05s diag CLOSING: [('c8493_act05s_C1_z00a1_u23v23_none.json', 'c8493_act05s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c8493 act12s diag CLOSING: [('c8493_act12s_C1_z00a1_u23v23_none.json', 'c8493_act12s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.2
+c8493 act13s diag CLOSING: [('c8493_act13s_C1_z11a3_u02v02_none.json', 'c8493_act13s_C2_t44c5_z11r1.json')] C1 cand 54 runs 23 unknown 0 budget_hit False 14.0
+c8493 act14s diag CLOSING: [('c8493_act14s_C1_z11a3_u02v02_none.json', 'c8493_act14s_C2_t44c5_z11r1.json')] C1 cand 48 runs 17 unknown 0 budget_hit False 13.5
+c8493 act15s diag CLOSING: [('c8493_act15s_C1_z11a3_u02v02_none.json', 'c8493_act15s_C2_t44c5_z11r1.json')] C1 cand 48 runs 17 unknown 0 budget_hit False 13.2
+c8493 act24s diag CLOSING: [('c8493_act24s_C1_z00a1_u23v23_none.json', 'c8493_act24s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c8493 act25s diag CLOSING: [] C1 cand 63 runs 42 unknown 3 budget_hit True 61.2
+c8493 act45s diag CLOSING: [('c8493_act45s_C1_z44a1_u02v02_ac.json', 'c8493_act45s_C2_t33c5_z44r4.json')] C1 cand 48 runs 68 unknown 0 budget_hit False 28.8
+c55977 act01s diag CLOSING: [('c55977_act01s_C1_z00a1_u23v23_none.json', 'c55977_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c55977 act02s diag CLOSING: [('c55977_act02s_C1_z00a1_u23v23_none.json', 'c55977_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.7
+c55977 act03s diag CLOSING: [('c55977_act03s_C1_z00a1_u23v23_none.json', 'c55977_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c55977 act05s diag CLOSING: [] C1 cand 60 runs 76 unknown 3 budget_hit True 72.8
+c55977 act13s diag CLOSING: [('c55977_act13s_C1_z11a3_u02v02_ac.json', 'c55977_act13s_C2_t44c5_z11r1.json')] C1 cand 48 runs 18 unknown 0 budget_hit False 17.6
+c55977 act14s diag CLOSING: [('c55977_act14s_C1_z11a3_u02v02_ac.json', 'c55977_act14s_C2_t44c5_z11r1.json')] C1 cand 60 runs 14 unknown 0 budget_hit False 11.7
+c55977 act35s diag CLOSING: [('c55977_act35s_C1_z33a1_u02v02_ac.json', 'c55977_act35s_C2_t44c5_z33r3.json')] C1 cand 48 runs 24 unknown 0 budget_hit False 16.9
+c8494 act01s diag CLOSING: [('c8494_act01s_C1_z00a1_u23v23_none.json', 'c8494_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c8494 act02s diag CLOSING: [('c8494_act02s_C1_z00a1_u23v23_none.json', 'c8494_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c8494 act04s diag CLOSING: [('c8494_act04s_C1_z00a1_u23v23_none.json', 'c8494_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.5
+c8494 act12s diag CLOSING: [] C1 cand 84 runs 14 unknown 4 budget_hit True 70.2
+c8494 act13s diag CLOSING: [('c8494_act13s_C1_z11a3_u02v02_none.json', 'c8494_act13s_C2_t44c5_z11r1.json')] C1 cand 54 runs 23 unknown 0 budget_hit False 14.5
+c8494 act14s diag CLOSING: [('c8494_act14s_C1_z11a3_u02v02_none.json', 'c8494_act14s_C2_t44c5_z11r1.json')] C1 cand 48 runs 17 unknown 0 budget_hit False 12.0
+c8494 act24s diag CLOSING: [] C1 cand 63 runs 40 unknown 3 budget_hit True 64.1
+c8494 act45s diag CLOSING: [('c8494_act45s_C1_z44a1_u02v02_ac.json', 'c8494_act45s_C2_t33c5_z44r4.json')] C1 cand 48 runs 68 unknown 0 budget_hit False 30.6
+c47638 act01s diag CLOSING: [('c47638_act01s_C1_z00a1_u23v23_none.json', 'c47638_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 0.7
+c47638 act02s diag CLOSING: [('c47638_act02s_C1_z00a1_u23v23_none.json', 'c47638_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.3
+c47638 act04s diag CLOSING: [('c47638_act04s_C1_z00a1_u23v23_none.json', 'c47638_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.4
+c47638 act05s diag CLOSING: [('c47638_act05s_C1_z55a0_u12v12_none.json', 'c47638_act05s_C2_t33c4_z55r5.json')] C1 cand 9 runs 1 unknown 0 budget_hit False 9.2
+c47638 act23s diag CLOSING: [('c47638_act23s_C1_z22a4_u01v01_ac.json', 'c47638_act23s_C2_t33c5_z22r2.json')] C1 cand 18 runs 6 unknown 0 budget_hit False 15.5
+c47638 act24s diag CLOSING: [('c47638_act24s_C1_z22a4_u01v01_ac.json', 'c47638_act24s_C2_t33c5_z22r2.json')] C1 cand 24 runs 10 unknown 0 budget_hit False 24.8
+c47638 act45s diag CLOSING: [('c47638_act45s_C1_z44a2_u01v01_ac.json', 'c47638_act45s_C2_t33c5_z44r4.json')] C1 cand 12 runs 10 unknown 0 budget_hit False 16.1
+c55979 act01s diag CLOSING: [('c55979_act01s_C1_z00a1_u23v23_none.json', 'c55979_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 3.3
+c55979 act02s diag CLOSING: [('c55979_act02s_C1_z00a1_u23v23_none.json', 'c55979_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 3.7
+c55979 act03s diag CLOSING: [('c55979_act03s_C1_z00a1_u23v23_none.json', 'c55979_act03s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 3.6
+c55979 act05s diag CLOSING: [] C1 cand 60 runs 36 unknown 2 budget_hit True 62.1
+c55979 act12s diag CLOSING: [] C1 cand 84 runs 14 unknown 4 budget_hit True 73.8
+c55979 act13s diag CLOSING: [('c55979_act13s_C1_z11a3_u02v02_ac.json', 'c55979_act13s_C2_t44c5_z11r1.json')] C1 cand 48 runs 18 unknown 0 budget_hit False 22.3
+c55979 act14s diag CLOSING: [('c55979_act14s_C1_z11a3_u02v02_ac.json', 'c55979_act14s_C2_t44c5_z11r1.json')] C1 cand 60 runs 26 unknown 0 budget_hit False 22.0
+c55979 act15s diag CLOSING: [('c55979_act15s_C1_z11a4_u02v02_none.json', 'c55979_act15s_C2_t33c5_z11r1.json')] C1 cand 48 runs 21 unknown 0 budget_hit False 15.1
+c55979 act23s diag CLOSING: [] C1 cand 60 runs 22 unknown 2 budget_hit True 61.3
+c55979 act25s diag CLOSING: [] C1 cand 60 runs 36 unknown 2 budget_hit True 62.8
+c55979 act35s diag CLOSING: [('c55979_act35s_C1_z33a1_u02v02_ac.json', 'c55979_act35s_C2_t44c5_z33r3.json')] C1 cand 48 runs 38 unknown 0 budget_hit False 54.6
+c47639 act01s diag CLOSING: [('c47639_act01s_C1_z00a1_u23v23_none.json', 'c47639_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 3.4
+c47639 act02s diag CLOSING: [('c47639_act02s_C1_z00a1_u23v23_none.json', 'c47639_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 1.9
+c47639 act05s diag CLOSING: [('c47639_act05s_C1_z55a0_u12v12_none.json', 'c47639_act05s_C2_t33c4_z55r5.json')] C1 cand 15 runs 1 unknown 0 budget_hit False 12.9
+c47639 act12s diag CLOSING: [] C1 cand 51 runs 10 unknown 2 budget_hit True 63.6
+c47639 act14s diag CLOSING: [('c47639_act14s_C1_z11a4_u02v02_none.json', 'c47639_act14s_C2_t33c5_z11r1.json')] C1 cand 33 runs 11 unknown 2 budget_hit False 49.8
+c47639 act15s diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 24.1
+c47639 act23s diag CLOSING: [] C1 cand 27 runs 16 unknown 4 budget_hit True 74.3
+c47639 act25s diag CLOSING: [] C1 cand 3 runs 4 unknown 0 budget_hit False 9.2
+c250988 act01s diag CLOSING: [('c250988_act01s_C1_z00a1_u23v23_ac.json', 'c250988_act01s_C2_t44c5_z00r0.json')] C1 cand 102 runs 2 unknown 0 budget_hit False 31.3
+c250988 act03s diag CLOSING: [('c250988_act03s_C1_z00a3_u12v12_ac.json', 'c250988_act03s_C2_t44c5_z00r0.json')] C1 cand 48 runs 18 unknown 0 budget_hit False 29.0
+c250988 act05s diag CLOSING: [('c250988_act05s_C1_z00a3_u12v12_ac.json', 'c250988_act05s_C2_t44c5_z00r0.json')] C1 cand 60 runs 26 unknown 0 budget_hit False 31.9
+c250988 act12s diag CLOSING: [('c250988_act12s_C1_z00a1_u23v23_none.json', 'c250988_act12s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.7
+c250988 act13s diag CLOSING: [('c250988_act13s_C1_z33a0_u12v12_ac.json', 'c250988_act13s_C2_t44c5_z33r3.json')] C1 cand 60 runs 44 unknown 2 budget_hit False 65.0
+c250988 act34s diag CLOSING: [('c250988_act34s_C1_z33a0_u12v12_ac.json', 'c250988_act34s_C2_t44c5_z33r3.json')] C1 cand 48 runs 32 unknown 0 budget_hit False 26.4
+c47640 act01s diag CLOSING: [('c47640_act01s_C1_z00a1_u23v23_none.json', 'c47640_act01s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.7
+c47640 act02s diag CLOSING: [('c47640_act02s_C1_z00a1_u23v23_none.json', 'c47640_act02s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.4
+c47640 act04s diag CLOSING: [('c47640_act04s_C1_z00a1_u23v23_none.json', 'c47640_act04s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.8
+c47640 act05s diag CLOSING: [('c47640_act05s_C1_z55a0_u12v12_none.json', 'c47640_act05s_C2_t33c4_z55r5.json')] C1 cand 15 runs 1 unknown 0 budget_hit False 20.0
+c47640 act12s diag CLOSING: [('c47640_act12s_C1_z00a1_u23v23_none.json', 'c47640_act12s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 3.6
+c47640 act14s diag CLOSING: [('c47640_act14s_C1_z44a1_u02v02_none.json', 'c47640_act14s_C2_t33c5_z44r4.json')] C1 cand 42 runs 59 unknown 0 budget_hit False 56.9
+c47640 act15s diag CLOSING: [('c47640_act15s_C1_z00a1_u23v23_none.json', 'c47640_act15s_C2_t44c5_z00r0.json')] C1 cand 180 runs 1 unknown 0 budget_hit False 2.7
+c47640 act23s diag CLOSING: [('c47640_act23s_C1_z22a5_u01v01_ac.json', 'c47640_act23s_C2_t33c4_z22r2.json')] C1 cand 27 runs 20 unknown 1 budget_hit False 53.6
+c47640 act24s diag CLOSING: [('c47640_act24s_C1_z22a4_u01v01_ac.json', 'c47640_act24s_C2_t33c5_z22r2.json')] C1 cand 42 runs 20 unknown 2 budget_hit False 66.2
+c47640 act25s diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 9.4
+c47640 act45s diag CLOSING: [] C1 cand 3 runs 6 unknown 0 budget_hit False 9.2

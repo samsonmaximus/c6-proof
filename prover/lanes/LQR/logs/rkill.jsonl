@@ -1,0 +1,42 @@
+{"k": 2, "trial": 1, "S": "00 01 10 11 22 33 35 44 45 53 54 ", "d": 0, "c2": 1, "nhyps": 0, "result": "FEASIBLE", "sec": 0.5, "cuts": 36}
+{"k": 2, "trial": 1, "S": "00 01 10 11 22 33 35 44 45 53 54 ", "d": 0, "c2": 2, "nhyps": 0, "result": "FEASIBLE", "sec": 0.4, "cuts": 29}
+{"k": 2, "trial": 1, "S": "00 01 10 11 22 33 35 44 45 53 54 ", "d": 1, "c2": 0, "nhyps": 0, "result": "FEASIBLE", "sec": 0.5, "cuts": 41}
+{"k": 2, "trial": 1, "S": "00 01 10 11 22 33 35 44 45 53 54 ", "d": 1, "c2": 2, "nhyps": 0, "result": "FEASIBLE", "sec": 0.3, "cuts": 29}
+{"k": 2, "trial": 1, "S": "00 01 10 11 22 33 35 44 45 53 54 ", "d": 2, "c2": 0, "nhyps": 0, "result": "FEASIBLE", "sec": 0.2, "cuts": 30}
+{"k": 2, "trial": 1, "S": "00 01 10 11 22 33 35 44 45 53 54 ", "d": 2, "c2": 1, "nhyps": 0, "result": "FEASIBLE", "sec": 0.6, "cuts": 40}
+{"k": 2, "trial": 2, "S": "01 02 10 11 20 22 33 44 55 ", "d": 3, "c2": 4, "nhyps": 0, "result": "FEASIBLE", "sec": 0.3, "cuts": 31}
+{"k": 2, "trial": 2, "S": "01 02 10 11 20 22 33 44 55 ", "d": 3, "c2": 5, "nhyps": 0, "result": "FEASIBLE", "sec": 0.2, "cuts": 31}
+{"k": 2, "trial": 2, "S": "01 02 10 11 20 22 33 44 55 ", "d": 4, "c2": 3, "nhyps": 0, "result": "FEASIBLE", "sec": 0.5, "cuts": 33}
+{"k": 2, "trial": 2, "S": "01 02 10 11 20 22 33 44 55 ", "d": 4, "c2": 5, "nhyps": 0, "result": "FEASIBLE", "sec": 0.3, "cuts": 31}
+{"k": 2, "trial": 2, "S": "01 02 10 11 20 22 33 44 55 ", "d": 5, "c2": 3, "nhyps": 0, "result": "FEASIBLE", "sec": 0.3, "cuts": 31}
+{"k": 2, "trial": 2, "S": "01 02 10 11 20 22 33 44 55 ", "d": 5, "c2": 4, "nhyps": 0, "result": "FEASIBLE", "sec": 0.3, "cuts": 36}
+{"k": 2, "trial": 3, "S": "00 01 11 12 20 22 33 35 44 45 53 54 ", "d": 0, "c2": 1, "nhyps": 0, "result": "FEASIBLE", "sec": 0.4, "cuts": 37}
+{"k": 2, "trial": 3, "S": "00 01 11 12 20 22 33 35 44 45 53 54 ", "d": 0, "c2": 2, "nhyps": 0, "result": "FEASIBLE", "sec": 0.4, "cuts": 33}
+{"k": 2, "trial": 3, "S": "00 01 11 12 20 22 33 35 44 45 53 54 ", "d": 1, "c2": 0, "nhyps": 0, "result": "FEASIBLE", "sec": 0.4, "cuts": 30}
+{"k": 2, "trial": 3, "S": "00 01 11 12 20 22 33 35 44 45 53 54 ", "d": 1, "c2": 2, "nhyps": 0, "result": "FEASIBLE", "sec": 0.4, "cuts": 39}
+{"k": 2, "trial": 3, "S": "00 01 11 12 20 22 33 35 44 45 53 54 ", "d": 2, "c2": 0, "nhyps": 0, "result": "FEASIBLE", "sec": 0.5, "cuts": 32}
+{"k": 2, "trial": 3, "S": "00 01 11 12 20 22 33 35 44 45 53 54 ", "d": 2, "c2": 1, "nhyps": 0, "result": "FEASIBLE", "sec": 0.4, "cuts": 30}
+{"k": 3, "scheme": "diag", "trial": 1, "S": "00 01 10 12 21 22 33 44 55 ", "d": 3, "c2": 4, "nhyps": 6, "result": "FEASIBLE", "sec": 0.5, "cuts": 32}
+{"k": 3, "scheme": "diag", "trial": 1, "S": "00 01 10 12 21 22 33 44 55 ", "d": 3, "c2": 5, "nhyps": 6, "result": "FEASIBLE", "sec": 0.5, "cuts": 31}
+{"k": 3, "scheme": "diag", "trial": 1, "S": "00 01 10 12 21 22 33 44 55 ", "d": 4, "c2": 3, "nhyps": 6, "result": "FEASIBLE", "sec": 0.3, "cuts": 37}
+{"k": 3, "scheme": "diag", "trial": 1, "S": "00 01 10 12 21 22 33 44 55 ", "d": 4, "c2": 5, "nhyps": 6, "result": "FEASIBLE", "sec": 0.3, "cuts": 31}
+{"k": 3, "scheme": "diag", "trial": 1, "S": "00 01 10 12 21 22 33 44 55 ", "d": 5, "c2": 3, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 32}
+{"k": 3, "scheme": "diag", "trial": 1, "S": "00 01 10 12 21 22 33 44 55 ", "d": 5, "c2": 4, "nhyps": 6, "result": "FEASIBLE", "sec": 0.4, "cuts": 38}
+{"k": 3, "scheme": "diag", "trial": 2, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 0, "c2": 1, "nhyps": 6, "result": "FEASIBLE", "sec": 0.7, "cuts": 43}
+{"k": 3, "scheme": "diag", "trial": 2, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 0, "c2": 2, "nhyps": 6, "result": "FEASIBLE", "sec": 0.6, "cuts": 35}
+{"k": 3, "scheme": "diag", "trial": 2, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 0, "c2": 5, "nhyps": 6, "result": "FEASIBLE", "sec": 0.3, "cuts": 29}
+{"k": 3, "scheme": "diag", "trial": 2, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 1, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 1.0, "cuts": 51}
+{"k": 3, "scheme": "diag", "trial": 2, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 2, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 0.1, "cuts": 26}
+{"k": 3, "scheme": "diag", "trial": 2, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 5, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 27}
+{"k": 3, "scheme": "diag", "trial": 3, "S": "00 02 11 12 20 21 33 35 44 53 55 ", "d": 0, "c2": 4, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 35}
+{"k": 3, "scheme": "diag", "trial": 3, "S": "00 02 11 12 20 21 33 35 44 53 55 ", "d": 3, "c2": 4, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 24}
+{"k": 3, "scheme": "diag", "trial": 3, "S": "00 02 11 12 20 21 33 35 44 53 55 ", "d": 4, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 24}
+{"k": 3, "scheme": "diag", "trial": 3, "S": "00 02 11 12 20 21 33 35 44 53 55 ", "d": 4, "c2": 3, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 24}
+{"k": 3, "scheme": "diag", "trial": 3, "S": "00 02 11 12 20 21 33 35 44 53 55 ", "d": 4, "c2": 5, "nhyps": 6, "result": "FEASIBLE", "sec": 0.5, "cuts": 49}
+{"k": 3, "scheme": "diag", "trial": 3, "S": "00 02 11 12 20 21 33 35 44 53 55 ", "d": 5, "c2": 4, "nhyps": 6, "result": "FEASIBLE", "sec": 0.5, "cuts": 49}
+{"k": 3, "scheme": "diag", "trial": 4, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 0, "c2": 1, "nhyps": 6, "result": "FEASIBLE", "sec": 0.8, "cuts": 43}
+{"k": 3, "scheme": "diag", "trial": 4, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 0, "c2": 2, "nhyps": 6, "result": "FEASIBLE", "sec": 0.6, "cuts": 35}
+{"k": 3, "scheme": "diag", "trial": 4, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 0, "c2": 5, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 29}
+{"k": 3, "scheme": "diag", "trial": 4, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 1, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 0.7, "cuts": 51}
+{"k": 3, "scheme": "diag", "trial": 4, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 2, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 26}
+{"k": 3, "scheme": "diag", "trial": 4, "S": "00 11 12 21 22 34 35 43 44 53 55 ", "d": 5, "c2": 0, "nhyps": 6, "result": "FEASIBLE", "sec": 0.2, "cuts": 27}

@@ -1,0 +1,10 @@
+# written by lean/scripts/std_pools.py
+9035507f0d52f6e2fe0dd15975605e0b  ../../../prover/lanes/LQH/uni2_state/engine.pkl
+34a81f6267d8b95272858897ded9fe6c  ../../../prover/lanes/LQH/uni4_state/engine4.pkl
+6f125832d3198ac1d782a5db8bb3506d  ../../../prover/lanes/LQH/qa_state/state_af.pkl
+9008b9cd45d419a82d2484f887dff433  pool3_off.txt  (2769 cuts; from LQH/uni2_state/engine.pkl cuts_off, LQH cuts_md5 f460f2d11f4912874ac98a90d8667cb3)
+6112c0cfb2a25265e4dbea090335be4a  pool3_diag.txt  (3353 cuts; from LQH/uni2_state/engine.pkl cuts_diag, LQH cuts_md5 e13fc4ceb65beed17740a577a643fe21)
+ae3e479384dd79976c9c41f7aec01426  pool4_off.txt  (4387 cuts; from LQH/uni4_state/engine4.pkl cuts_off)
+f93ac9470b4cf24a280402e920028f17  pool4_diag.txt  (6605 cuts; from LQH/uni4_state/engine4.pkl cuts_diag)
+b3fbfb1b1385de906cafb5f973686bb2  af3_off.txt  (3383 cuts; from LQH/qa_state/state_af.pkl engine cuts_off)
+64677bf7156dfb9b45e973b6b1aaba41  af3_diag.txt  (3676 cuts; from LQH/qa_state/state_af.pkl engine cuts_diag)

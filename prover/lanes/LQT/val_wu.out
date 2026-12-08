@@ -1,0 +1,6 @@
+{
+ "U (only words equal to u on the target class qualify... w = u works): FEASIBLE": 24,
+ "U: model has D_uw diagonal on the covered class (w = u there)": 15,
+ "V (w = v works): FEASIBLE": 24,
+ "X control (impossible): INFEASIBLE": 8
+}

@@ -1,0 +1,17 @@
+list entries 825287
+orbits distinct: True
+total support: 825287  forcing: 0  sc: 72
+class (a) non-forcing list (non-sc, a diagonal cell missing): 737157  class (b): 88058
+refereed batches: 261 {'M1_diag': 1, 'S1_off': 28, 'M2_diag': 8, 'M2_off': 1, 'S1_diag': 223}  not refereed: []
+classes killed by refereed batches: 737103
+    M1_diag 66
+    M2_diag 1116
+    M2_off 6
+    S1_diag 666006
+    S1_off 69909
+killed classes outside class (a) list: 0
+killed at two tables: 0
+class (a) entries not killed by a refereed batch: 54
+residue_final.json: entries 54 distinct classes 54  equal to the not-killed set: True
+lane table: status_r3 == 5 equals the not-killed set: True
+lane status counts: S1 735915 M1 66 M2 1122 left 54  status -1 (not class a): 88130  equals ~clsA: True

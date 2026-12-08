@@ -1,0 +1,13 @@
+{"cert": "star_g1_12_ac.json", "centre": 1, "leaves": [1, 1, 1, 1], "N": 30, "full": "UNSAT", "full_sec": 0.7, "unit_clauses": 15, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 2, "leaves": [1, 1, 1, 1], "N": 36, "full": "UNSAT", "full_sec": 0.7, "unit_clauses": 17, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 1, "leaves": [1, 1, 1, 2], "N": 36, "full": "UNSAT", "full_sec": 1.1, "unit_clauses": 18, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 3, "leaves": [1, 1, 1, 1], "N": 42, "full": "UNSAT", "full_sec": 1.4, "unit_clauses": 19, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 1, "leaves": [1, 2, 2, 2], "N": 48, "full": "UNSAT", "full_sec": 2.5, "unit_clauses": 25, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 1, "leaves": [2, 2, 2, 2], "N": 54, "full": "UNSAT", "full_sec": 3.3, "unit_clauses": 28, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 1, "leaves": [1, 1, 1, 5], "N": 54, "full": "UNSAT", "full_sec": 2.9, "unit_clauses": 27, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_g1_12_ac.json", "centre": 5, "leaves": [1, 1, 1, 1], "N": 54, "full": "UNSAT", "full_sec": 3.6, "unit_clauses": 23, "tree_without_row": "SAT", "node1_with_row": "SAT"}
+{"cert": "star_am_34.json", "centre": 1, "leaves": [1, 1, 1, 1], "N": 30, "full": "UNSAT", "full_sec": 0.0, "unit_clauses": 5, "tree_without_row": "SAT", "node1_with_row": "UNSAT"}
+{"cert": "star_am_34.json", "centre": 2, "leaves": [1, 1, 1, 1], "N": 36, "full": "UNSAT", "full_sec": 0.0, "unit_clauses": 6, "tree_without_row": "SAT", "node1_with_row": "UNSAT"}
+{"cert": "star_am_34.json", "centre": 1, "leaves": [1, 2, 2, 2], "N": 48, "full": "UNSAT", "full_sec": 0.1, "unit_clauses": 8, "tree_without_row": "SAT", "node1_with_row": "UNSAT"}
+{"cert": "star_am_34.json", "centre": 1, "leaves": [2, 2, 2, 2], "N": 54, "full": "UNSAT", "full_sec": 0.0, "unit_clauses": 9, "tree_without_row": "SAT", "node1_with_row": "UNSAT"}
+{"cert": "star_am_34.json", "centre": 1, "leaves": [1, 1, 1, 5], "N": 54, "full": "UNSAT", "full_sec": 0.0, "unit_clauses": 9, "tree_without_row": "SAT", "node1_with_row": "UNSAT"}

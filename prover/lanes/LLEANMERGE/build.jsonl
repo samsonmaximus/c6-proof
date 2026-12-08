@@ -1,0 +1,11 @@
+{"date": "2026-11-29", "targets": "Erdos811.Pprime.Axioms", "wall_s": 131.28, "user_s": 141.01, "sys_s": 38.07, "maxrss_MB": 4475, "exit": 0, "cores": "2,3 nice 10"}
+{"date": "2026-11-29", "targets": "QA.Cert.F0,P001,Bridge,Counts,Sound", "wall_s": 22.43, "user_s": 26.66, "sys_s": 11.39, "maxrss_MB": 4525, "exit": 0, "cores": "2,3 nice 10"}
+{"date": "2026-11-29", "targets": "QA.Axioms,QA.Tests", "wall_s": 26.65, "user_s": 18.66, "sys_s": 7.31, "maxrss_MB": 4318, "exit": 0, "cores": "2,3 nice 10"}
+{"date": "2026-11-29", "targets": "Remaining.Axioms,Remaining.ClassA", "wall_s": 26.92, "user_s": 18.62, "sys_s": 8.05, "maxrss_MB": 4424, "exit": 0, "cores": "2,3 nice 10"}
+{"date": "2026-11-29", "targets": "Erdos811 (root)", "wall_s": 16.0, "user_s": 11.03, "sys_s": 4.81, "maxrss_MB": 4361, "exit": 0, "cores": "2,3 nice 10"}
+{"date": "2026-11-29", "targets": "QA.Cert chunk (60 or 34 modules)", "wall_s": 66.79, "user_s": 82.28, "sys_s": 46.07, "maxrss_MB": 1867, "exit": 0}
+{"date": "2026-11-29", "targets": "QA.Cert chunk (60 or 34 modules)", "wall_s": 72.24, "user_s": 86.47, "sys_s": 45.91, "maxrss_MB": 1859, "exit": 0}
+{"date": "2026-11-29", "targets": "QA.Cert chunk (60 or 34 modules)", "wall_s": 69.37, "user_s": 84.96, "sys_s": 49.74, "maxrss_MB": 1845, "exit": 0}
+{"date": "2026-11-29", "targets": "QA.Cert chunk (60 or 34 modules)", "wall_s": 66.84, "user_s": 83.33, "sys_s": 47.7, "maxrss_MB": 1849, "exit": 0}
+{"date": "2026-11-29", "targets": "QA.Cert chunk (60 or 34 modules)", "wall_s": 66.38, "user_s": 82.36, "sys_s": 47.05, "maxrss_MB": 1851, "exit": 0}
+{"date": "2026-11-29", "targets": "QA.Cert chunk (60 or 34 modules)", "wall_s": 39.87, "user_s": 47.18, "sys_s": 28.58, "maxrss_MB": 1845, "exit": 0}

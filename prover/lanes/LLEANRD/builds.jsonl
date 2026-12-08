@@ -1,0 +1,18 @@
+{"target": "Erdos811.Cert.RowDichSingles.Check0", "ok": true, "wall": 9.9, "cpu": 7.1, "maxrss_mb": 669, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check0 (7.4s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check1", "ok": true, "wall": 7.6, "cpu": 5.8, "maxrss_mb": 661, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check1 (5.8s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check2", "ok": true, "wall": 9.6, "cpu": 7.1, "maxrss_mb": 671, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check2 (7.4s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check3", "ok": true, "wall": 8.4, "cpu": 6.6, "maxrss_mb": 683, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check3 (6.6s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check4", "ok": true, "wall": 7.1, "cpu": 5.1, "maxrss_mb": 683, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check4 (4.5s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check5", "ok": true, "wall": 6.1, "cpu": 4.9, "maxrss_mb": 683, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check5 (4.3s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check6", "ok": true, "wall": 13.8, "cpu": 10.5, "maxrss_mb": 686, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check6 (11s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check7", "ok": true, "wall": 27.5, "cpu": 19.9, "maxrss_mb": 779, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check7 (25s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Check8", "ok": true, "wall": 11.0, "cpu": 7.5, "maxrss_mb": 779, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.Check8 (9.1s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.All", "ok": true, "wall": 19.2, "cpu": 20.0, "maxrss_mb": 4314, "built": ["\u26a0 [18395/18396] Built Erdos811.Cert.RowDichSingles.All (9.4s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.OthersCheck", "ok": true, "wall": 121.5, "cpu": 4.9, "maxrss_mb": 664, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.OthersCheck (4.1s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.Others", "ok": true, "wall": 11.8, "cpu": 11.8, "maxrss_mb": 4035, "built": ["\u26a0 [18361/18362] Built Erdos811.Cert.RowDichSingles.Others (3.1s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.OthersS5c", "ok": true, "wall": 117.7, "cpu": 115.3, "maxrss_mb": 1100, "built": ["\u2714 [28/29] Built Erdos811.Cert.RowDichSingles.OthersS5c (116s)"]}
+{"target": "Erdos811.Cert.RowDichSingles.All", "ok": true, "wall": 72.8, "cpu": 21.5, "maxrss_mb": 4194, "built": ["\u26a0 [18403/18406] Built Erdos811.Cert.RowDichSingles.Others (4.5s)", "\u26a0 [18405/18406] Built Erdos811.Cert.RowDichSingles.All (8.4s)"]}
+{"target": "Erdos811.RowDich.Test", "ok": true, "wall": 12.2, "cpu": 1.4, "maxrss_mb": 657, "built": ["\u2714 [28/29] Built Erdos811.RowDich.Test (719ms)"]}
+{"target": "Erdos811.RowDich.Axioms", "ok": true, "wall": 46.3, "cpu": 11.6, "maxrss_mb": 4049, "built": ["\u26a0 [18407/18408] Built Erdos811.RowDich.Axioms (3.5s)"]}
+{"target": "Erdos811", "ok": true, "wall": 18.0, "cpu": 11.5, "maxrss_mb": 4019, "built": ["\u26a0 [18509/18511] Built Erdos811 (3.5s)"]}
+{"target": "Erdos811", "ok": true, "wall": 30.3, "cpu": 14.7, "maxrss_mb": 4034, "built": ["\u26a0 [18507/18511] Built Erdos811.Axioms (3.3s)", "\u26a0 [18509/18511] Built Erdos811 (3.1s)"]}

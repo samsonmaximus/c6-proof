@@ -1,0 +1,34 @@
+{
+ "HA": {
+  "classes": "12832018",
+  "labelled": "18235888590",
+  "parts": {
+   "33": {
+    "supports": 721505964,
+    "classes": "9802652",
+    "labelled": "13943071602"
+   },
+   "6": {
+    "supports": 82595238,
+    "classes": "3029366",
+    "labelled": "4292816988"
+   }
+  }
+ },
+ "HL": {
+  "classes": "179",
+  "labelled": "227070",
+  "parts": {
+   "33": {
+    "supports": 549,
+    "classes": "27",
+    "labelled": "15750"
+   },
+   "6": {
+    "supports": 1788,
+    "classes": "152",
+    "labelled": "211320"
+   }
+  }
+ }
+}

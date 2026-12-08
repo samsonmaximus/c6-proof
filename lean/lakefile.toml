@@ -1,0 +1,82 @@
+name = "Erdos811"
+version = "0.1.0"
+defaultTargets = ["Erdos811"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "Erdos811"
+
+# The computable part of the certificate engine (no Mathlib): compiled to native code and loaded
+# when the certificate theorems are elaborated, so that `native_decide` runs the checker compiled
+# instead of in the interpreter.  This library must be declared AFTER `Erdos811`: of two
+# libraries that contain a module, Lake takes the one declared last.
+[[lean_lib]]
+name = "Erdos811Engine"
+roots = ["Erdos811.Lrat", "Erdos811.Masks", "Erdos811.Engine.Defs", "Erdos811.Engine.Cert", "Erdos811.Engine.Cube"]
+precompileModules = true
+
+[[lean_exe]]
+name = "lratcheck"
+root = "LratCheck"
+
+[[lean_exe]]
+name = "engine"
+root = "EngineMain"
+
+# The decoder of the compact LRAT encoding (Erdos811/LratZ.lean, lane L-LEAN-G), compiled to native
+# code like the engine; a separate library, so that the engine library and the modules built
+# against it are not rebuilt.
+[[lean_lib]]
+name = "Erdos811Zip"
+roots = ["Erdos811.LratZ"]
+precompileModules = true
+
+# The standard instances of class (a) (lane L-LEAN-STD, Erdos811/Std/Check.lean): the computable
+# part (no Mathlib), compiled to native code like the engine; a separate library so that no
+# existing module is rebuilt.
+[[lean_lib]]
+name = "Erdos811Std"
+roots = ["Erdos811.Std.Check"]
+precompileModules = true
+
+[[lean_exe]]
+name = "stdengine"
+root = "StdMain"
+
+# P′ (lane L-LEAN-P, merged from `lean_p/` by lane L-LEAN-MERGE): the computable part of the P′ checker
+# (no Mathlib), compiled to native code like the engine; a separate library so that no existing module
+# is rebuilt.
+[[lean_lib]]
+name = "Erdos811Pp"
+roots = ["Erdos811.Pprime.Clauses", "Erdos811.Pprime.Reps", "Erdos811.Pprime.Enum"]
+precompileModules = true
+
+[[lean_exe]]
+name = "ppcube"
+root = "PpMain"
+
+# Class (a) completeness (lane L-LEAN-QA, merged from `lean_qa/` by lane L-LEAN-MERGE).  Its computable
+# modules `Erdos811.QA.Inflate`, `Core`, `Tree`, `FData`, `Pieces` were already in `lean/` as modules of
+# the library `Erdos811` (copied by lane L-LEAN-STD, imported by built modules of that lane); putting them
+# into a precompiled library would rebuild those.  Instead the modules that run `native_decide` on them
+# (the 335 certificate modules `Erdos811.QA.Cert.*`, the closed computations of `Bridge` and `Counts`, the
+# negative tests) form this library, which loads the five modules' own shared libraries (`dynlibs`), so
+# that `native_decide` runs them as native code.
+[[lean_lib]]
+name = "Erdos811QaCert"
+roots = ["Erdos811.QA.Bridge", "Erdos811.QA.Counts", "Erdos811.QA.Tests"]
+globs = ["Erdos811.QA.Cert.+", "Erdos811.QA.Bridge", "Erdos811.QA.Counts", "Erdos811.QA.Tests"]
+dynlibs = ["+Erdos811.QA.Inflate:dynlib", "+Erdos811.QA.Core:dynlib", "+Erdos811.QA.Tree:dynlib", "+Erdos811.QA.FData:dynlib", "+Erdos811.QA.Pieces:dynlib"]
+
+[[lean_exe]]
+name = "qadump"
+root = "QADump"

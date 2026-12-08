@@ -1,0 +1,6 @@
+classes 532556
+covered by some run 531978 (99.89 %)
+FEASIBLE at depth 1, not covered 531
+undecided only 47
+not yet processed 0
+runs with cubes that have no certified batch yet (cubes): epA_26(21) epB_26(32) s7(60) s8(41)

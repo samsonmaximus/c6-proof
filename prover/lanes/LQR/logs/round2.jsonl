@@ -1,0 +1,7 @@
+{"idx": 19, "scheme": "diag", "region": [1, 2], "d": 1, "c2": 5, "result": "INFEASIBLE", "cert": "certs/r19_reg12_T15.json", "orbit": [[1, 2]], "sec": 13.0, "cuts": 519, "xh": "", "round": 2}
+{"idx": 19, "scheme": "diag", "region": [1, 2], "d": 2, "c2": 5, "result": "INFEASIBLE", "cert": "certs/r19_reg12_T25.json", "orbit": [[1, 2]], "sec": 13.2, "cuts": 551, "xh": "", "round": 2}
+{"idx": 10, "scheme": "diag", "region": [0, 1], "d": 0, "c2": 3, "result": "INFEASIBLE", "cert": "certs/r10_reg01_T03.json", "orbit": [[0, 1]], "sec": 39.6, "cuts": 1416, "xh": "", "round": 2}
+{"idx": 10, "scheme": "diag", "region": [3, 5], "d": 3, "c2": 4, "result": "INFEASIBLE", "cert": "certs/r10_reg35_T34.json", "orbit": [[3, 5], [4, 5]], "sec": 5.6, "cuts": 207, "xh": "", "round": 2}
+{"idx": 4, "scheme": "diag", "region": [3, 4], "d": 1, "c2": 5, "result": "INFEASIBLE", "cert": "certs/r4_reg34_T15.json", "orbit": [[3, 4], [3, 5], [4, 5]], "sec": 49.3, "cuts": 1569, "xh": "", "round": 2}
+{"idx": 8, "scheme": "diag", "region": [4, 5], "d": 4, "c2": 2, "result": "INFEASIBLE", "cert": "certs/r8_reg45_T42.json", "orbit": [[4, 5]], "sec": 27.4, "cuts": 1379, "xh": "", "round": 2}
+{"idx": 4, "scheme": "diag", "region": [1, 2], "d": 1, "c2": 3, "result": "INFEASIBLE", "cert": "certs/r4_reg12_T13.json", "orbit": [[1, 2]], "sec": 959.7, "cuts": 4270, "xh": "", "round": 2}

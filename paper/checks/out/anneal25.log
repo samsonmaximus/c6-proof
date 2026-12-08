@@ -1,0 +1,2 @@
+annealed n=25 seed=1 (60000 steps) n=25 colour-degree range [4,4] rainbow_C6=76377 (fraction of all 6-cycles 0.00719; uniform random colouring: 0.01543) nearest_split_bad_edges<=18
+annealed n=25 seed=2 (60000 steps) n=25 colour-degree range [4,4] rainbow_C6=75851 (fraction of all 6-cycles 0.00714; uniform random colouring: 0.01543) nearest_split_bad_edges<=18

@@ -1,0 +1,48 @@
+nice -n 10 timeout 300 python3 rscan3.py 1055 act:0,1 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 300 python3 rscan3.py 1055 act:0,2 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 300 python3 rscan3.py 1055 act:0,3 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 300 python3 rscan3.py 1055 act:1,3 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 1055 act:1,2 25 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 600 python3 rscan3.py 1055 act:1,2 15 fam=all sym first export resume l2=none >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 600 python3 rscan3.py 1055 act:2,3 15 fam=all sym first export resume l2=none >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 600 python3 rscan3.py 1055 act:3,4 15 fam=all sym first export resume l2=none >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 600 python3 rscan3.py 2004 act:1,2 15 fam=all sym first export resume l2=none >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 1055 act:2,3 25 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./q411free.sh
+./q55L1.sh
+./qempty.sh
+nice -n 10 timeout 330 python3 rscan3.py 1055 act:1,2 300 fam=L2g export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 330 python3 rscan3.py 1055 act:2,3 300 fam=L2g export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./qL1all.sh
+nice -n 10 timeout 90 python3 rscan3.py 1055 act:1,2 30 xh='03<=04' fam=L1 export >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 400 python3 rscan3.py 1055 act:1,2 150 xh='03<=04' firsts='11>3,33>1' first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./qpin1.sh
+./qgc.sh
+nice -n 10 timeout 600 python3 rscan3.py 1055 act:2,3 75 fam=pin1 sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+timeout 600 python3 rvq3.py 550 1055,2001 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rvq3.log 2>&1
+./qjj03.sh
+nice -n 10 timeout 600 python3 rscan3.py 1055 act:3,4 90 fam=pin1 sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+timeout 600 python3 rvq3.py 550 1055,2001 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rvq3.log 2>&1
+nice -n 10 timeout 700 python3 rkill3.py 5 4 10 1 > /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rkill3.log 2>&1
+./rxv.sh b1055_act12_33c5g5.json b1055_act23_44c2g5.json b1055_act34_22c3g5.json b2001_act01_44c1g1.json b2001_act04_11c4g4.json b2001_act12_44c1g1.json b2001_act14_11c4g4.json b2001_act03_11c2.json b2001_act03_11c4g14.json b1055_act01_00c1.json b1055_act13_00c1.json
+./rvalq2.sh b1055_act12_33c5g5.json b1055_act23_44c2g5.json b1055_act34_22c3g5.json b2001_act01_44c1g1.json b2001_act04_11c4g4.json b2001_act12_44c1g1.json b2001_act14_11c4g4.json b2001_act03_11c2.json b2001_act03_11c4g14.json
+./q4gc_a.sh
+./qxw3.sh
+nice -n 10 timeout 100 python3 rscan3.py 2004 act:0,1 20 fam=L1 export >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 100 python3 rscan3.py 2004 act:1,2 60 fam=L1 export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./qstar.sh
+./qstar2.sh
+nice -n 10 timeout 1190 python3 rscan3.py 2004 ord:1234 100 fam=pin1 sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./q411pin1.sh
+./q411L2o.sh
+nice -n 10 timeout 260 python3 rscan3.py 2004 act:1,2 200 fam=L2pin export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 260 python3 rscan3.py 2004 act:1,2 200 fam=L2c export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 700 python3 rscan3.py 2004 act:1,2 130 fam=full sym export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./q411gac.sh
+./q411gac2.sh
+timeout 1150 python3 rvq3.py 1050 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rvq3.log 2>&1
+./qstarwl.sh
+./qxw3b.sh
+./rxv.sh b100017_free_22c3x0123.json b100001_act12_L1.json b100002_act12_L1.json b100003_act12_L1.json b100010_act03_L1.json b100011_act12_L1.json b100012_act12_L1.json b100019_act12_L1.json b100023_act12_L1.json b100053_act02_L1.json b100001_act13_44c5g45.json b100011_act03_44c5g45.json b100011_act13_44c5g45.json b100012_act03_44c5g45.json b100019_act23_44c5g45.json b100023_act03_44c5g45.json b100053_act23_44c5g45.json b100002_act13_44c5g45.json b100003_act13_44c5g45.json b100012_act23_44c5g45.json b100023_act13_44c5g45.json b2004_act01_L1.json b2001_act03_11c2x.json b2004_free_11le00_l2none_00c1.json
+./rvalq2.sh b100017_free_22c3x0123.json b100001_act13_44c5g45.json b100011_act03_44c5g45.json b100011_act13_44c5g45.json b100012_act03_44c5g45.json b100019_act23_44c5g45.json b100023_act03_44c5g45.json b100053_act23_44c5g45.json b100002_act13_44c5g45.json b100003_act13_44c5g45.json b100012_act23_44c5g45.json b100023_act13_44c5g45.json
+./q42gac.sh

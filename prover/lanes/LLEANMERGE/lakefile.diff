@@ -1,0 +1,35 @@
+--- /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lakefile.toml.orig	2026-11-29 07:12:33.860611623 +0000
++++ lean/lakefile.toml	2026-11-29 07:12:45.348829761 +0000
+@@ -51,3 +51,32 @@
+ [[lean_exe]]
+ name = "stdengine"
+ root = "StdMain"
++
++# P′ (lane L-LEAN-P, merged from `lean_p/` by lane L-LEAN-MERGE): the computable part of the P′ checker
++# (no Mathlib), compiled to native code like the engine; a separate library so that no existing module
++# is rebuilt.
++[[lean_lib]]
++name = "Erdos811Pp"
++roots = ["Erdos811.Pprime.Clauses", "Erdos811.Pprime.Reps", "Erdos811.Pprime.Enum"]
++precompileModules = true
++
++[[lean_exe]]
++name = "ppcube"
++root = "PpMain"
++
++# Class (a) completeness (lane L-LEAN-QA, merged from `lean_qa/` by lane L-LEAN-MERGE).  Its computable
++# modules `Erdos811.QA.Inflate`, `Core`, `Tree`, `FData`, `Pieces` were already in `lean/` as modules of
++# the library `Erdos811` (copied by lane L-LEAN-STD, imported by built modules of that lane); putting them
++# into a precompiled library would rebuild those.  Instead the modules that run `native_decide` on them
++# (the 335 certificate modules `Erdos811.QA.Cert.*`, the closed computations of `Bridge` and `Counts`, the
++# negative tests) form this library, which loads the five modules' own shared libraries (`dynlibs`), so
++# that `native_decide` runs them as native code.
++[[lean_lib]]
++name = "Erdos811QaCert"
++roots = ["Erdos811.QA.Bridge", "Erdos811.QA.Counts", "Erdos811.QA.Tests"]
++globs = ["Erdos811.QA.Cert.+", "Erdos811.QA.Bridge", "Erdos811.QA.Counts", "Erdos811.QA.Tests"]
++dynlibs = ["+Erdos811.QA.Inflate:dynlib", "+Erdos811.QA.Core:dynlib", "+Erdos811.QA.Tree:dynlib", "+Erdos811.QA.FData:dynlib", "+Erdos811.QA.Pieces:dynlib"]
++
++[[lean_exe]]
++name = "qadump"
++root = "QADump"

@@ -1,0 +1,172 @@
+[
+ {
+  "line": 5,
+  "tag": "uni_nfd_L2_diag_0_66",
+  "position": 10,
+  "list_index": 7804,
+  "image": 15329348233,
+  "cuts": 3353,
+  "active_cuts": 725,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   false,
+   1
+  ]
+ },
+ {
+  "line": 15,
+  "tag": "uni4_r3_off_0_6",
+  "position": 3,
+  "list_index": 10378,
+  "image": 22081130695,
+  "cuts": 4387,
+  "active_cuts": 1491,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   true,
+   1
+  ]
+ },
+ {
+  "line": 14,
+  "tag": "uni4_r3_diag_0_150",
+  "position": 77,
+  "list_index": 1151,
+  "image": 12294670497,
+  "cuts": 6605,
+  "active_cuts": 1958,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   true,
+   1
+  ]
+ },
+ {
+  "line": 7,
+  "tag": "uni4_r3_diag_1050_66",
+  "position": 40,
+  "list_index": 631669,
+  "image": 29813000353,
+  "cuts": 6605,
+  "active_cuts": 1909,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   true,
+   1
+  ]
+ },
+ {
+  "line": 6,
+  "tag": "uni_nfd_L1_off_0_3000",
+  "position": 1500,
+  "list_index": 15412,
+  "image": 12765644515,
+  "cuts": 2769,
+  "active_cuts": 882,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   false,
+   1
+  ]
+ },
+ {
+  "line": 33,
+  "tag": "uni_nfd_L1_off_42000_3000",
+  "position": 7,
+  "list_index": 565121,
+  "image": 11455188699,
+  "cuts": 2769,
+  "active_cuts": 850,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   false,
+   1
+  ]
+ },
+ {
+  "line": 42,
+  "tag": "uni_nfd_L1_off_69000_909",
+  "position": 500,
+  "list_index": 820339,
+  "image": 11153701422,
+  "cuts": 2769,
+  "active_cuts": 869,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   false,
+   1
+  ]
+ },
+ {
+  "line": 43,
+  "tag": "uni_nfd_L1_diag_0_3000",
+  "position": 0,
+  "list_index": 4,
+  "image": 4437639297,
+  "cuts": 3353,
+  "active_cuts": 339,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   true,
+   1
+  ]
+ },
+ {
+  "line": 150,
+  "tag": "uni_nfd_L1_diag_321000_3000",
+  "position": 2999,
+  "list_index": 389809,
+  "image": 6189459233,
+  "cuts": 3353,
+  "active_cuts": 784,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   true,
+   1
+  ]
+ },
+ {
+  "line": 264,
+  "tag": "uni_nfd_L1_diag_663000_3000",
+  "position": 1234,
+  "list_index": 823278,
+  "image": 13773999039,
+  "cuts": 3353,
+  "active_cuts": 1165,
+  "single_with_all_cuts": "UNSAT",
+  "single_without_active_cuts": "SAT",
+  "single_without_any_cut": "SAT",
+  "batch_without_active_cuts": "s SATISFIABLE",
+  "model_t": [
+   false,
+   1
+  ]
+ }
+]

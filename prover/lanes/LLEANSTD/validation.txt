@@ -1,0 +1,23 @@
+L-LEAN-STD validations (29 Nov 2026; none of them is used by a Lean theorem)
+
+1. Cut pools of record (lean/data/std/*.txt, written by lean/scripts/std_pools.py):
+   - pool3_off / pool3_diag: LQH cuts_md5 (md5 of pickle.dumps of the integer lists) = f460f2d1..., e13fc4ce...
+     as in LQH/results_uni.jsonl (asserted by std_pools.py).
+   - pool4_diag / pool4_off read back from the text files and fed to REF_45's encoder (r45lib.Std4 + batch_cnf)
+     give the batch CNF md5 of record: line 7 (uni4_r3_diag_1050_66) 5dadd0f58a2800fa4adaed9dac3b01a1 = REF_45 my_md5;
+     line 15 (M2 off) equal.
+   - af3_off / af3_diag read back and fed to r45lib.Std3 with the cubes of LQH/qa_state/state_af.pkl give the md5s of
+     record of the three forcing cube batches: b5c59ce9977546fe4397b6c139174667 (off L1),
+     b6172b50f7dc14c356f6de6ac8ddbd4b (diag L1), 716854f0696744a8d9470874954d7a30 (diag L2; record 716854f0...).
+2. Lean's clause sets (stdengine dimacs, no cubes) are satisfiable for all four standard cells and both values of the
+   rule; the 10 full split-compatible masks containing the standard cell are SAT for each of pool3_diag, pool3_off,
+   pool4_diag, pool4_off, af3_diag (non-vacuity).
+3. All 737,103 standard images of record (lean_qa data/qa/records.txt, tags 0..4) are refuted by Lean's clause set of
+   their table (std_cubes.py found a refuted cube for each; Lean re-checks the cubes and the matching).
+   All 355 cubes of cubesA are refuted by Lean's clause set with the af3 pools at their level (rule iff level 2).
+   All 179 listed supports, moved to standard position along their REF_24 row (af_rows.json), are refuted by
+   Lean's four-word clause set WITHOUT the rule of record (level S2) with the uni4 pools of record (173 diag, 6 off).
+4. A hazard met (not an error of any document): adding a precompiled root `Erdos811.Std.Cover` that imports
+   `Erdos811.QA.Pieces` made a build of a module importing it and Mathlib compile Mathlib's C files to shared objects
+   (17,709 objects, 221 MB in 10 min; stopped and the objects deleted).  The coverage functions were moved into
+   `Erdos811.Std.Check` instead.  Lanes that precompile lean_qa's engine modules in lean/ should watch for this.

@@ -1,0 +1,96 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}\usepackage{enumitem}\usepackage{tikz}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Rainbow hexagons in balanced 6-colourings: a two-page summary},pdfauthor={Samson Fraser}}
+\setlist{itemsep=1pt,topsep=2pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+\begin{document}
+\begin{center}{\large\bfseries Every balanced 6-colouring of a large complete graph contains a rainbow hexagon}\\[3pt]
+\emph{A two-page summary} \quad Samson Fraser, December 2026\end{center}
+
+\paragraph{The result.} Colour the edges of $K_{6d+1}$ with six colours so that every vertex meets exactly $d$
+edges of each colour. \textbf{Theorem.} \emph{For all large $d$ some 6-cycle has six edges of six different
+colours.} Erd\H{o}s and Tuza asked this in 1993 and suggested the answer might be no, as it is for $K_4$ (Clemen
+and Wagner, 2023). It is the case $G=C_6$ of Erd\H{o}s Problem~811. The theorem is sharp: minimum colour degree
+$d-1$ does not suffice.
+
+\paragraph{Why it is not obvious.} Take two halves $X,X^c$ and two sets $A,B$ of three colours; put the colours
+of $A$ inside the halves and the colours of $B$ between them. A rainbow $C_6$ would cross three times, and a
+cycle crosses an even number of times, so there is none. Exact balance would need $|X|=|X^c|=3d+1$, one vertex
+too many. With $|X|=3d$ every colour class still has minimum degree $d-1$. So a proof must use exact balance,
+and must handle colourings that are almost split. No averaging argument can do that.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.62,vtx/.style={circle,fill=black,inner sep=1.1pt}]
+\draw[rounded corners=8pt,fill=black!4] (-4.3,-1.2) rectangle (-1.3,1.2);
+\draw[rounded corners=8pt,fill=black!4] (1.3,-1.2) rectangle (4.3,1.2);
+\node at (-2.8,1.55) {\small$X$}; \node at (2.8,1.55) {\small$X^c$};
+\node[vtx] (x1) at (-3.6,0.6) {}; \node[vtx] (x2) at (-2.1,0.8) {}; \node[vtx] (x3) at (-3.3,-0.7) {}; \node[vtx] (x4) at (-2.0,-0.3) {};
+\node[vtx] (y1) at (2.1,0.7) {}; \node[vtx] (y2) at (3.6,0.5) {}; \node[vtx] (y3) at (2.2,-0.5) {}; \node[vtx] (y4) at (3.5,-0.8) {};
+\draw[thick] (x1)--(x2) (x1)--(x3) (x3)--(x4) (y1)--(y2) (y2)--(y4) (y3)--(y4);
+\draw[thick,dashed] (x2)--(y1) (x4)--(y3) (x4)--(y1);
+\node[align=left,font=\footnotesize] at (8.6,0.5) {solid: colours of $A$\\ dashed: colours of $B$};
+\begin{scope}[shift={(12.3,-1.25)},scale=0.42]
+\fill[black!30] (0,3) rectangle (3,6); \fill[black!30] (3,0) rectangle (6,3);
+\draw[step=1,black!40] (0,0) grid (6,6);
+\end{scope}
+\node[align=left,font=\footnotesize] at (17.6,0) {in a split, the joint\\ colour table of two\\ columns lives on two\\ $3\times3$ blocks};
+\end{tikzpicture}
+\end{center}
+
+\paragraph{The proof: stability method, three ideas.}
+\begin{enumerate}[leftmargin=1.5em]
+\item \emph{Exact balance makes the main terms cancel (paper \S3, three pages, elementary).} If a balanced
+colouring has a split with at most $10^{-5}n^2$ bad edges and $d\ge1000$, it has a rainbow $C_6$. Balance forces
+a bad edge $xy$ with a colour of $A$. Close it with one edge of each other $A$-colour inside the sides and a
+rainbow walk of three $B$-edges across. Counting such walks by inclusion and exclusion, the main terms cancel
+\emph{exactly because of balance}; what is left is twice the number of monochromatic walks, which Sidorenko's
+inequality for $P_4$ bounds below. So $xy$ lies in $\Omega(d^4)$ rainbow hexagons.
+\item \emph{A hexagon is three rows against three columns (\S\S4--6).} By compactness it suffices to prove the
+\textbf{structure theorem}: a balanced colour-graphon with no rainbow closed 6-walks is split. View it as an
+infinite symmetric matrix of colours. Each column is a \emph{word}, a colouring of the rows; two words have a
+$6\times6$ \emph{table}, their joint distribution. Rainbow-freeness is then a condition on the supports of the
+three tables of three words. In a split every table lives on two $3\times3$ blocks. Sampling finitely many
+columns keeps balance, rainbow-freeness, \emph{covering} (any colour pattern of positive measure on at most
+six words extends by every colour) and \emph{averaging} (some word does no worse than a random column on
+finitely many linear statistics). The theorem becomes two finite statements: every pair of words has a
+table on two blocks (\textbf{Pair Theorem}), and if every pair does, the family is split
+(\textbf{Local-to-Global Theorem}).
+\item \emph{LP duality turns masses into clauses (\S\S7--9).} Take a bad pair $(u,v)$ of least agreement. Its
+table is $\tfrac16$ times a doubly stochastic matrix, so its support is a union of permutations; up to symmetry
+there are $14{,}101{,}731$ supports to exclude. For each, covering produces new words; the masses of their row
+types satisfy linear equalities and, by minimality, inequalities; integer combinations of these give clauses
+(``some type in this set is present''); rainbow-freeness gives more clauses; a SAT solver refutes the clause
+set. The integers and the refutation form a \textbf{certificate}. Soundness of each kind of certificate is an
+ordinary theorem proved by hand. $13{,}567{,}681$ classes need one auxiliary word, and \S2.4 of the paper
+excludes one support completely by hand in half a page; $352$ hard classes need averaging. The
+Local-to-Global Theorem is reduced to $171$ refutations and a half-page argument (\S10).
+\end{enumerate}
+
+\paragraph{How we know it is true.}
+\begin{itemize}[leftmargin=1.5em]
+\item \textbf{Lean 4 with Mathlib.} The whole chain, from the certificates to the finite theorem, is
+formalized; the statement \texttt{erdos811\_C6\_proved} is four lines. There is no \texttt{sorry}. It uses
+$1{,}835$ \texttt{native\_decide} calls of checkers whose soundness is proved in Lean, so the Lean compiler is
+trusted. It rebuilds from a fresh clone in about three hours. Lean also proves that balanced colourings exist
+exactly for even $d$, so the theorem is not vacuous.
+\item \textbf{Independent re-verification.} Every certificate family was re-checked by separately written
+verifiers, with CaDiCaL and \texttt{drat-trim}; the census counts were reproduced by different programs.
+\item \textbf{Hand-checkable parts.} Sections 3--7 of the paper and the soundness proofs are conventional
+mathematics.
+\end{itemize}
+
+\paragraph{Status.} The proof was found, written and checked with the AI systems Claude Fable~5.2 and Claude
+Opus~5.5; the independent checks were separate AI sessions. The author takes full responsibility for it. The
+most useful things an expert could read are: the exact step (\S3); the sampling lemmas and the reduction to
+the two finite theorems (\S\S5--6); the cut rule and the soundness of certificates (\S7); and that the Lean
+statement says what the theorem says.
+
+\paragraph{Open problems.} An explicit $d_0$ (the exact step alone needs $d>960$; $d=2$ is verified by
+computer). A proof of the structure theorem without a computer. Whether $C_{2k}$ for odd $k\ge5$ behaves the
+same way; the parity obstruction is the same.
+
+\medskip\noindent\small Paper, Lean proof and all data: \url{https://github.com/samsonmaximus/c6-proof}
+\end{document}

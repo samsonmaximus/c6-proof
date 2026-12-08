@@ -1,0 +1,4739 @@
+{
+"counts": {
+"AW0 / ok": 71,
+"AW+pair / ok": 272,
+"AW+AVG / ok": 5
+},
+"rows": [
+{
+"cls": 3043,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3044,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3046,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3047,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3091,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3048,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3089,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3095,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3092,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3094,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3163,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3098,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3099,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3210,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 3202,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 3203,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 4275,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4267,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4281,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4279,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4256,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 4324,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4278,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4321,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4484,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4474,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 4292,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4492,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4490,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4342,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4719,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4705,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4487,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4819,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5106,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4682,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 4892,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 5110,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 4726,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5108,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5119,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5105,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5113,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5131,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5182,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5187,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5109,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5191,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5121,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5179,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5183,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5189,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5115,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5226,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5192,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5125,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5180,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5237,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5186,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5230,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5190,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5204,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5406,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5240,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5407,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5419,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5233,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5478,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5483,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5484,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 5517,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5242,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5520,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5413,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5706,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5482,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6137,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5485,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6308,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6320,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5522,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6329,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6359,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6150,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6441,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6445,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6528,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6800,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6322,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6830,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6437,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6909,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6520,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6835,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 7004,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 6829,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 8231,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 8229,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 6905,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 8233,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 8235,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 7757,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 9078,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 10505,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 9753,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 10519,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 8232,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11382,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+1,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 11384,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11390,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 8495,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 10125,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 11394,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11429,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 11400,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11381,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+1,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 11431,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 11463,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11389,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11469,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11471,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11610,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+1,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 11655,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 11399,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11430,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 11466,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11836,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 11830,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 14085,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 14083,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 11474,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 14329,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+1,
+3
+],
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 11690,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 16558,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 14082,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+1,
+3
+],
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 14086,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+1,
+3
+],
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 16639,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 17018,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 16537,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 17040,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 16630,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 16516,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+2,
+3
+],
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 18325,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 16930,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43043,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 17030,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 18320,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 16580,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 18335,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 43445,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 16928,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43474,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 17024,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 17046,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 18330,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 43791,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43064,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43917,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 45860,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 43447,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47653,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43519,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47656,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43828,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 45658,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 47693,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47725,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47730,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47739,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47787,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43443,
+"in_lane_table": true,
+"kind": "AW+AVG",
+"theta": "1.02",
+"files": 12,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47859,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47922,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48222,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48342,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48657,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49935,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 49938,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47654,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47665,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49972,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47694,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49982,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47726,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50040,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47731,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47740,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50046,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47846,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47860,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47995,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48236,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48356,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48665,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49936,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49943,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43458,
+"in_lane_table": true,
+"kind": "AW+AVG",
+"theta": "1.02",
+"files": 12,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49973,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 43545,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 43854,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 45686,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 50034,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47652,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47655,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50044,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 47688,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50065,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50153,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47724,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50709,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47729,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50842,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47732,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50881,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50129,
+"in_lane_table": true,
+"kind": "AW+AVG",
+"theta": "2.04",
+"files": 12,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 51475,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47741,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50490,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52144,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50731,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47855,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52154,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50873,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52223,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47864,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 51205,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52402,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48016,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52143,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52458,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48335,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52150,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52723,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 48357,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52214,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 53202,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49366,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52261,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 53747,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49937,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 52422,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54262,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49945,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54552,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52721,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 49978,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 55169,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52917,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50037,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 53517,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 55988,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50045,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 59171,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54261,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50123,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 64111,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54551,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 80095,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50451,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 133525,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 54818,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 135971,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 50710,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 55986,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 136001,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50865,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 140236,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 58621,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143020,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 63586,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 51199,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 80087,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52100,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143047,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 133523,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 52147,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143749,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 135970,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 52213,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 250989,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 4525,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52232,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 135997,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 5528,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 140223,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52413,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 7764,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 18342,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 142972,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52657,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143036,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 47684,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52915,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143701,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 250763,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 53316,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 434606,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54260,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 5519,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54550,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 7276,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 18286,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 54553,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 55522,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 55989,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 59760,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 64112,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 133521,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 135959,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+1,
+4
+],
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 135996,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 140187,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 142428,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143028,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143377,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143783,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 50720,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 423478,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+],
+[
+4,
+5
+]
+],
+"issues": []
+},
+{
+"cls": 4749,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52919,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 6868,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 14084,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+1,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 63615,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 18356,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [],
+"issues": []
+},
+{
+"cls": 49981,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 69924,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52668,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 84495,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 55767,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 69873,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 76727,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 136058,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 142429,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 143065,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 280956,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+2,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 495372,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+1,
+5
+],
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 140181,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 143027,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 251113,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+3,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 292478,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+1,
+2
+]
+],
+"issues": []
+},
+{
+"cls": 69497,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 70206,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 113293,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "2.04",
+"files": 8,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 140258,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+3
+]
+],
+"issues": []
+},
+{
+"cls": 143048,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 277033,
+"in_lane_table": true,
+"kind": "AW+pair",
+"theta": "1.02",
+"files": 8,
+"aw_lower_50t": 51,
+"low_upper_50t": [
+"51"
+],
+"order": [
+[
+2,
+4
+]
+],
+"issues": []
+},
+{
+"cls": 298286,
+"in_lane_table": true,
+"kind": "AW0",
+"theta": null,
+"files": 6,
+"aw_lower_50t": 0,
+"low_upper_50t": [],
+"order": [
+[
+1,
+2
+]
+],
+"issues": []
+},
+{
+"cls": 53192,
+"in_lane_table": false,
+"kind": "AW+AVG",
+"theta": "2.04",
+"files": 12,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+},
+{
+"cls": 52146,
+"in_lane_table": false,
+"kind": "AW+AVG",
+"theta": "2.04",
+"files": 12,
+"aw_lower_50t": 102,
+"low_upper_50t": [
+"102"
+],
+"order": [],
+"issues": []
+}
+]
+}

@@ -1,0 +1,20 @@
+{
+ "3-word off configs": 1005,
+ "3-word off active cut clauses": 791040,
+ "3-word off rule holds": 376,
+ "3-word VIOLATED clauses": 0,
+ "3-word RF mismatch": 0,
+ "3-word diag configs": 479,
+ "3-word diag active cut clauses": 387542,
+ "3-word diag rule holds": 93,
+ "3 no row": 16,
+ "4-word off configs": 850,
+ "4-word off active cut clauses": 1069965,
+ "4-word off rule holds": 124,
+ "4-word VIOLATED clauses": 0,
+ "4-word RF mismatch": 0,
+ "4-word diag configs": 462,
+ "4-word diag active cut clauses": 708074,
+ "4-word diag rule holds": 26,
+ "4 no row": 188
+}

@@ -1,0 +1,7 @@
+{"d": 1, "c2": 2, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 269, "cuts": 490, "unverified": 0, "stat": {"stage1": 469, "stage2": 2}, "sec"
+{"d": 2, "c2": 1, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 214, "cuts": 393, "unverified": 0, "stat": {"stage1": 373, "stage2": 1}, "sec"
+{"d": 2, "c2": 3, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 177, "cuts": 497, "unverified": 0, "stat": {"stage1": 478}, "sec": 8.4, "D": {
+{"d": 1, "c2": 5, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "INFEASIBLE", "it": 202, "cuts": 220, "unverified": 0, "stat": {"stage1": 201}, "sec": 4.9}
+{"d": 5, "c2": 1, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "INFEASIBLE", "it": 199, "cuts": 217, "unverified": 0, "stat": {"stage1": 198}, "sec": 4.1}
+{"d": 2, "c2": 5, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 102, "cuts": 238, "unverified": 0, "stat": {"stage1": 219}, "sec": 3.9, "D": {
+{"d": 5, "c2": 2, "n": [2, 15, 15, 15], "centre": null, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 77, "cuts": 169, "unverified": 0, "stat": {"stage1": 150}, "sec": 2.6, "D": {"

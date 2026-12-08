@@ -1,0 +1,458 @@
+{
+"cls": 47637,
+"grid": [
+"0",
+"1/5",
+"2/5",
+"3/5",
+"4/5",
+"1"
+],
+"closed_for_sample_families": false,
+"hi": true,
+"AW_files": [
+"c47637_thi_AW_s00c0_none.json",
+"c47637_thi_AW_s00c1_none.json",
+"c47637_thi_AW_s00c2_none.json",
+"c47637_thi_AW_s00c3_none.json",
+"c47637_thi_AW_s00c4_none.json",
+"c47637_thi_AW_s00c5_none.json"
+],
+"cells": [
+{
+"cell": [
+[
+"0",
+"1/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_0to1o5_3o5to4o5_4o5to1",
+"by": "AVG",
+"files": [
+"c47637_cell_0to1o5_3o5to4o5_4o5to1_AVG_c0.json",
+"c47637_cell_0to1o5_3o5to4o5_4o5to1_AVG_c1.json",
+"c47637_cell_0to1o5_3o5to4o5_4o5to1_AVG_c2.json",
+"c47637_cell_0to1o5_3o5to4o5_4o5to1_AVG_c3.json",
+"c47637_cell_0to1o5_3o5to4o5_4o5to1_AVG_c4.json",
+"c47637_cell_0to1o5_3o5to4o5_4o5to1_AVG_c5.json"
+],
+"md5": [
+"04f517edbb8fd43819a47691e697362f",
+"fada9d8f4168e2d56504707cf702fb2e",
+"bd76721ad6f87c4969d473407fe56898",
+"624335a1aaaebf16980bfaca319f743c",
+"b7e2aee0a69b19afc4b7abd9c31fe572",
+"863b44c8de577625e33cd8e81a6a3488"
+],
+"loop": {
+"status": "EXCLUDED",
+"it": 4,
+"pool": 16,
+"margin": 1.0
+}
+},
+{
+"cell": [
+[
+"0",
+"1/5"
+],
+[
+"4/5",
+"1"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_0to1o5_4o5to1_4o5to1",
+"by": "pair",
+"files": [
+"c47637_free_cell_0to1o5_4o5to1_4o5to1_C1_z00a1_u24v24_ac.json",
+"c47637_free_cell_0to1o5_4o5to1_4o5to1_C2_t33c5_z00r0.json"
+],
+"md5": [
+"854d343c2b27c5265703fb8a64d12db5",
+"80f7e86ef87ecf02aa672bdf18cf7575"
+],
+"loop": null
+},
+{
+"cell": [
+[
+"1/5",
+"2/5"
+],
+[
+"2/5",
+"3/5"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_1o5to2o5_2o5to3o5_4o5to1",
+"by": "AVG",
+"files": [
+"c47637_cell_1o5to2o5_2o5to3o5_4o5to1_AVG_c0.json",
+"c47637_cell_1o5to2o5_2o5to3o5_4o5to1_AVG_c1.json",
+"c47637_cell_1o5to2o5_2o5to3o5_4o5to1_AVG_c2.json",
+"c47637_cell_1o5to2o5_2o5to3o5_4o5to1_AVG_c3.json",
+"c47637_cell_1o5to2o5_2o5to3o5_4o5to1_AVG_c4.json",
+"c47637_cell_1o5to2o5_2o5to3o5_4o5to1_AVG_c5.json"
+],
+"md5": [
+"78a375151f8fd5f081a7be81abd50ee5",
+"1e07d20997c31b4ceda5a8ecea471e9c",
+"2c474cd37e0e6a85aae25c110e24a4a7",
+"b5d4aaacc09d5e6e27f5b52ba5059fa7",
+"c80e44b1ac06fd6a89eb50b7dba71bde",
+"f8313825e324336d17e8d48df1b3feb3"
+],
+"loop": {
+"status": "EXCLUDED",
+"it": 12,
+"pool": 55,
+"margin": 1.0
+}
+},
+{
+"cell": [
+[
+"1/5",
+"2/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"3/5",
+"4/5"
+]
+],
+"tag": "cell_1o5to2o5_3o5to4o5_3o5to4o5",
+"by": "AVG",
+"files": [
+"c47637_cell_1o5to2o5_3o5to4o5_3o5to4o5_AVG_c0.json",
+"c47637_cell_1o5to2o5_3o5to4o5_3o5to4o5_AVG_c1.json",
+"c47637_cell_1o5to2o5_3o5to4o5_3o5to4o5_AVG_c2.json",
+"c47637_cell_1o5to2o5_3o5to4o5_3o5to4o5_AVG_c3.json",
+"c47637_cell_1o5to2o5_3o5to4o5_3o5to4o5_AVG_c4.json",
+"c47637_cell_1o5to2o5_3o5to4o5_3o5to4o5_AVG_c5.json"
+],
+"md5": [
+"ba892264f1e794527693cd7bd1ec6445",
+"818586b698d049cb441aab651dec34e0",
+"c81764c507e34e2e8fc9046e1facd474",
+"53b3b4bfc84765325a56e333a8341836",
+"a8d244d4b8e50231a6fa45c8e1686175",
+"b15b71a19bd05eb900cbde772958a1ec"
+],
+"loop": {
+"status": "EXCLUDED",
+"it": 18,
+"pool": 104,
+"margin": 1.0
+}
+},
+{
+"cell": [
+[
+"1/5",
+"2/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_1o5to2o5_3o5to4o5_4o5to1",
+"by": "AVG",
+"files": [
+"c47637_cell_1o5to2o5_3o5to4o5_4o5to1_AVG_c0.json",
+"c47637_cell_1o5to2o5_3o5to4o5_4o5to1_AVG_c1.json",
+"c47637_cell_1o5to2o5_3o5to4o5_4o5to1_AVG_c2.json",
+"c47637_cell_1o5to2o5_3o5to4o5_4o5to1_AVG_c3.json",
+"c47637_cell_1o5to2o5_3o5to4o5_4o5to1_AVG_c4.json",
+"c47637_cell_1o5to2o5_3o5to4o5_4o5to1_AVG_c5.json"
+],
+"md5": [
+"d2e4d7c98cd8ebce7a8ec11a5cf6efdc",
+"4331bf5c74c1ce8907d87c9240434acd",
+"10d6473003201c6621f56e6bb75057a5",
+"7006f93c9f307b773ac8504f8629bf49",
+"a782d12bf8296c8323eb9d92bb954a94",
+"1c0100654073b2988b0cccc8fab8c375"
+],
+"loop": {
+"status": "EXCLUDED",
+"it": 25,
+"pool": 132,
+"margin": 0.745554736861201
+}
+},
+{
+"cell": [
+[
+"1/5",
+"2/5"
+],
+[
+"4/5",
+"1"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_1o5to2o5_4o5to1_4o5to1",
+"by": "AVG",
+"files": [
+"c47637_cell_1o5to2o5_4o5to1_4o5to1_AVG_c0.json",
+"c47637_cell_1o5to2o5_4o5to1_4o5to1_AVG_c1.json",
+"c47637_cell_1o5to2o5_4o5to1_4o5to1_AVG_c2.json",
+"c47637_cell_1o5to2o5_4o5to1_4o5to1_AVG_c3.json",
+"c47637_cell_1o5to2o5_4o5to1_4o5to1_AVG_c4.json",
+"c47637_cell_1o5to2o5_4o5to1_4o5to1_AVG_c5.json"
+],
+"md5": [
+"cd04e7a87045ee8fcb10cd76064ea673",
+"6928a586a31d3f319ce97b33ffa2d84d",
+"ceb4a6edd28fdff49425fe91f15fba91",
+"e4144421b23338b2998b45349b52ad3d",
+"ae371d0a405c05e76565a180f0afb430",
+"483af58d0f46ba9071a8ac8da5c08096"
+],
+"loop": {
+"status": "EXCLUDED",
+"it": 43,
+"pool": 201,
+"margin": 0.4003142736823175
+}
+},
+{
+"cell": [
+[
+"2/5",
+"3/5"
+],
+[
+"2/5",
+"3/5"
+],
+[
+"3/5",
+"4/5"
+]
+],
+"tag": "cell_2o5to3o5_2o5to3o5_3o5to4o5",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"2/5",
+"3/5"
+],
+[
+"2/5",
+"3/5"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_2o5to3o5_2o5to3o5_4o5to1",
+"by": "AVG",
+"files": [
+"c47637_cell_2o5to3o5_2o5to3o5_4o5to1_AVG_c0.json",
+"c47637_cell_2o5to3o5_2o5to3o5_4o5to1_AVG_c1.json",
+"c47637_cell_2o5to3o5_2o5to3o5_4o5to1_AVG_c2.json",
+"c47637_cell_2o5to3o5_2o5to3o5_4o5to1_AVG_c3.json",
+"c47637_cell_2o5to3o5_2o5to3o5_4o5to1_AVG_c4.json",
+"c47637_cell_2o5to3o5_2o5to3o5_4o5to1_AVG_c5.json"
+],
+"md5": [
+"e5d3ddad13c411bf36d77f440672bd6e",
+"154e7d49431c777f3017c3994db29565",
+"aafc72faf20f0273d700e683b387aa2a",
+"960fddc021f40ebc31e3a8ffe8f52b7d",
+"7e6447d530106acaa266291f647029c2",
+"938dd99ba68a985d99ad3f4bd63957f6"
+],
+"loop": {
+"status": "EXCLUDED",
+"it": 34,
+"pool": 186,
+"margin": 0.4618422549849951
+}
+},
+{
+"cell": [
+[
+"2/5",
+"3/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"3/5",
+"4/5"
+]
+],
+"tag": "cell_2o5to3o5_3o5to4o5_3o5to4o5",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"2/5",
+"3/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_2o5to3o5_3o5to4o5_4o5to1",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"2/5",
+"3/5"
+],
+[
+"4/5",
+"1"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_2o5to3o5_4o5to1_4o5to1",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"3/5",
+"4/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"3/5",
+"4/5"
+]
+],
+"tag": "cell_3o5to4o5_3o5to4o5_3o5to4o5",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"3/5",
+"4/5"
+],
+[
+"3/5",
+"4/5"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_3o5to4o5_3o5to4o5_4o5to1",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"3/5",
+"4/5"
+],
+[
+"4/5",
+"1"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_3o5to4o5_4o5to1_4o5to1",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+},
+{
+"cell": [
+[
+"4/5",
+"1"
+],
+[
+"4/5",
+"1"
+],
+[
+"4/5",
+"1"
+]
+],
+"tag": "cell_4o5to1_4o5to1_4o5to1",
+"by": "OPEN (not run)",
+"files": null,
+"md5": [],
+"loop": null
+}
+]
+}

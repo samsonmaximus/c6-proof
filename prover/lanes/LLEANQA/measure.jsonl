@@ -1,0 +1,25 @@
+{"stage": 0, "what": "qadump (Lean exe, precompiled generator) writes DIMACS", "formula": "fb0", "clauses": 178820, "wall_s": 1.56, "maxrss_mb": 443.9}
+{"stage": 0, "what": "qadump", "formula": "p1", "clauses": 125713, "records": 4474, "wall_s": 0.88, "maxrss_mb": 454.1}
+{"stage": 0, "what": "qadump", "formula": "p100", "clauses": 82332, "wall_s": 1.25, "maxrss_mb": 446.1}
+{"stage": 0, "what": "CaDiCaL + drat-trim -L + pack", "formula": "fb0", "solve_s": 1.66, "drat_trim_s": 9.01, "lemmas": 13068, "text_nodel_bytes": 3074348, "binary_bytes": 1264007, "latin1_bytes": 1854870, "deflate_bytes": 615236}
+{"stage": 0, "what": "CaDiCaL + drat-trim -L + pack", "formula": "p1", "solve_s": 1.31, "drat_trim_s": 7.38, "lemmas": 19192, "text_nodel_bytes": 14914798, "binary_bytes": 6207251, "latin1_bytes": 9177459, "deflate_bytes": 324238}
+{"stage": 0, "what": "CaDiCaL + drat-trim -L + pack", "formula": "p100", "solve_s": 0.40, "drat_trim_s": 1.38, "lemmas": 3678, "text_nodel_bytes": 478724, "binary_bytes": 219337, "latin1_bytes": 326901, "deflate_bytes": 44361}
+{"stage": 0, "what": "lake build of one module: Lean generates the clauses, core LRAT checker, one native_decide", "formula": "p100", "format": "binary latin-1 include_str", "wall_s": 3.25, "maxrss_mb": 875.7, "olean_bytes": 337080}
+{"stage": 0, "what": "lake build one module", "formula": "p100", "format": "text include_str", "wall_s": 2.70, "maxrss_mb": 871.6, "olean_bytes": 488904}
+{"stage": 0, "what": "lake build one module", "formula": "fb0", "format": "binary latin-1", "wall_s": 2.97, "maxrss_mb": 905.6, "olean_bytes": 1864904}
+{"stage": 0, "what": "lake build one module", "formula": "fb0", "format": "text", "wall_s": 2.41, "maxrss_mb": 909.7, "olean_bytes": 3084392}
+{"stage": 0, "what": "lake build one module", "formula": "p1", "format": "binary latin-1", "wall_s": 3.35, "maxrss_mb": 953.9, "olean_bytes": 9187624}
+{"stage": 0, "what": "lake build one module", "formula": "p1", "format": "text", "wall_s": 3.52, "maxrss_mb": 981.2, "olean_bytes": 14924960}
+{"stage": 0, "what": "lake build one module", "formula": "p100", "format": "deflated binary (include_latin1 + Lean inflate)", "wall_s": 3.39, "maxrss_mb": 1834.9, "olean_bytes": 76888}
+{"stage": 0, "what": "lake build one module", "formula": "fb0", "format": "deflated binary", "wall_s": 3.37, "maxrss_mb": 1877.1, "olean_bytes": 937328}
+{"stage": 0, "what": "lake build one module", "formula": "p1", "format": "deflated binary", "wall_s": 3.90, "maxrss_mb": 1905.5, "olean_bytes": 500448}
+{"stage": 0, "what": "negative test: p100's proof against piece 101", "result": "native_decide evaluated the proposition to false (build error)"}
+{"stage": 1, "what": "Bridge.lean build (gen_eq: Mathlib-free scope+LEX = Census.Gen lists; tablesOk), incl. Defs", "wall_s": 17.22, "maxrss_mb": 2201.3}
+{"stage": 1, "what": "Counts.lean build (dataOk_eq over 737,157 records)", "wall_s": 8.52, "maxrss_mb": 2240.8}
+{"stage": 2, "what": "certificate pipeline, 333 pieces (qadump, CaDiCaL, drat-trim -L, pack, deflate); per-formula records in pipeline.jsonl", "clauses": 32526823, "solve_s": 240.2, "solve_max_s": 3.48, "drat_trim_s": 957.4, "drat_trim_max_s": 12.39, "lemmas": 2180242, "rat_steps": 0, "text_nodel_bytes": 349595963, "binary_bytes": 149792143, "deflate_bytes": 28401302, "deflate_max_bytes": 324238, "binary_max_bytes": 6207251}
+{"stage": 1, "what": "certificate pipeline, 2 forcing formulas", "clauses": 357880, "solve_s": 3.5, "drat_trim_s": 19.1, "lemmas": 27237, "text_nodel_bytes": 6076253, "binary_bytes": 2494530, "deflate_bytes": 1209705}
+{"stage": 2, "what": "335 certificate modules, one lake build each, 2 in parallel (records in build_certs.jsonl)", "modules": 335, "sum_wall_s": 1565.2, "sum_cpu_s": 983.0, "max_wall_s": 8.99, "max_rss_mb": 1888.5, "olean_bytes_total": 48290120, "olean_max_bytes": 938368, "elapsed_wall_min": 13.5}
+{"stage": 2, "what": "lake build of the root after the certificates (Certs, Assembly, Complete, Axioms)", "wall_s": 11.7, "maxrss_mb": 2474.6}
+{"stage": 2, "what": "negative tests Tests.lean (9 native_decide: 7 rejections, 2 acceptances)", "wall_s": 5.62, "maxrss_mb": 1897.5}
+{"stage": 2, "what": "cross_lqa.py: cell-variable clauses of Lean formulas = L-QA encoder (gen_phia/pieces logic), all 335 formulas", "equal": 335, "different": 0}
+{"stage": 2, "what": "paper §7.1 blocking counts recomputed: distinct Gamma-images of the 355 cubes / 179 listed supports", "cube_images": 501840, "listed_images": 227070, "sum": 728910, "paper": "501,840 / 227,070 / 728,910: agree"}

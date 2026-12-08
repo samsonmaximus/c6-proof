@@ -1,0 +1,14 @@
+LQC_cover_pc on the PC, status 2026-11-28T18:58Z
+lane copy: branch commit 77396e6a, run in WSL Ubuntu at /root/lqcrepo/prover/lanes/LQC; CaDiCaL rel-3.0.1, stock drat-trim 2e3b2dc
+smoke test epZ_1: 25 supports, 24 cubes, 1 batch certified
+workers running (slots C..N): 0
+PC epochs with a cover log: 132
+certified batches (PC): 133
+batches with "certified": false: 0
+--- pc_count.py
+classes 532556
+covered by some run 531978 (99.89 %)
+FEASIBLE at depth 1, not covered 531
+undecided only 47
+not yet processed 0
+runs with cubes that have no certified batch yet (cubes): epA_26(21) epB_26(32) s7(60) s8(41)

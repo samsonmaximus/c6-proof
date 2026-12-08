@@ -1,0 +1,301 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{longtable}
+\usepackage{newunicodechar}
+\newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+\newunicodechar{χ}{\ensuremath{\chi}}
+\newunicodechar{≤}{\ensuremath{\le}}
+\newunicodechar{≥}{\ensuremath{\ge}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{₀}{\ensuremath{{}_0}}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\makeatletter\def\verbatim@font{\footnotesize\ttfamily}\makeatother
+\newunicodechar{𝒢}{\ensuremath{\mathcal{G}}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∨}{\ensuremath{\vee}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{μ}{\ensuremath{\mu}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{↪}{\ensuremath{\hookrightarrow}}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\agr}{\operatorname{agr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\cs}{\operatorname{cs}}
+\newcommand{\req}{\mathrm{req}}
+\newcommand{\cov}{\mathrm{cov}}
+\newcommand{\anc}{\mathrm{anc}}
+\newcommand{\Trig}{\mathrm{Trig}}
+\newcommand{\sel}{\mathrm{sel}}
+\newcommand{\lam}{\lambda}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\bbP}{\mathbb{P}}
+\newcommand{\bbI}{\mathbb{I}}
+\newcommand{\iv}{\mathsf{J}}
+\newcommand{\Leb}{\mathrm{Leb}}
+\newcommand{\col}{\operatorname{col}}
+\newcommand{\cost}{\operatorname{cost}}
+\newcommand{\Qdet}{Q'_{\mathrm{det}}}
+\newcommand{\repo}[1]{\texttt{#1}}
+\newcommand{\Core}{\textup{\textsc{Core}}}
+% the uniform marker for results whose proof uses computer-checked certificates
+\newcommand{\dg}{\textup{$^\dagger$}}
+\emergencystretch=2.5em
+% Reserve the DOI on Zenodo ("Reserve DOI") and paste it here before compiling the arXiv version.
+\newcommand{\ZenodoDOI}{10.5281/zenodo.XXXXXXX}
+
+\title{Verification record and file map for\\ ``Every balanced 6-colouring of a large complete graph contains a rainbow hexagon''}
+\author{Samson Fraser}
+\date{7 December 2026}
+\begin{document}\maketitle
+\noindent This companion document records, component by component, how each part of the proof was checked, and where the
+corresponding files are in the repository. Cross-references ``(see paper)'' refer to the main paper.
+All checking sessions named REF\_$n$ and all working units (``lanes'') were sessions of the AI systems Claude Fable 5.2 and Claude Opus 5.5. In this record, ``refereed'' means independently re-checked by such a separate session.
+\section*{Verification record}\label{sec:status}
+This record lists how each component was checked, with the names of the checking sessions and the
+files. Working units of the project are called \emph{lanes} (directories \repo{prover/lanes/L\dots/});
+referee sessions are named REF\_$n$, and their reports are files (Appendix (see paper)). The words
+\emph{certified}, \emph{refereed}, \emph{audited} and \emph{formalized} are used as defined in
+Section (see paper). All referees were independent sessions of an automated system, the same system
+that wrote the documents; they are independent in context only.
+
+\subsection*{Status by component (29 November 2026)}
+{\small
+\begin{longtable}{@{}p{0.40\textwidth}p{0.55\textwidth}@{}}
+\caption{Verification status. ``Refereed'' means independently re-checked by a separate AI session.}\label{tab:status}\\
+\toprule
+Component & Status \\
+\midrule
+\endfirsthead
+\toprule
+Component & Status \\
+\midrule
+\endhead
+Section (see paper): Lemma (see paper), Theorem (see paper), Lemma (see paper),
+Theorems~(see paper), (see paper) (source \repo{TOP\_v2.md}, Parts B, C) & refereed once (REF\_47): every proof
+redone, no error, no gap; four wording points, applied; formalized (Section (see paper)) \\
+Theorem (see paper) (Appendix (see paper), source \repo{L5\_v3.md}) & four referee passes (October 2026), none of
+which found a false step, the last an acceptance; redone by REF\_47 with the constants in exact arithmetic (the
+threshold $d>960.74$ of Appendix (see paper) is from this check); formalized \\
+Section (see paper), Theorem (see paper), Theorem (see paper) in the form of $\Qdet$ (source
+\repo{TOP\_v2.md}, Part A) & refereed once (REF\_46): every proof redone, no error, no gap; seven wording points,
+applied. REF\_46 also checked statement by statement that Sections (see paper)--(see paper) of
+version 2.1 use a family only through: finite, balanced, rainbow-free, $6$-covering, $\cG^*$-averaging, on a
+probability space; and checked in all 2{,}283 files of \repo{LQT/certs\_sf} that each averaging instance has
+two nodes and exactly one mixed constraint of the form of Theorem (see paper). Theorem (see paper)
+formalized (lane L-LEAN-A, with a different organisation of the proof; Section (see paper)) \\
+Soundness of the certificate kinds for families on a probability space, in the source document; the kernel
+form of Section (see paper) in version 2.1 (not used now) & refereed twice (REF\_39, REF\_40); the
+average-word lemma in kernel form: REF\_41, REF\_44 \\
+Sections (see paper)--(see paper) (as in version 2.1, apart from
+Section (see paper), Section (see paper), which is rewritten around the averaging property,
+and the last sentence of Proposition (see paper)) & version 1 refereed once (REF\_44):
+one false statement, two false sentences and nine gaps, all addressed in version 2; version 2 re-read by the same
+referee: no error, one gap of presentation (the cover claims in Proposition (see paper)), since
+addressed. The first version of Theorem (see paper) was false; the corrected statement (exactly one mixed
+row) was re-read by REF\_44 \\
+Encodings and their soundness, in the source documents (families on $N$ rows) & instances: REF\_28, REF\_29;
+mixed constraints: REF\_31; universal instances: REF\_34, REF\_38; standard instances: REF\_24, REF\_45; row
+dichotomy: REF\_36, REF\_37 \\
+The example of Section (see paper) & re-derived and re-run by REF\_29; the counts of $\Phi(I,\cC)$
+taken literally by REF\_49; checked in Lean (\texttt{no\_record\_matching}) \\
+Covers by regions (Section (see paper)) & re-derived from the certificate files by the referees of
+the single supports named in the rows below, each for its subset; then checked exactly for all $82+352$ class
+(b) single supports ($3{,}604$ files) and all $54$ class (a) named supports ($284$ files) by
+\repo{LSND/cover\_check.py} (lane L-SND), with negative controls; the same lane checked the per-file
+preconditions (coverage depth, conformity of the row-dichotomy pairs, complete averaging groups, no guarded
+clauses) for all $3{,}888$ single-support files; not refereed. The $17$ class (b) covers proved in Lean by the
+order method (lane L-LEAN-COV); the class (a) covers in progress with the $51$ L-QR supports \\
+$P'$: enumeration, 171 refutations, Lemma (see paper) & refereed once (REF\_25, all 171 with its own encoder); formalized
+in \repo{lean\_p/} (lane L-LEAN-P; Section (see paper)); Lemma (see paper) recounted independently by L-SND. The formalization found that Lemma (see paper) needs
+``nonempty'' and that the clauses (SC) must include the pair $(u,v)$; both are corrected here, and neither
+changes a certificate \\
+Class (a), forcing: 355 cubes & refereed (REF\_24: own rebuild of the clause set; REF\_45: the three batches
+regenerated byte-identically by its own encoder and re-verified) \\
+Class (a), forcing: 179 listed supports & two independent computations (REF\_43, REF\_44). REF\_43, auditing the
+chain, re-certified them as ordinary instances; REF\_44 re-verified all 179 with its own encoder \\
+Class (a), forcing: exhaustion by the 355 cubes and the 179 listed supports & refereed (REF\_45): direct
+enumeration without a SAT solver, and covering formulas with checked proofs; the earlier formulas were built
+by REF\_24 and re-run by the lead; the class count $12{,}832{,}018$ is a Burnside count by REF\_44, reproduced by
+REF\_45 from the stabilisers in its enumeration \\
+Class (a), non-forcing: 737{,}103 by standard instances & refereed (REF\_45: all 261 batches regenerated
+byte-identically by its own encoder and re-verified; own recount) \\
+Class (a), non-forcing: 54 single supports & refereed (3 stars: REF\_28, REF\_29; 51: REF\_32, REF\_33); the 3 stars
+checked in Lean, the 51 L-QR supports in progress (lane L-LEAN-QR) \\
+Class (a) in Lean, other than the 51 & \texttt{Cert.ClassA.classAExcluded\_of\_QR} (lane L-LEAN-STD; lead build 07:16~UTC):
+Theorem (see paper) as engine instances; the $737{,}103$ standard representatives re-certified as $9{,}255$ cubes in
+$38$ batches; the $355$ forcing cubes; the $179$ listed supports \\
+Completeness of the lists of non-forcing supports & two independent exhaustive counts (REF\_43, REF\_44);
+also a SAT proof (lane L-QA, below) \\
+Class (a) completeness as 335 formulas (lane L-QA) & all refuted, proofs checked by \texttt{drat-trim} and an
+LRAT checker; class counts equal those of Section (see paper) and REF\_45; not refereed; subsumed by the
+Lean proof \texttt{classA\_complete} in \repo{lean\_qa/} (lane L-LEAN-QA; lead's clean rebuild passed
+06:04~UTC) \\
+Class (b) census & three identical lists, each from a scan of all $2^{30}$ sets of off-diagonal cells (by the
+lane, by REF\_34 and by the accounting audit L-AUD), and three further counts: a Burnside count by the lead, a
+count of $738{,}213{,}451$ labelled supports by REF\_43, and the same labelled count by a different method with a
+Burnside count by REF\_44. Completeness formalized (\texttt{classB\_complete}, lanes L-LEAN-Q, L-LEAN-Q2) \\
+Class (b) cubes: 532{,}122 classes, 218 batches & refereed (REF\_34: 37 batches; REF\_38: 181); the class (b)
+accounting audited (L-AUD); 110 of the 216 batches that the Lean completeness uses checked in Lean
+(07:13~UTC; lane L-LEAN-G's driver, in progress) \\
+Class (b), 82 single supports & refereed (REF\_37: 69; REF\_35: 7; REF\_29: 3; REF\_42: 2; REF\_36: 1); all 82
+checked in Lean (row dichotomy, lane L-LEAN-RD; covers, lane L-LEAN-COV) \\
+Class (b), averaging families: 352 classes & refereed once (REF\_41: 13; REF\_42: 339); every file re-verified.
+For the 339 classes of REF\_42 every cut was re-derived by the referee's own arithmetic; for the 13 of REF\_41 this
+was done for the instances with averaging constraints, and the cuts of their row-dichotomy files were verified with the
+verifier of REF\_31 only. Both referees take the clauses other than cut clauses from that verifier. In Lean: all
+352 (lanes L-LEAN-G, L-LEAN-RD, L-LEAN-COV; \texttt{Cert.CoverSingles.classBSinglesExcluded}, lead build 06:45~UTC).
+The 13 classes closed last are 2867, 2868, 5103, 5104, 5405, 47639, 47640, 47647, 47650, 49934, 55976, 55977 and
+55979 (numbering of the census files); seven of them (2867, 2868, 47647, 47650, 55976, 55977, 55979) are also
+excluded for every covering family by covers with 125 row-dichotomy pairs from a distributed run (imported
+06:11~UTC; verified by the lane's verifiers; not refereed; not used) \\
+Corollary (see paper) & source \repo{NOTE10\_quantitative\_dC6.md}; the construction checked by computer for
+$d=2,\dots,5$ (minimum colour degree $d-1$ and no rainbow $C_6$, by exhaustive search;
+\repo{LEAD\_PM/dc6/dc6\_check.py}); checked completely by REF\_49 (degrees by hand for both parities; own script
+for $d=2,\dots,6$) \\
+Remark (see paper) and Proposition (see paper) & Remark (see paper) checked completely by REF\_49, and
+re-derived by the lead from the text of version 3.1; Proposition (see paper) read off the proofs by REF\_47, not
+written out, its bound re-derived by REF\_49 \\
+The text of version 3 & Sections (see paper)--(see paper) and Appendix (see paper) were typeset
+from the refereed sources with their errata. Read by REF\_49, a session of the same system and model class as
+the writer: no mathematical error in the transcription, the Section (see paper) counts unchanged, the
+example of Section (see paper) recomputed; eleven findings, all applied in version 3.1 \\
+The text of version 4 & a rewrite of version 3.1 for readability (lane L-PAPER4); the mathematics is
+unchanged; not refereed. Version 4.1: readability pass after a newcomer reading by an AI session (L-READ,
+\repo{LREAD/REPORT.md}), which found no mathematical error in Sections (see paper), (see paper),
+(see paper), Appendix (see paper) or the soundness proofs. Version 4.2: the state of the
+classification in Section (see paper), from the survey~[see paper]. Version 4.3: the completed
+formalization (Section (see paper)). Version 4.4: Section (see paper) and the related work rewritten
+after a literature check (\repo{prover/frontier/LITCHECK/NOTES.md}); the attribution of the forest case to
+[see paper], taken in version 4.2 from [see paper], was not supported by any source we could read and was
+replaced \\
+Lean statements (Section (see paper)) & the target, the definitions and statements of
+Section (see paper)(a) and the word-level definitions refereed once (REF\_48): faithful; $P'$, $\Qdet$, the
+averaging definitions, the averaging and cube statements, \texttt{ClassB}, \texttt{Matches} and
+\texttt{classB\_complete} refereed once (REF\_50): faithful, some up to bridges the referee compiled, which are
+now in the project. Not refereed: the proofs (which the Lean kernel checks), the three propositions of
+Section (see paper)(d), the class (a) statements and the row-dichotomy statements \\
+The chain as a whole & the chain of version 2 was audited blind (REF\_43): no break, four gaps, all closed (see
+below); the new top of the chain was refereed in two parts (REF\_46, REF\_47). A dependency audit of the
+chain of version 3.1 (lane L-SND, \repo{LSND/REPORT.md}, \repo{DEPENDENCIES.md}, \repo{CLOSURES.md}): no false
+statement and no step used without proof; Theorems~(see paper), (see paper), (see paper),
+(see paper), Propositions~(see paper), (see paper), Lemma (see paper), Corollary (see paper)
+and the sample lemmas re-derived by hand; the completeness of the covers by regions closed by an exact check
+(row above); not refereed \\
+\bottomrule
+\end{longtable}}
+
+\emph{The four gaps of the chain audit.} (1) The link from the averaging certificates to the limit statement
+existed only as a short note; it is Theorem (see paper), with the status above. (2) The 179 listed
+supports had been certified in an encoding that Section (see paper) does not cover; the auditor
+re-certified them as ordinary instances and REF\_44 re-verified all 179 with its own encoder. (3) No document
+proved the lists of non-forcing supports complete; two exhaustive counts now agree. (4) The 261 batches
+behind the 737{,}103 classes of class (a) had not been re-run by a referee; REF\_45 has now done so, and has
+also re-run the forcing class (a) covering formulas and an enumeration without a SAT solver.
+
+\emph{Lean builds.} The lead's records of the builds (\repo{prover/LEDGER.md}): \repo{lean/}, clean rebuild after
+Theorem (see paper), 29 November 2026, 03:08--03:10~UTC, 18{,}420 jobs; incremental build after the reduction of $\Qdet$,
+05:10:54--05:11:04~UTC, 18{,}477 jobs, one \texttt{sorry} (the target), no \texttt{axiom}, 370
+\texttt{native\_decide}; a clean rebuild of \repo{lean/} was deferred because it would delete cube modules whose
+proofs are no longer on disk (about 8 CPU-hours to regenerate). Incremental build with the row dichotomy, 06:02:53~UTC, 18{,}511
+jobs, one \texttt{sorry}; with the region covers, 06:45~UTC, 18{,}555 jobs; class (a) exclusions,
+\texttt{lake build Erdos811.Std.Axioms}, 07:16~UTC, 18{,}551 jobs. \repo{lean\_qa/}, clean rebuild 05:52--06:04:17~UTC, 3{,}380 jobs.
+\repo{lean\_p/}, clean rebuild 04:46:57--04:49:21~UTC,
+18{,}678 jobs; \texttt{\#print axioms Erdos811.pprime}: the standard three and 172 \texttt{native\_decide}
+axioms ($171$ cubes and the enumeration).
+
+\section*{Where the full texts are}\label{app:files}
+Paths are relative to the root of the accompanying repository (see the data availability statement); \repo{L../} and \repo{REF\_../} stand for
+\repo{prover/lanes/L../} and \repo{prover/lanes/REF\_../}.
+\begin{center}\small
+\begin{tabular}{@{}p{0.36\textwidth}p{0.60\textwidth}@{}}
+\toprule
+Content & File \\
+\midrule
+Sections (see paper)--(see paper), Theorem (see paper) in the form of $\Qdet$ &
+\repo{prover/proofs/TOP\_v2.md} (with its errata section), \repo{REF\_46/REPORT.md}, \repo{REF\_47/REPORT.md} \\
+Theorem (see paper) & \repo{prover/proofs/L5\_v3.md}; Lean: \repo{lean/Erdos811/L5/}, \repo{LLEANL5/REPORT1.md} \\
+Section (see paper) in Lean & \repo{lean/Erdos811/Top/}, \repo{lean/Erdos811/Lim/} (formerly in
+\repo{lean\_l5/}),
+\repo{LLEANB/REPORT1.md}, \repo{LLEANC/REPORT1.md} \\
+Corollary (see paper) & \repo{LEAD\_PM/NOTE10\_quantitative\_dC6.md}, \repo{LEAD\_PM/dc6/dc6\_check.py} \\
+The earlier route (versions 1 and 2; regularity lemma, reduction to $0/1$-valued colour-graphons) & \repo{prover/proofs/REDUCTION\_v1\_1.md},
+\repo{prover/proofs/CSM\_alt\_v1\_3.md}; version 2.1 of this paper, \repo{paper/rainbow\_c6\_v2\_1.tex} \\
+Soundness on probability spaces & \repo{LBR/BRIDGE.md}, \repo{LBR/BRIDGE\_errata.md} \\
+Section (see paper) & in \repo{LEAD\_PM/}: \repo{NOTE7\_average\_word.md},
+\repo{NOTE9\_main\_theorem\_with\_sample\_rows.md}, \repo{NOTES\_errata\_REF41.md} \\
+Instances, mixed constraints, row dichotomy, single supports & \repo{LQD/DPROOF.md}, \repo{LQT/TPROOF.md},
+\repo{LQR/RPROOF3.md} \\
+Universal instances and cubes & \repo{LQC/CPROOF.md} \\
+Standard instances, covering formula & \repo{LQH/QPROOF.md}, \repo{REF\_24/REPORT.md},
+\repo{REF\_24/ref\_cube.py}, \repo{REF\_45/REPORT.md}, \repo{REF\_45/REPORT\_master.md} \\
+$P'$ & \repo{LPH/PPROOF.md}, \repo{REF\_25/REPORT.md} \\
+Class (b) accounting & \repo{LAUD/REPORT.md}, \repo{LAUD/master\_summary.json} \\
+Formalization, current & target \repo{lean/Erdos811/Statement.lean}; Theorem (see paper) \repo{lean/Erdos811/ThmA/},
+\repo{LLEANA/REPORT1.md}; reduction of $\Qdet$ \repo{lean/Erdos811/Census/Assembly.lean},
+\repo{Excluded.lean}, \repo{LLEANG/REPORT1.md}, status \repo{lean/QDET\_PLAN.md}; class (b) completeness \repo{LLEANQ/REPORT2.md}; $P'$ \repo{lean\_p/},
+\repo{lean\_p/PPRIME\_PLAN.md}, \repo{LLEANP/REPORT1.md}; class (a) completeness \repo{lean\_qa/},
+\repo{LLEANQA/REPORT1.md}, and as formulas \repo{LQA/REPORT.md}; referees of the Lean statements
+\repo{REF\_48/REPORT.md}, \repo{REF\_50/REPORT.md} \\
+Formalization, earlier rounds & \repo{lean/README.md}, \repo{lean/ALIGNMENT.md}, \repo{LLEAN/REPORT1.md},
+\repo{LLEAN/REPORT2.md}, \repo{LLEAN/REPORT3.md} (engine and certificates, \repo{lean/});
+\repo{LLEANL5/REPORT1.md}, \repo{LLEANB/REPORT1.md}, \repo{LLEANC/REPORT1.md} (Theorem (see paper) and
+Section (see paper), \repo{lean\_l5/}); \repo{LLEANQ/REPORT.md}, \repo{LLEANQ/LEAD\_NOTE.md}
+(completeness formula of class (b), \repo{lean\_q/}); referee of the Lean statements: \repo{REF\_48/REPORT.md} \\
+Worked example (Section (see paper)) & \repo{prover/lanes/LQD/certs/t3\_c21\_00\_11.json} \\
+Soundness audit, cover check & \repo{LSND/REPORT.md}, \repo{LSND/DEPENDENCIES.md}, \repo{LSND/CLOSURES.md},
+\repo{LSND/cover\_check.py}, \repo{LSND/cover\_summary.json} \\
+Row dichotomy in Lean & \repo{lean/Erdos811/RowDich/}, \repo{LLEANRD/REPORT1.md} \\
+Hard classes for every family & \repo{LQT/ns\_reg\_closed\_with\_pc.json}, \repo{LQT/ns\_reg\_table\_with\_pc.md} \\
+Averaging experiment (Section (see paper)) & \repo{LAWU/REPORT.md}, \repo{LAWU/LEAD\_NOTE.md} \\
+This version & source \repo{paper/rainbow\_c6\_arxiv.tex}; scripts of Section (see paper) in
+\repo{paper/checks/}; version 4.4 \repo{paper/rainbow\_c6.tex}; change log of version 4.0
+\repo{prover/lanes/LPAPER4/CHANGES.md}; version 3.1
+\repo{paper/rainbow\_c6\_v3\_1.tex}; referee report on version 3: \repo{REF\_49/REPORT.md} \\
+Problem statement and literature & \repo{prover/STATEMENT.md}, \repo{LLIT/NOTES.md},
+\repo{prover/sessions/LIT\_crux.md} \\
+Referee reports & \repo{REF\_*/REPORT*.md} \\
+Dated record and current status & \repo{prover/LEDGER.md}, \repo{prover/STATUS\_FOR\_REVIEW.md} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

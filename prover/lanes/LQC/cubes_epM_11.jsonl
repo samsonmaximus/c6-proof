@@ -1,0 +1,13 @@
+{"cube": 0, "cls": 78919, "mask": 35742216653, "pos": 35742200268, "neg": 32976670240, "lits": 26, "nlog": 6426, "classes_matched": 16, "classes_new": 1}
+{"cube": 1, "cls": 99940, "mask": 35743001833, "pos": 35739855976, "neg": 32430363396, "lits": 22, "nlog": 6535, "classes_matched": null, "classes_new": 1}
+{"cube": 2, "cls": 144625, "mask": 35756133579, "pos": 35722562634, "neg": 26453475328, "lits": 17, "nlog": 8220, "classes_matched": null, "classes_new": 1}
+{"cube": 3, "cls": 137161, "mask": 35755773369, "pos": 1393921336, "neg": 32963699266, "lits": 28, "nlog": 8618, "classes_matched": null, "classes_new": 1}
+{"cube": 4, "cls": 9360, "mask": 35721560773, "pos": 35718922816, "neg": 32996589616, "lits": 19, "nlog": 9762, "classes_matched": null, "classes_new": 1}
+{"cube": 5, "cls": 427494, "mask": 37907252901, "pos": 3276965540, "neg": 30811425050, "lits": 25, "nlog": 10921, "classes_matched": null, "classes_new": 1}
+{"cube": 6, "cls": 27576, "mask": 35725404653, "pos": 1097230700, "neg": 32448806930, "lits": 25, "nlog": 11791, "classes_matched": null, "classes_new": 1}
+{"cube": 7, "cls": 51479, "mask": 35738970553, "pos": 303376696, "neg": 32975651328, "lits": 21, "nlog": 12674, "classes_matched": null, "classes_new": 1}
+{"cube": 8, "cls": 261778, "mask": 35809774245, "pos": 107842084, "neg": 32909689882, "lits": 25, "nlog": 13172, "classes_matched": null, "classes_new": 1}
+{"cube": 9, "cls": 262252, "mask": 35809781673, "pos": 1447929641, "neg": 32908642320, "lits": 25, "nlog": 13900, "classes_matched": null, "classes_new": 1}
+{"cube": 10, "cls": 155882, "mask": 35758959005, "pos": 1128671508, "neg": 28597846048, "lits": 20, "nlog": 14492, "classes_matched": null, "classes_new": 1}
+{"cube": 11, "cls": 55534, "mask": 35739059627, "pos": 35739043114, "neg": 28685441600, "lits": 26, "nlog": 14886, "classes_matched": null, "classes_new": 1}
+{"cube": 12, "cls": 17028, "mask": 35722447533, "pos": 35720333868, "neg": 24259998722, "lits": 21, "nlog": 15201, "classes_matched": null, "classes_new": 2}

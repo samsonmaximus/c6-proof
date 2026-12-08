@@ -1,0 +1,714 @@
+[
+{
+"cls": 1,
+"mask": 34630553995,
+"shape": "411",
+"cells": 11,
+"verdict": "FEASIBLE",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"----",
+"--xx",
+"-xx-"
+],
+"hubs": [
+0,
+1
+],
+"diag": 3.3846,
+"hubmass": 2.6154,
+"hh": 0.7692,
+"top": [
+[
+"01",
+0.7692
+],
+[
+"12",
+0.7692
+],
+[
+"20",
+0.7692
+]
+],
+"dsc": 0.3077,
+"dsc_mask": [
+[
+0,
+1,
+2
+],
+"same"
+],
+"dsc_cells": [
+[
+"03",
+0.1538
+],
+[
+"30",
+0.1538
+]
+],
+"zero_cells": []
+},
+{
+"cls": 2,
+"mask": 34630553999,
+"shape": "411",
+"cells": 12,
+"verdict": "FEASIBLE",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"----",
+"--xx",
+"-xxx"
+],
+"hubs": [
+0,
+1
+],
+"diag": 4.0316,
+"hubmass": 1.9685,
+"hh": 0.0364,
+"top": [
+[
+"20",
+0.7039
+],
+[
+"02",
+0.6675
+],
+[
+"03",
+0.2621
+]
+],
+"dsc": 0.0728,
+"dsc_mask": [
+[
+0,
+2,
+3
+],
+"same"
+],
+"dsc_cells": [
+[
+"01",
+0.0364
+],
+[
+"12",
+0.0364
+]
+],
+"zero_cells": []
+},
+{
+"cls": 3,
+"mask": 34630554063,
+"shape": "411",
+"cells": 13,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "xx",
+"leaves": [
+"----",
+"----",
+"--xx",
+"-xxx"
+]
+},
+{
+"cls": 10,
+"mask": 34630558155,
+"shape": "411",
+"cells": 12,
+"verdict": "UNKNOWN",
+"run": "s",
+"hub_arcs": "--",
+"leaves": [
+"----",
+"----",
+"--xx",
+"xxxx"
+]
+},
+{
+"cls": 11,
+"mask": 34630558157,
+"shape": "411",
+"cells": 12,
+"verdict": "FEASIBLE",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"----",
+"--xx",
+"xxx-"
+],
+"hubs": [
+0,
+1
+],
+"diag": 3.3534,
+"hubmass": 2.6465,
+"hh": 0.8017,
+"top": [
+[
+"21",
+0.8276
+],
+[
+"02",
+0.8017
+],
+[
+"10",
+0.8017
+]
+],
+"dsc": 0.1897,
+"dsc_mask": [
+[
+0,
+1,
+2
+],
+"same"
+],
+"dsc_cells": [
+[
+"03",
+0.0948
+],
+[
+"30",
+0.0948
+]
+],
+"zero_cells": []
+},
+{
+"cls": 12,
+"mask": 34630558159,
+"shape": "411",
+"cells": 13,
+"verdict": "FEASIBLE",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"----",
+"--xx",
+"xxxx"
+],
+"hubs": [
+0,
+1
+],
+"diag": 4.093,
+"hubmass": 1.907,
+"hh": 1.3023,
+"top": [
+[
+"10",
+0.6744
+],
+[
+"01",
+0.6279
+],
+[
+"21",
+0.2791
+]
+],
+"dsc": 0.0465,
+"dsc_mask": [
+[
+0,
+1,
+2
+],
+"same"
+],
+"dsc_cells": [
+[
+"03",
+0.0233
+],
+[
+"30",
+0.0233
+]
+],
+"zero_cells": []
+},
+{
+"cls": 23,
+"mask": 34630562255,
+"shape": "411",
+"cells": 14,
+"verdict": "FEASIBLE",
+"run": "s7",
+"hub_arcs": "xx",
+"leaves": [
+"----",
+"----",
+"--xx",
+"xxxx"
+],
+"hubs": [
+0,
+1
+],
+"diag": 4.129,
+"hubmass": 1.871,
+"hh": 0.5161,
+"top": [
+[
+"02",
+0.5806
+],
+[
+"20",
+0.5806
+],
+[
+"01",
+0.2581
+]
+],
+"dsc": 0.129,
+"dsc_mask": [
+[
+0,
+1,
+2
+],
+"same"
+],
+"dsc_cells": [
+[
+"03",
+0.0645
+],
+[
+"30",
+0.0645
+]
+],
+"zero_cells": []
+},
+{
+"cls": 62,
+"mask": 34647331227,
+"shape": "51",
+"cells": 13,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"-xx-"
+]
+},
+{
+"cls": 63,
+"mask": 34647331231,
+"shape": "51",
+"cells": 14,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"-xxx"
+]
+},
+{
+"cls": 64,
+"mask": 34647331295,
+"shape": "51",
+"cells": 15,
+"verdict": "UNKNOWN",
+"run": "s",
+"hub_arcs": "xx",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"-xxx"
+]
+},
+{
+"cls": 79,
+"mask": 34647335387,
+"shape": "51",
+"cells": 14,
+"verdict": "UNKNOWN",
+"run": "s",
+"hub_arcs": "--",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"xxxx"
+]
+},
+{
+"cls": 80,
+"mask": 34647335389,
+"shape": "51",
+"cells": 14,
+"verdict": "UNKNOWN",
+"run": "s",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"xxx-"
+]
+},
+{
+"cls": 81,
+"mask": 34647335391,
+"shape": "51",
+"cells": 15,
+"verdict": "UNKNOWN",
+"run": "s",
+"hub_arcs": "-x",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"xxxx"
+]
+},
+{
+"cls": 129,
+"mask": 34647339487,
+"shape": "51",
+"cells": 16,
+"verdict": "UNKNOWN",
+"run": "rg",
+"hub_arcs": "xx",
+"leaves": [
+"----",
+"--xx",
+"--xx",
+"xxxx"
+]
+},
+{
+"cls": 417,
+"mask": 34647602069,
+"shape": "51",
+"cells": 14,
+"verdict": "UNKNOWN",
+"run": "rg",
+"hub_arcs": "--",
+"leaves": [
+"----",
+"--xx",
+"xx--",
+"xxxx"
+]
+},
+{
+"cls": 2840,
+"mask": 35721073083,
+"shape": "6",
+"cells": 15,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "-x",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"-xx-"
+]
+},
+{
+"cls": 2841,
+"mask": 35721073087,
+"shape": "6",
+"cells": 16,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"-xxx"
+]
+},
+{
+"cls": 2842,
+"mask": 35721073151,
+"shape": "6",
+"cells": 17,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "xx",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"-xxx"
+]
+},
+{
+"cls": 2843,
+"mask": 35721073587,
+"shape": "6",
+"cells": 15,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "-x",
+"leaves": [
+"--xx",
+"--xx",
+"-xx-",
+"-xx-"
+]
+},
+{
+"cls": 2867,
+"mask": 35721077177,
+"shape": "42",
+"cells": 14,
+"verdict": "UNKNOWN",
+"run": "rg",
+"hub_arcs": "--",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"xx--"
+]
+},
+{
+"cls": 2868,
+"mask": 35721077243,
+"shape": "6",
+"cells": 16,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "--",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"xxxx"
+]
+},
+{
+"cls": 2869,
+"mask": 35721077245,
+"shape": "6",
+"cells": 16,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"xxx-"
+]
+},
+{
+"cls": 2870,
+"mask": 35721077247,
+"shape": "6",
+"cells": 17,
+"verdict": "FEASIBLE",
+"run": "s7",
+"hub_arcs": "-x",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"xxxx"
+],
+"hubs": [
+0,
+1
+],
+"diag": 4.2366,
+"hubmass": 1.7634,
+"hh": 0.9032,
+"top": [
+[
+"10",
+0.5484
+],
+[
+"01",
+0.3548
+],
+[
+"21",
+0.3118
+]
+],
+"dsc": 0.2365,
+"dsc_mask": [
+[
+0,
+1,
+2
+],
+"same"
+],
+"dsc_cells": [
+[
+"03",
+0.0107
+],
+[
+"04",
+0.0107
+],
+[
+"05",
+0.0968
+],
+[
+"30",
+0.0107
+],
+[
+"40",
+0.0107
+],
+[
+"50",
+0.0968
+]
+],
+"zero_cells": []
+},
+{
+"cls": 2911,
+"mask": 35721078755,
+"shape": "6",
+"cells": 16,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "xx",
+"leaves": [
+"--xx",
+"-xx-",
+"-xx-",
+"xx--"
+]
+},
+{
+"cls": 2929,
+"mask": 35721080519,
+"shape": "6",
+"cells": 16,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "xx",
+"leaves": [
+"-xx-",
+"-xx-",
+"-xx-",
+"x--x"
+]
+},
+{
+"cls": 2958,
+"mask": 35721081343,
+"shape": "6",
+"cells": 18,
+"verdict": "UNKNOWN",
+"run": "s7",
+"hub_arcs": "xx",
+"leaves": [
+"--xx",
+"--xx",
+"--xx",
+"xxxx"
+]
+},
+{
+"cls": 4070,
+"mask": 35721339891,
+"shape": "6",
+"cells": 16,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "xx",
+"leaves": [
+"--xx",
+"--xx",
+"xx--",
+"xx--"
+]
+},
+{
+"cls": 4083,
+"mask": 35721340395,
+"shape": "6",
+"cells": 16,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "xx",
+"leaves": [
+"--xx",
+"-xx-",
+"x--x",
+"xx--"
+]
+},
+{
+"cls": 4107,
+"mask": 35721342159,
+"shape": "6",
+"cells": 16,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "xx",
+"leaves": [
+"-xx-",
+"-xx-",
+"x--x",
+"x--x"
+]
+},
+{
+"cls": 4122,
+"mask": 35721343925,
+"shape": "6",
+"cells": 16,
+"verdict": "not processed",
+"run": null,
+"hub_arcs": "--",
+"leaves": [
+"--xx",
+"--xx",
+"xx--",
+"xxxx"
+]
+}
+]

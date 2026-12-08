@@ -1,0 +1,8 @@
+sets in the family: 47381
+Gamma-orbits: 175
+  cs = 10  non-forcing orbits: 1
+  cs =  4  non-forcing orbits: 3
+  cs =  2  non-forcing orbits: 6
+  cs =  1  forcing     orbits: 103
+  cs =  1  non-forcing orbits: 62
+agrees with Lemma 11.1: True

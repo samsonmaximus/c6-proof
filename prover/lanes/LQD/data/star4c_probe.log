@@ -1,0 +1,7 @@
+{"d": 1, "c2": 2, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "INFEASIBLE", "it": 382, "cuts": 1249, "unverified": 0, "stat": {"stage1": 1229}, "sec": 34.7}
+{"d": 1, "c2": 4, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 174, "cuts": 346, "unverified": 0, "stat": {"stage1": 326}, "sec": 8.6, "D": {"00":
+{"d": 4, "c2": 1, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 168, "cuts": 347, "unverified": 0, "stat": {"stage1": 327}, "sec": 7.6, "D": {"00":
+{"d": 1, "c2": 5, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 157, "cuts": 321, "unverified": 0, "stat": {"stage1": 301}, "sec": 7.5, "D": {"00":
+{"d": 5, "c2": 1, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 218, "cuts": 468, "unverified": 0, "stat": {"stage1": 448}, "sec": 11.7, "D": {"00"
+{"d": 4, "c2": 5, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 102, "cuts": 121, "unverified": 0, "stat": {"stage1": 101}, "sec": 2.7, "D": {"00":
+{"d": 5, "c2": 4, "n": [5, 5, 5, 10], "centre": 1, "l2": "hand", "leaves": [1, 2, 3, 4], "result": "FEASIBLE", "it": 94, "cuts": 113, "unverified": 0, "stat": {"stage1": 93}, "sec": 2.2, "D": {"00": 0

@@ -1,0 +1,826 @@
+[
+ {
+  "residue_index": 0,
+  "list_index": 20,
+  "mask": 34629009801,
+  "S": "1..1../.11.../..11../11..../....1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r0_diag_01_hand.json",
+   "LQR/certs/r0_diag_04_hand.json",
+   "LQR/certs/r0_diag_12_hand.json",
+   "LQR/certs/r0_diag_14_hand.json",
+   "LQR/certs/r0_diag_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 1,
+  "list_index": 31,
+  "mask": 17719124361,
+  "S": "1..1../.11.../.11.../1..1../.....1/....1.",
+  "lane": "LQR",
+  "n_cert_files": 2,
+  "cert_files": [
+   "LQR/certs/r1_diag_grow_10_out.json.gz",
+   "LQR/certs/r1_diag_grow_30_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 2,
+  "list_index": 32,
+  "mask": 3567338145,
+  "S": "1....1/.1.1../..1.1./...1.1/..1.1./11....",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r2_diag_01_hand.json.gz",
+   "LQR/certs/r2_diag_12_hand.json.gz",
+   "LQR/certs/r2_diag_13_hand.json.gz",
+   "LQR/certs/r2_diag_24_hand.json.gz",
+   "LQR/certs/r2_diag_grow_20_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 3,
+  "list_index": 370,
+  "mask": 34630553806,
+  "S": ".111../11..../1.1.../1..1../....1./.....1",
+  "lane": "LQD",
+  "n_cert_files": 1,
+  "cert_files": [
+   "LQD/certs/starlem_12_123_both_hand_vcol.json"
+  ]
+ },
+ {
+  "residue_index": 4,
+  "list_index": 371,
+  "mask": 35721077176,
+  "S": "...111/.11.../.11.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 3,
+  "cert_files": [
+   "LQR/certs/r4_diag_13_hand.json.gz",
+   "LQR/certs/r4_reg12_T13.json.gz",
+   "LQR/certs/r4_reg34_T15.json"
+  ]
+ },
+ {
+  "residue_index": 5,
+  "list_index": 372,
+  "mask": 34647331226,
+  "S": ".1.11./.11.../1.1.../1..1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r5_diag_12_hand.json",
+   "LQR/certs/r5_diag_13_hand.json",
+   "LQR/certs/r5_diag_15_hand.json.gz",
+   "LQR/certs/r5_diag_34_hand.json",
+   "LQR/certs/r5_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 6,
+  "list_index": 374,
+  "mask": 34630557902,
+  "S": ".111../11..../.11.../1..1../....1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r6_diag_12_hand.json",
+   "LQR/certs/r6_diag_13_hand.json",
+   "LQR/certs/r6_diag_14_hand.json",
+   "LQR/certs/r6_diag_23_hand.json",
+   "LQR/certs/r6_diag_24_hand.json",
+   "LQR/certs/r6_diag_34_hand.json",
+   "LQR/certs/r6_diag_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 7,
+  "list_index": 375,
+  "mask": 35738665202,
+  "S": ".1..11/11..../..11../..11../.1..1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 8,
+  "cert_files": [
+   "LQR/certs/r7_diag_12_hand.json",
+   "LQR/certs/r7_diag_15_hand.json",
+   "LQR/certs/r7_diag_23_hand.json.gz",
+   "LQR/certs/r7_diag_24_hand.json.gz",
+   "LQR/certs/r7_diag_41_hand.json.gz",
+   "LQR/certs/r7_diag_45_hand.json.gz",
+   "LQR/certs/r7_diag_grow_52_out_04le44.json.gz",
+   "LQR/certs/r7_diag_grow_52_out_44le04.json.gz"
+  ]
+ },
+ {
+  "residue_index": 8,
+  "list_index": 378,
+  "mask": 34647597907,
+  "S": "11..1./1.11../.11.../.1.1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r8_diag_02_hand.json",
+   "LQR/certs/r8_diag_04_hand.json",
+   "LQR/certs/r8_diag_05_hand.json",
+   "LQR/certs/r8_diag_23_hand.json",
+   "LQR/certs/r8_diag_24_hand.json",
+   "LQR/certs/r8_diag_25_hand.json.gz",
+   "LQR/certs/r8_reg45_T42.json"
+  ]
+ },
+ {
+  "residue_index": 9,
+  "list_index": 383,
+  "mask": 34631365063,
+  "S": "111.../111.../11.1../..11../....1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r9_diag_01_hand.json",
+   "LQR/certs/r9_diag_03_hand.json",
+   "LQR/certs/r9_diag_04_hand.json",
+   "LQR/certs/r9_diag_34_hand.json",
+   "LQR/certs/r9_diag_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 10,
+  "list_index": 384,
+  "mask": 39063794119,
+  "S": "111.../111.../11...1/...11./...11./..1..1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r10_diag_03_hand.json.gz",
+   "LQR/certs/r10_diag_34_hand.json.gz",
+   "LQR/certs/r10_diag_grow_50_out_33le34.json.gz",
+   "LQR/certs/r10_diag_grow_50_out_34le33.json.gz",
+   "LQR/certs/r10_reg01_T03.json",
+   "LQR/certs/r10_reg35_T34.json"
+  ]
+ },
+ {
+  "residue_index": 11,
+  "list_index": 385,
+  "mask": 34701619655,
+  "S": "111.../111.../11.1../...11./..1.1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r11_diag_01_hand.json",
+   "LQR/certs/r11_diag_03_hand.json",
+   "LQR/certs/r11_diag_34_hand.json",
+   "LQR/certs/r11_diag_35_hand.json.gz",
+   "LQR/certs/r11_diag_grow_50_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 12,
+  "list_index": 491,
+  "mask": 17719124427,
+  "S": "11.1../111.../.11.../1..1../.....1/....1.",
+  "lane": "LQR",
+  "n_cert_files": 4,
+  "cert_files": [
+   "LQR/certs/r12_diag_01_hand.json",
+   "LQR/certs/r12_diag_02_hand.json",
+   "LQR/certs/r12_diag_grow_30_out.json.gz",
+   "LQR/certs/r12_diag_grow_32_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 13,
+  "list_index": 512,
+  "mask": 35721102502,
+  "S": ".11..1/.1..1./..11../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 4,
+  "cert_files": [
+   "LQR/certs/r13_diag_12_hand.json.gz",
+   "LQR/certs/r13_diag_13_hand.json.gz",
+   "LQR/certs/r13_diag_14_hand.json.gz",
+   "LQR/certs/r13_diag_15_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 14,
+  "list_index": 602,
+  "mask": 34646844313,
+  "S": "1..11./.111../.111../111.../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r14_diag_01_hand.json",
+   "LQR/certs/r14_diag_04_hand.json",
+   "LQR/certs/r14_diag_05_hand.json",
+   "LQR/certs/r14_diag_12_hand.json",
+   "LQR/certs/r14_diag_14_hand.json",
+   "LQR/certs/r14_diag_15_hand.json.gz",
+   "LQR/certs/r14_diag_grow_54_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 15,
+  "list_index": 712,
+  "mask": 35721339762,
+  "S": ".1..11/1.11../.11.../.1.1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 3,
+  "cert_files": [
+   "LQR/certs/r15_diag_23_hand.json.gz",
+   "LQR/certs/r15_diag_24_hand.json.gz",
+   "LQR/certs/r15_diag_grow_23_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 16,
+  "list_index": 3242,
+  "mask": 17717825739,
+  "S": "11.1../11..../1..1../..1.../.....1/....1.",
+  "lane": "LQR",
+  "n_cert_files": 1,
+  "cert_files": [
+   "LQR/certs/r16_diag_grow_10_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 17,
+  "list_index": 4569,
+  "mask": 17718087886,
+  "S": ".111../11..../1..1../1.1.../.....1/....1.",
+  "lane": "LQR",
+  "n_cert_files": 1,
+  "cert_files": [
+   "LQR/certs/r17_g1_110_free_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 18,
+  "list_index": 7610,
+  "mask": 34630554062,
+  "S": ".111../111.../1.1.../1..1../....1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 1,
+  "cert_files": [
+   "LQR/certs/r18_sum_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 19,
+  "list_index": 7611,
+  "mask": 35842445798,
+  "S": ".11..1/111.../1.1.../...11./...11./1....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r19_diag_15_hand.json.gz",
+   "LQR/certs/r19_diag_31_hand.json.gz",
+   "LQR/certs/r19_diag_34_hand.json.gz",
+   "LQR/certs/r19_diag_grow_53_out_01le11.json.gz",
+   "LQR/certs/r19_diag_grow_53_out_11le01.json.gz",
+   "LQR/certs/r19_reg12_T15.json",
+   "LQR/certs/r19_reg12_T25.json"
+  ]
+ },
+ {
+  "residue_index": 20,
+  "list_index": 7612,
+  "mask": 34647630675,
+  "S": "11..1./1.11../.111../.1.1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r20_diag_02_hand.json",
+   "LQR/certs/r20_diag_04_hand.json",
+   "LQR/certs/r20_diag_05_hand.json",
+   "LQR/certs/r20_diag_23_hand.json",
+   "LQR/certs/r20_diag_24_hand.json",
+   "LQR/certs/r20_diag_25_hand.json.gz",
+   "LQR/certs/r20_diag_grow_54_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 21,
+  "list_index": 7620,
+  "mask": 34647331290,
+  "S": ".1.11./111.../1.1.../1..1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r21_diag_12_hand.json",
+   "LQR/certs/r21_diag_13_hand.json",
+   "LQR/certs/r21_diag_15_hand.json",
+   "LQR/certs/r21_diag_23_hand.json",
+   "LQR/certs/r21_diag_25_hand.json.gz",
+   "LQR/certs/r21_diag_34_hand.json",
+   "LQR/certs/r21_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 22,
+  "list_index": 7629,
+  "mask": 34647331038,
+  "S": ".1111./11..../1.1.../1..1../1...1./.....1",
+  "lane": "LQD",
+  "n_cert_files": 2,
+  "cert_files": [
+   "LQD/certs/starlem_15_1234_d_hand_vcol.json",
+   "LQD/certs/starlem_51_1234_c2_hand_vcol.json"
+  ]
+ },
+ {
+  "residue_index": 23,
+  "list_index": 7630,
+  "mask": 35721073082,
+  "S": ".1.111/.11.../1.1.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 3,
+  "cert_files": [
+   "LQR/certs/r23_diag_12_hand.json.gz",
+   "LQR/certs/r23_diag_13_hand.json.gz",
+   "LQR/certs/r23_diag_34_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 24,
+  "list_index": 7631,
+  "mask": 35721077242,
+  "S": ".1.111/111.../.11.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 4,
+  "cert_files": [
+   "LQR/certs/r24_diag_12_hand.json.gz",
+   "LQR/certs/r24_diag_13_hand.json",
+   "LQR/certs/r24_diag_23_hand.json.gz",
+   "LQR/certs/r24_diag_34_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 25,
+  "list_index": 7633,
+  "mask": 34647339486,
+  "S": ".1111./111.../111.../1..1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r25_diag_12_hand.json",
+   "LQR/certs/r25_diag_13_hand.json",
+   "LQR/certs/r25_diag_15_hand.json.gz",
+   "LQR/certs/r25_diag_34_hand.json",
+   "LQR/certs/r25_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 26,
+  "list_index": 7634,
+  "mask": 35725013486,
+  "S": ".111.1/111.../111.../...11./1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r26_diag_12_hand.json.gz",
+   "LQR/certs/r26_diag_13_hand.json.gz",
+   "LQR/certs/r26_diag_34_hand.json.gz",
+   "LQR/certs/r26_diag_35_hand.json.gz",
+   "LQR/certs/r26_diag_grow_51_out.json"
+  ]
+ },
+ {
+  "residue_index": 27,
+  "list_index": 7637,
+  "mask": 35738932462,
+  "S": ".111.1/11..1./1.11../1.11../.1..1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r27_diag_12_hand.json",
+   "LQR/certs/r27_diag_14_hand.json.gz",
+   "LQR/certs/r27_diag_15_hand.json",
+   "LQR/certs/r27_diag_23_hand.json.gz",
+   "LQR/certs/r27_diag_24_hand.json.gz",
+   "LQR/certs/r27_diag_25_hand.json.gz",
+   "LQR/certs/r27_diag_grow_54_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 28,
+  "list_index": 7645,
+  "mask": 35721077244,
+  "S": "..1111/111.../.11.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 3,
+  "cert_files": [
+   "LQR/certs/r28_diag_12_hand.json.gz",
+   "LQR/certs/r28_diag_13_hand.json.gz",
+   "LQR/certs/r28_diag_34_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 29,
+  "list_index": 7646,
+  "mask": 35842716150,
+  "S": ".11.11/111.../111.../1..11./...11./1....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r29_diag_12_hand.json.gz",
+   "LQR/certs/r29_diag_13_hand.json.gz",
+   "LQR/certs/r29_diag_34_hand.json.gz",
+   "LQR/certs/r29_diag_grow_51_out.json.gz",
+   "LQR/certs/r29_diag_grow_53_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 30,
+  "list_index": 7709,
+  "mask": 34651263438,
+  "S": ".111../111.../1.1.../...11./1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r30_diag_12_hand.json",
+   "LQR/certs/r30_diag_13_hand.json",
+   "LQR/certs/r30_diag_14_hand.json",
+   "LQR/certs/r30_diag_15_hand.json.gz",
+   "LQR/certs/r30_diag_34_hand.json",
+   "LQR/certs/r30_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 31,
+  "list_index": 7711,
+  "mask": 35721102566,
+  "S": ".11..1/11..1./..11../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 10,
+  "cert_files": [
+   "LQR/certs/r31_diag_12_hand.json",
+   "LQR/certs/r31_diag_13_hand.json",
+   "LQR/certs/r31_diag_14_hand.json.gz",
+   "LQR/certs/r31_diag_15_hand.json",
+   "LQR/certs/r31_diag_23_hand.json.gz",
+   "LQR/certs/r31_diag_24_hand.json.gz",
+   "LQR/certs/r31_diag_25_hand.json.gz",
+   "LQR/certs/r31_diag_34_hand.json.gz",
+   "LQR/certs/r31_diag_35_hand.json.gz",
+   "LQR/certs/r31_diag_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 32,
+  "list_index": 8336,
+  "mask": 35721339763,
+  "S": "11..11/1.11../.11.../.1.1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r32_diag_02_hand.json",
+   "LQR/certs/r32_diag_04_hand.json",
+   "LQR/certs/r32_diag_23_hand.json",
+   "LQR/certs/r32_diag_24_hand.json.gz",
+   "LQR/certs/r32_diag_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 33,
+  "list_index": 47607,
+  "mask": 17718087887,
+  "S": "1111../11..../1..1../1.1.../.....1/....1.",
+  "lane": "LQR",
+  "n_cert_files": 1,
+  "cert_files": [
+   "LQR/certs/r33_diag_grow_10_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 34,
+  "list_index": 68345,
+  "mask": 34647364814,
+  "S": ".111../11..1./1.11../1..1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 10,
+  "cert_files": [
+   "LQR/certs/r34_diag_12_hand.json",
+   "LQR/certs/r34_diag_13_hand.json",
+   "LQR/certs/r34_diag_14_hand.json",
+   "LQR/certs/r34_diag_15_hand.json",
+   "LQR/certs/r34_diag_23_hand.json",
+   "LQR/certs/r34_diag_24_hand.json",
+   "LQR/certs/r34_diag_25_hand.json.gz",
+   "LQR/certs/r34_diag_34_hand.json",
+   "LQR/certs/r34_diag_35_hand.json.gz",
+   "LQR/certs/r34_diag_45_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 35,
+  "list_index": 68357,
+  "mask": 34647331294,
+  "S": ".1111./111.../1.1.../1..1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r35_diag_12_hand.json",
+   "LQR/certs/r35_diag_13_hand.json",
+   "LQR/certs/r35_diag_15_hand.json.gz",
+   "LQR/certs/r35_diag_34_hand.json",
+   "LQR/certs/r35_diag_35_hand.json.gz",
+   "LQR/certs/r35_diag_grow_51_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 36,
+  "list_index": 68358,
+  "mask": 35725005294,
+  "S": ".111.1/111.../1.1.../...11./1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r36_diag_12_hand.json.gz",
+   "LQR/certs/r36_diag_13_hand.json.gz",
+   "LQR/certs/r36_diag_14_hand.json.gz",
+   "LQR/certs/r36_diag_15_hand.json.gz",
+   "LQR/certs/r36_diag_34_hand.json.gz",
+   "LQR/certs/r36_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 37,
+  "list_index": 68359,
+  "mask": 35737883886,
+  "S": ".111.1/11..1./1.11../1..1../.1..1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r37_diag_12_hand.json",
+   "LQR/certs/r37_diag_14_hand.json.gz",
+   "LQR/certs/r37_diag_15_hand.json",
+   "LQR/certs/r37_diag_23_hand.json.gz",
+   "LQR/certs/r37_diag_24_hand.json.gz",
+   "LQR/certs/r37_diag_25_hand.json.gz",
+   "LQR/certs/r37_diag_grow_54_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 38,
+  "list_index": 68390,
+  "mask": 35721401084,
+  "S": "..1111/11.1../1.1.1./.1.1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r38_diag_12_hand.json.gz",
+   "LQR/certs/r38_diag_13_hand.json.gz",
+   "LQR/certs/r38_diag_14_hand.json.gz",
+   "LQR/certs/r38_diag_24_hand.json.gz",
+   "LQR/certs/r38_diag_25_hand.json.gz",
+   "LQR/certs/r38_diag_grow_51_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 39,
+  "list_index": 68974,
+  "mask": 35721106662,
+  "S": ".11..1/11..1./1.11../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r39_diag_12_hand.json",
+   "LQR/certs/r39_diag_13_hand.json",
+   "LQR/certs/r39_diag_14_hand.json.gz",
+   "LQR/certs/r39_diag_15_hand.json",
+   "LQR/certs/r39_diag_34_hand.json.gz",
+   "LQR/certs/r39_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 40,
+  "list_index": 68991,
+  "mask": 35721073146,
+  "S": ".1.111/111.../1.1.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r40_diag_12_hand.json.gz",
+   "LQR/certs/r40_diag_13_hand.json",
+   "LQR/certs/r40_diag_23_hand.json.gz",
+   "LQR/certs/r40_diag_34_hand.json.gz",
+   "LQR/certs/r40_diag_grow_21_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 41,
+  "list_index": 68992,
+  "mask": 35721860334,
+  "S": ".111.1/11..1./1.1.../..11../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 6,
+  "cert_files": [
+   "LQR/certs/r41_diag_12_hand.json",
+   "LQR/certs/r41_diag_13_hand.json",
+   "LQR/certs/r41_diag_14_hand.json.gz",
+   "LQR/certs/r41_diag_15_hand.json",
+   "LQR/certs/r41_diag_34_hand.json.gz",
+   "LQR/certs/r41_diag_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 42,
+  "list_index": 68993,
+  "mask": 35725275630,
+  "S": ".111.1/111.../111.../1..11./1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r42_diag_12_hand.json.gz",
+   "LQR/certs/r42_diag_13_hand.json",
+   "LQR/certs/r42_diag_14_hand.json.gz",
+   "LQR/certs/r42_diag_34_hand.json.gz",
+   "LQR/certs/r42_diag_35_hand.json",
+   "LQR/certs/r42_diag_45_hand.json.gz",
+   "LQR/certs/r42_diag_grow_51_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 43,
+  "list_index": 69003,
+  "mask": 35721077246,
+  "S": ".11111/111.../.11.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 4,
+  "cert_files": [
+   "LQR/certs/r43_diag_12_hand.json.gz",
+   "LQR/certs/r43_diag_13_hand.json",
+   "LQR/certs/r43_diag_23_hand.json.gz",
+   "LQR/certs/r43_diag_34_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 44,
+  "list_index": 69005,
+  "mask": 35738932478,
+  "S": ".11111/11..1./1.11../1.11../.1..1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 7,
+  "cert_files": [
+   "LQR/certs/r44_diag_12_hand.json",
+   "LQR/certs/r44_diag_14_hand.json.gz",
+   "LQR/certs/r44_diag_15_hand.json",
+   "LQR/certs/r44_diag_23_hand.json.gz",
+   "LQR/certs/r44_diag_24_hand.json.gz",
+   "LQR/certs/r44_diag_grow_52_out.json.gz",
+   "LQR/certs/r44_diag_grow_54_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 45,
+  "list_index": 69169,
+  "mask": 35721072894,
+  "S": ".11111/11..../1.1.../1..1../1...1./1....1",
+  "lane": "LQD",
+  "n_cert_files": 1,
+  "cert_files": [
+   "LQD/certs/starlem_12_12345_both_hand_vcol.json"
+  ]
+ },
+ {
+  "residue_index": 46,
+  "list_index": 69170,
+  "mask": 35721081342,
+  "S": ".11111/111.../111.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r46_diag_12_hand.json.gz",
+   "LQR/certs/r46_diag_13_hand.json.gz",
+   "LQR/certs/r46_diag_34_hand.json.gz",
+   "LQR/certs/r46_sum_12_hand.json.gz",
+   "LQR/certs/r46_sum_34_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 47,
+  "list_index": 69172,
+  "mask": 35755709694,
+  "S": ".11111/11..1./1.11../1.11../11..1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 5,
+  "cert_files": [
+   "LQR/certs/r47_diag_12_hand.json.gz",
+   "LQR/certs/r47_diag_14_hand.json.gz",
+   "LQR/certs/r47_diag_grow_51_out.json.gz",
+   "LQR/certs/r47_sum_12_hand.json.gz",
+   "LQR/certs/r47_sum_14_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 48,
+  "list_index": 232579,
+  "mask": 34647364830,
+  "S": ".1111./11..1./1.11../1..1../1...1./.....1",
+  "lane": "LQR",
+  "n_cert_files": 4,
+  "cert_files": [
+   "LQR/certs/r48_diag_12_hand.json",
+   "LQR/certs/r48_diag_13_hand.json",
+   "LQR/certs/r48_diag_14_hand.json",
+   "LQR/certs/r48_diag_15_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 49,
+  "list_index": 232587,
+  "mask": 35721106670,
+  "S": ".111.1/11..1./1.11../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 11,
+  "cert_files": [
+   "LQR/certs/r49_diag_12_hand.json",
+   "LQR/certs/r49_diag_13_hand.json",
+   "LQR/certs/r49_diag_14_hand.json.gz",
+   "LQR/certs/r49_diag_15_hand.json",
+   "LQR/certs/r49_diag_23_hand.json.gz",
+   "LQR/certs/r49_diag_24_hand.json.gz",
+   "LQR/certs/r49_diag_25_hand.json.gz",
+   "LQR/certs/r49_diag_34_hand.json.gz",
+   "LQR/certs/r49_diag_35_hand.json.gz",
+   "LQR/certs/r49_diag_45_hand.json.gz",
+   "LQR/certs/r49_diag_grow_32_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 50,
+  "list_index": 232596,
+  "mask": 35721401086,
+  "S": ".11111/11.1../1.1.1./.1.1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 10,
+  "cert_files": [
+   "LQR/certs/r50_diag_12_hand.json",
+   "LQR/certs/r50_diag_13_hand.json.gz",
+   "LQR/certs/r50_diag_14_hand.json",
+   "LQR/certs/r50_diag_15_hand.json",
+   "LQR/certs/r50_diag_23_hand.json.gz",
+   "LQR/certs/r50_diag_24_hand.json.gz",
+   "LQR/certs/r50_diag_25_hand.json.gz",
+   "LQR/certs/r50_diag_34_hand.json.gz",
+   "LQR/certs/r50_diag_45_hand.json.gz",
+   "LQR/certs/r50_diag_grow_53_out.json.gz"
+  ]
+ },
+ {
+  "residue_index": 51,
+  "list_index": 232722,
+  "mask": 35721073150,
+  "S": ".11111/111.../1.1.../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 8,
+  "cert_files": [
+   "LQR/certs/r51_s5_12_both.json.gz",
+   "LQR/certs/r51_s5_13_both.json.gz",
+   "LQR/certs/r51_s5_21_both.json.gz",
+   "LQR/certs/r51_s5_31_both.json.gz",
+   "LQR/certs/r51_s5_34_both.json.gz",
+   "LQR/certs/r51_sum_12_hand.json.gz",
+   "LQR/certs/r51_sum_31_hand.json.gz",
+   "LQR/certs/r51_sum_34_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 52,
+  "list_index": 232723,
+  "mask": 35725275646,
+  "S": ".11111/111.../111.../1..11./1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 9,
+  "cert_files": [
+   "LQR/certs/r52_diag_12_hand.json.gz",
+   "LQR/certs/r52_diag_13_hand.json.gz",
+   "LQR/certs/r52_diag_34_hand.json.gz",
+   "LQR/certs/r52_diag_35_hand.json.gz",
+   "LQR/certs/r52_diag_grow_51_out.json.gz",
+   "LQR/certs/r52_sum_12_hand.json.gz",
+   "LQR/certs/r52_sum_13_hand.json.gz",
+   "LQR/certs/r52_sum_34_hand.json.gz",
+   "LQR/certs/r52_sum_35_hand.json.gz"
+  ]
+ },
+ {
+  "residue_index": 53,
+  "list_index": 446009,
+  "mask": 35721106686,
+  "S": ".11111/11..1./1.11../1..1../1...1./1....1",
+  "lane": "LQR",
+  "n_cert_files": 4,
+  "cert_files": [
+   "LQR/certs/r53_sum_12_hand.json.gz",
+   "LQR/certs/r53_sum_13_hand.json.gz",
+   "LQR/certs/r53_sum_14_hand.json.gz",
+   "LQR/certs/r53_sum_15_hand.json.gz"
+  ]
+ }
+]

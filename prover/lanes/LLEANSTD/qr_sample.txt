@@ -1,0 +1,6 @@
+r0_diag_45_hand.json.gz ok=0 secs=.932729524 cnf=443364 lrat=346910
+r1_diag_grow_10_out.json.gz ok=0 secs=21.203738033 cnf=7377758 lrat=5676604
+r2_diag_13_hand.json.gz ok=0 secs=1.928982212 cnf=709648 lrat=777474
+r44_diag_12_hand.json ok=0 secs=.261750626 cnf=310758 lrat=133
+r44_diag_grow_52_out.json.gz ok=0 secs=15.041334331 cnf=9398923 lrat=2820807
+r10_diag_grow_50_out_33le34.json.gz ok=0 secs=138.206862001 cnf=32930319 lrat=10460077

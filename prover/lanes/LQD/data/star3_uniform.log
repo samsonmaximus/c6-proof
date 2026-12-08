@@ -1,0 +1,4 @@
+{"d": 4, "c2": 5, "n": [1, 1, 1], "centre": null, "l2": "hand", "leaves": [1, 2, 3], "result": "FEASIBLE", "it": 185, "cuts": 826, "unverified": 0, "stat": {"stage1": 870}, "sec": 18.2, "D": {"01": 0.33333, "02": 0.33333, "03": 0.33333, "10": 0.33333, "11": 0.
+{"d": 1, "c2": 2, "n": [1, 1, 1], "centre": null, "l2": "hand", "leaves": [1, 2, 3], "result": "INFEASIBLE", "it": 1253, "cuts": 3680, "unverified": 0, "stat": {"stage1": 3715}, "sec": 107.7}
+{"d": 1, "c2": 4, "n": [1, 1, 1], "centre": null, "l2": "hand", "leaves": [1, 2, 3], "result": "FEASIBLE", "it": 71, "cuts": 166, "unverified": 0, "stat": {"stage1": 160}, "sec": 3.4, "D": {"01": 0.33333, "02": 0.33333, "03": 0.33333, "10": 0.33333, "11": 0.66
+{"d": 4, "c2": 1, "n": [1, 1, 1], "centre": null, "l2": "hand", "leaves": [1, 2, 3], "result": "FEASIBLE", "it": 140, "cuts": 369, "unverified": 0, "stat": {"stage1": 365}, "sec": 7.7, "D": {"01": 0.33333, "02": 0.33333, "03": 0.33333, "10": 0.33333, "11": 0.6

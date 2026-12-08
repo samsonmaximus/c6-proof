@@ -1,0 +1,3 @@
+{"residue": 3, "mask": 34630553806, "cert": "LQD/certs/starlem_12_123_both_hand_vcol.json", "cert_md5": "8237bfed8bed20a57a36189d8e7f3cae", "lrat_bytes": 13426838, "lratz_bytes": 6714542, "check_s": 10, "olean_bytes": 9498384}
+{"residue": 22, "mask": 34647331038, "cert": "LQD/certs/starlem_51_1234_c2_hand_vcol.json", "cert_md5": "9d3f173f17afda58572ccd3a6d7b57a6", "lrat_bytes": 185407413, "lratz_bytes": 109936005, "check_s": 39, "olean_bytes": 113212232}
+{"residue": 45, "mask": 35721072894, "cert": "LQD/certs/starlem_12_12345_both_hand_vcol.json", "cert_md5": "25caabc0e3e9c995f745588b41d7d33b", "lrat_bytes": 214898440, "lratz_bytes": 128653378, "check_s": 47, "olean_bytes": 132682488, "note": "three modules built in parallel: 48.7 s wall, 1.6 GB max RSS"}

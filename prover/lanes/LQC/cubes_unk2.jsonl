@@ -1,0 +1,14 @@
+{"cube": 0, "cls": 54257, "mask": 35739026667, "pos": 1377174634, "neg": 32980449812, "lits": 29, "nlog": 18899, "classes_matched": 2, "classes_new": 2}
+{"cube": 1, "cls": 99054, "mask": 35742996133, "pos": 1381160485, "neg": 32976210258, "lits": 27, "nlog": 26814, "classes_matched": null, "classes_new": 2}
+{"cube": 2, "cls": 141286, "mask": 35756037813, "pos": 54105652, "neg": 32824887296, "lits": 21, "nlog": 39444, "classes_matched": null, "classes_new": 1}
+{"cube": 3, "cls": 258838, "mask": 35809613477, "pos": 1179326117, "neg": 32893044760, "lits": 24, "nlog": 41359, "classes_matched": null, "classes_new": 4}
+{"cube": 4, "cls": 4525, "mask": 35721369269, "pos": 1091098164, "neg": 24407908674, "lits": 26, "nlog": 46619, "classes_matched": null, "classes_new": 1}
+{"cube": 5, "cls": 6868, "mask": 35721434805, "pos": 35450885652, "neg": 32859621440, "lits": 23, "nlog": 49114, "classes_matched": null, "classes_new": 1}
+{"cube": 6, "cls": 18286, "mask": 35722479347, "pos": 1094288978, "neg": 32858314756, "lits": 23, "nlog": 51293, "classes_matched": null, "classes_new": 1}
+{"cube": 7, "cls": 52668, "mask": 35738998445, "pos": 303404684, "neg": 32842057792, "lits": 22, "nlog": 55372, "classes_matched": null, "classes_new": 1}
+{"cube": 8, "cls": 55767, "mask": 35739061433, "pos": 270961848, "neg": 32980415302, "lits": 27, "nlog": 57986, "classes_matched": null, "classes_new": 1}
+{"cube": 9, "cls": 69873, "mask": 35741918117, "pos": 35471385509, "neg": 30829810714, "lits": 26, "nlog": 59351, "classes_matched": null, "classes_new": 1}
+{"cube": 10, "cls": 69924, "mask": 35741919141, "pos": 35471370149, "neg": 15797686280, "lits": 25, "nlog": 59789, "classes_matched": null, "classes_new": 1}
+{"cube": 11, "cls": 143027, "mask": 35756099249, "pos": 35755050673, "neg": 32963377486, "lits": 29, "nlog": 68483, "classes_matched": null, "classes_new": 1}
+{"cube": 12, "cls": 292478, "mask": 35814762417, "pos": 110733104, "neg": 32904445956, "lits": 23, "nlog": 74277, "classes_matched": null, "classes_new": 1}
+{"cube": 13, "cls": 298286, "mask": 35817383849, "pos": 109160232, "neg": 32901300226, "lits": 21, "nlog": 74406, "classes_matched": null, "classes_new": 1}

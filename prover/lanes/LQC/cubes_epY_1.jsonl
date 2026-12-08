@@ -1,0 +1,6 @@
+{"cube": 0, "cls": 99525, "mask": 35742999025, "pos": 35740885360, "neg": 32967492106, "lits": 23, "nlog": 6727, "classes_matched": 128, "classes_new": 3}
+{"cube": 1, "cls": 144094, "mask": 35756111537, "pos": 1127921329, "neg": 32963035404, "lits": 25, "nlog": 7203, "classes_matched": null, "classes_new": 1}
+{"cube": 2, "cls": 52184, "mask": 35738994597, "pos": 1377142564, "neg": 32757651456, "lits": 20, "nlog": 7937, "classes_matched": null, "classes_new": 2}
+{"cube": 3, "cls": 76724, "mask": 35742176911, "pos": 35742176911, "neg": 13648333152, "lits": 23, "nlog": 8373, "classes_matched": null, "classes_new": 4}
+{"cube": 4, "cls": 124267, "mask": 35750363627, "pos": 1120076138, "neg": 15789241860, "lits": 27, "nlog": 9003, "classes_matched": null, "classes_new": 2}
+{"cube": 5, "cls": 109978, "mask": 35743319787, "pos": 307725930, "neg": 32975620356, "lits": 25, "nlog": 9326, "classes_matched": null, "classes_new": 1}

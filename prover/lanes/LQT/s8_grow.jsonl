@@ -1,0 +1,2 @@
+{"tag": "s8_X_grow_32", "d": 3, "c2": 2, "region": "X", "extra": [], "mode": "out", "result": "INFEASIBLE", "rounds": [[14, "INFEASIBLE", 95.7, null]], "cert": "certs/s8_X_grow_32.json", "sec": 97.7}
+{"tag": "s8_Y_grow_21", "d": 2, "c2": 1, "region": "Y", "extra": [], "mode": "out", "result": "INFEASIBLE", "rounds": [[14, "INFEASIBLE", 127.8, null]], "cert": "certs/s8_Y_grow_21.json", "sec": 130.3}

@@ -1,0 +1,881 @@
+{
+ "snapshot": "Sat Nov 28 21:41:22 UTC 2026",
+ "classes": 532556,
+ "cube_cover": {
+  "classes": 532556,
+  "pairs": 52602685,
+  "covered_by_R34_cube": 521100,
+  "covered_by_R38_cube": 463396,
+  "covered_by_refereed_cube": 526441,
+  "covered_by_certified_cube": 532122,
+  "covered_only_by_unrefereed_certified": 5681,
+  "covered_only_by_uncertified": 19,
+  "covered_by_none": 415,
+  "not_covered_by_certified": 434,
+  "covered_by_certified_depth1": 531395,
+  "covered_by_certified_depth2": 37003,
+  "covered_by_certified_depth2_only": 727,
+  "by_shape_forcing": {
+   "6/0": {
+    "classes": 85157,
+    "refereed": 82389,
+    "certified": 84821
+   },
+   "6/1": {
+    "classes": 444498,
+    "refereed": 441188,
+    "certified": 444437
+   },
+   "51/0": {
+    "classes": 2778,
+    "refereed": 2769,
+    "certified": 2769
+   },
+   "42/0": {
+    "classes": 61,
+    "refereed": 42,
+    "certified": 42
+   },
+   "411/0": {
+    "classes": 61,
+    "refereed": 53,
+    "certified": 53
+   },
+   "222/0": {
+    "classes": 1,
+    "refereed": 0,
+    "certified": 0
+   }
+  }
+ },
+ "not_in_certified_cube": 434,
+ "not_in_certified_cube_split": {
+  "named_finite_closure_all_files_refereed": 80,
+  "named_finite_closure_not_fully_refereed": 2,
+  "no_finite_closure": 352,
+  "no_finite_closure__sample_closure_refereed": 83,
+  "no_finite_closure__sample_closure_unrefereed": 269,
+  "no_finite_closure__no_sample_closure": 0,
+  "no_finite_closure__in_uncertified_cube": 18
+ },
+ "finite_family_accounting_all_classes": {
+  "refereed_cube": 526441,
+  "certified_cube_unrefereed_only": 5681,
+  "named_finite_closure_refereed": 80,
+  "named_finite_closure_unrefereed": 2,
+  "no_finite_closure": 352
+ },
+ "closures_with_support_mismatch_or_missing_file": {},
+ "list_problems": [],
+ "cube_table_problems": [],
+ "cross_checks": {
+  "consolidated_rows": 399,
+  "consolidated_killed_at_depth2_rows": 295,
+  "consolidated_killed_at_depth2_in_refereed_depth2_cube": 295,
+  "consolidated_killed_at_depth2_not_in_refereed_cube": [],
+  "consolidated_named_rows": 104,
+  "consolidated_named_rows_in_certified_cube": {
+   "4455": {
+    "CERT": {
+     "cubes": 2,
+     "first": "s8 6",
+     "batch": [
+      "s8 0..59"
+     ],
+     "design": "S"
+    }
+   },
+   "5278": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 56",
+     "batch": [
+      "s8 0..59"
+     ],
+     "design": "S"
+    }
+   },
+   "5480": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 66",
+     "batch": [
+      "s8 60..119"
+     ],
+     "design": "S"
+    }
+   },
+   "8503": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 52",
+     "batch": [
+      "s8 0..59"
+     ],
+     "design": "S"
+    }
+   },
+   "43891": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 127",
+     "batch": [
+      "s8 120..128"
+     ],
+     "design": "S"
+    }
+   },
+   "45660": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 120",
+     "batch": [
+      "s8 120..128"
+     ],
+     "design": "S"
+    }
+   },
+   "50665": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 78",
+     "batch": [
+      "s8 60..119"
+     ],
+     "design": "S"
+    }
+   },
+   "52614": {
+    "CERT": {
+     "cubes": 2,
+     "first": "s8 74",
+     "batch": [
+      "s8 60..119"
+     ],
+     "design": "S"
+    }
+   },
+   "84562": {
+    "CERT": {
+     "cubes": 2,
+     "first": "s8 126",
+     "batch": [
+      "s8 120..128"
+     ],
+     "design": "S"
+    }
+   },
+   "135999": {
+    "CERT": {
+     "cubes": 1,
+     "first": "s8 113",
+     "batch": [
+      "s8 60..119"
+     ],
+     "design": "S"
+    }
+   }
+  },
+  "new_survivors": 309,
+  "new_survivors_in_certified_cube": {},
+  "new_survivors_in_uncertified_cube_only": {
+   "3089": {
+    "NONE": {
+     "cubes": 2,
+     "first": "s8 130",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3091": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 131",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3092": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 132",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3094": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 133",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3095": {
+    "NONE": {
+     "cubes": 3,
+     "first": "s8 130",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3098": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 134",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3099": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 134",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3202": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 135",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3203": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 136",
+     "batch": [],
+     "design": null
+    }
+   },
+   "3210": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 137",
+     "batch": [],
+     "design": null
+    }
+   },
+   "4256": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 138",
+     "batch": [],
+     "design": null
+    }
+   },
+   "4267": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 139",
+     "batch": [],
+     "design": null
+    }
+   },
+   "4275": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 140",
+     "batch": [],
+     "design": null
+    }
+   },
+   "4342": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 138",
+     "batch": [],
+     "design": null
+    }
+   },
+   "8231": {
+    "NONE": {
+     "cubes": 2,
+     "first": "s8 130",
+     "batch": [],
+     "design": null
+    }
+   },
+   "11394": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 140",
+     "batch": [],
+     "design": null
+    }
+   },
+   "14085": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 136",
+     "batch": [],
+     "design": null
+    }
+   },
+   "14329": {
+    "NONE": {
+     "cubes": 1,
+     "first": "s8 137",
+     "batch": [],
+     "design": null
+    }
+   }
+  },
+  "undecided": 41,
+  "undecided_now": {
+   "4525": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 4",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "4749": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "5519": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "5528": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "6868": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 5",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "7276": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "7764": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "14084": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, files re-certified by REF_41",
+    "sf_new": [
+     "AW0"
+    ],
+    "sf_open_new": false
+   },
+   "18286": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 6",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "18342": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, files re-certified by REF_41",
+    "sf_new": [
+     "AW0"
+    ],
+    "sf_open_new": false
+   },
+   "18356": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, files re-certified by REF_41",
+    "sf_new": [
+     "AW0"
+    ],
+    "sf_open_new": false
+   },
+   "47637": {
+    "cube_cover": {},
+    "finite": "named finite closure, files re-certified by REF_29",
+    "sample": "none",
+    "sf_new": [
+     "OPEN: no plain pair and loop iteration limit"
+    ],
+    "sf_open_new": true
+   },
+   "47684": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "49981": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "50720": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "52146": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 12 files with a referee record)",
+    "sf_new": [
+     "OPEN: no plain pair and loop iteration limit",
+     "AW+AVG"
+    ],
+    "sf_open_new": true
+   },
+   "52668": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 7",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "52919": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "53192": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 12 files with a referee record)",
+    "sf_new": [
+     "OPEN: no plain pair and loop iteration limit",
+     "AW+AVG"
+    ],
+    "sf_open_new": true
+   },
+   "55767": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 8",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "63615": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "69497": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "69873": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 9",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "69924": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 10",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "70206": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "76727": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "84495": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "113293": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "136058": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "140181": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "140258": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "142429": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "143027": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 11",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "143048": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "143065": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "251113": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "277033": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "280956": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "292478": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 12",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   },
+   "298286": {
+    "cube_cover": {
+     "CERT": {
+      "cubes": 1,
+      "first": "unk2 13",
+      "batch": [
+       "unk2 0..13"
+      ],
+      "design": "L1"
+     }
+    },
+    "finite": "certified cube, unrefereed",
+    "sample": "sample-family closure, files re-certified by REF_41",
+    "sf_new": [
+     "AW0"
+    ],
+    "sf_open_new": false
+   },
+   "495372": {
+    "cube_cover": {},
+    "finite": "none",
+    "sample": "sample-family closure, unrefereed (0 of 8 files with a referee record)",
+    "sf_new": [
+     "AW+pair"
+    ],
+    "sf_open_new": false
+   }
+  },
+  "overlaps_between_lead_lists": {
+   "consolidated_new": 0,
+   "consolidated_undecided": 0,
+   "new_undecided": 0
+  },
+  "not_in_certified_cube_and_in_no_lead_list": [],
+  "sf_closed_new_classes": 346,
+  "sf_open_new_classes": [
+   47651,
+   47637,
+   52146,
+   53192
+  ],
+  "sf_closed_new_not_in_new_lists": [],
+  "new_lists_not_in_sf_closed_or_open": [],
+  "sf_closed_and_sf_open_both": [],
+  "sf_closed_json_classes": [
+   2867,
+   2868,
+   5103,
+   5104,
+   5405,
+   47639,
+   47640,
+   47647,
+   47650,
+   47651,
+   49934,
+   55976,
+   55977,
+   55979
+  ],
+  "sf_closed_json_and_sf_open_new_both": [
+   47651
+  ],
+  "classes_with_duplicate_sf_new_rows": {
+   "47651": [
+    "OPEN: no plain pair and loop iteration limit",
+    "OPEN: no plain pair and loop rounding failed"
+   ],
+   "52146": [
+    "OPEN: no plain pair and loop iteration limit",
+    "AW+AVG"
+   ],
+   "53192": [
+    "OPEN: no plain pair and loop iteration limit",
+    "AW+AVG"
+   ]
+  },
+  "lead_new_status_counts": {
+   "closed_finite": 0,
+   "closed_sample_only": 71,
+   "open": 279,
+   "open_with_AW_on_t_ge_102": 211,
+   "open_partial": 68
+  },
+  "lead_new_status_open_but_lane_closed_sample": 275,
+  "consolidated_status_stale": {
+   "10": {
+    "lead": "closed by L-QT round 2 (= sample support 8; hypothesis-free certificate) [certified, unrefereed; lead confirme",
+    "audit": "named finite closure, files re-certified by REF_37"
+   },
+   "62": {
+    "lead": "closed by L-QT round 4 (row dichotomy, one pair of certificates) [certified, unrefereed]",
+    "audit": "named finite closure, files re-certified by REF_37"
+   },
+   "63": {
+    "lead": "closed by L-QT round 4 (row dichotomy, one pair of certificates) [certified, unrefereed]",
+    "audit": "named finite closure, files re-certified by REF_37"
+   },
+   "64": {
+    "lead": "closed by L-QT round 4 (row dichotomy, one pair of certificates) [certified, unrefereed]",
+    "audit": "named finite closure, files re-certified by REF_37"
+   },
+   "80": {
+    "lead": "closed by L-QT round 4 (row dichotomy, one pair of certificates) [certified, unrefereed]",
+    "audit": "named finite closure, files re-certified by REF_37"
+   },
+   "81": {
+    "lead": "closed by L-QT round 4 (row dichotomy, one pair of certificates) [certified, unrefereed]",
+    "audit": "named finite closure, files re-certified by REF_37"
+   },
+   "129": {
+    "lead": "closed by L-QT round 4 (row dichotomy, one pair of certificates) [certified, unrefereed]",
+    "audit": "named finite closure, files re-certified by REF_37"
+   }
+  },
+  "only_closure_is_sample_family": 352,
+  "closed_by_both_cube_and_named_finite": 13
+ }
+}

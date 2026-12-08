@@ -1,0 +1,46 @@
+{
+ "lemmaT_type_level_720_orders": true,
+ "lemmaT_random_triples": {
+  "configurations": 300,
+  "without_hexagon": 0
+ },
+ "np4_step2_possible_combinations_by_theta(delta<=theta*k)": {
+  "0.25": {
+   "count": 12,
+   "all_of_the_stated_form": true
+  },
+  "0.5": {
+   "count": 12,
+   "all_of_the_stated_form": true
+  },
+  "0.99": {
+   "count": 12,
+   "all_of_the_stated_form": true
+  },
+  "1.0": {
+   "count": 12,
+   "all_of_the_stated_form": true
+  },
+  "1.5": {
+   "count": 12,
+   "all_of_the_stated_form": true
+  },
+  "2.0": {
+   "count": 12,
+   "all_of_the_stated_form": true
+  }
+ },
+ "np4_identity_E_and_flipflip_equivalence_violations": 0,
+ "np4_step3_allowed_sets_and_hexagons": true,
+ "np4_step4_forced_values": true,
+ "np4_bound_at_t=0.16": {
+  "max_over_true_region": 0.986667,
+  "at": [
+   0.04,
+   0.04
+  ],
+  "note_formula": 0.986667,
+  "max_if_only_the_two_stated_constraints_were_used": 0.986793
+ },
+ "np4_exact_threshold_t": 0.162102
+}

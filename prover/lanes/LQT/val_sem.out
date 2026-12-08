@@ -1,0 +1,22 @@
+{
+ "L-QB families (covered classes only): evaluated": 104650,
+ "L-QB families (covered classes only): min sum": 1.0,
+ "L-QB families (covered classes only): not covered": 471350,
+ "L-QB families used": 100,
+ "full split family N=12: evaluated": 11520,
+ "full split family N=12: min sum": 1.0,
+ "full split family N=12: wrong weights (sum > 1): consequence FALSE": 3024,
+ "full split family N=12: wrong-weight trials": 69120,
+ "random covering split subfamily N=12: evaluated": 34560,
+ "random covering split subfamily N=12: min sum": 1.0,
+ "random covering split subfamily N=12: wrong weights (sum > 1): consequence FALSE": 5490,
+ "random covering split subfamily N=12: wrong-weight trials": 207360,
+ "random covering split subfamily N=18: evaluated": 23040,
+ "random covering split subfamily N=18: min sum": 1.0,
+ "random covering split subfamily N=18: wrong weights (sum > 1): consequence FALSE": 6734,
+ "random covering split subfamily N=18: wrong-weight trials": 138240,
+ "random covering split subfamily N=24: evaluated": 11520,
+ "random covering split subfamily N=24: min sum": 1.0,
+ "random covering split subfamily N=24: wrong weights (sum > 1): consequence FALSE": 4199,
+ "random covering split subfamily N=24: wrong-weight trials": 69120
+}

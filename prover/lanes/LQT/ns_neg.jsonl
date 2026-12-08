@@ -1,0 +1,9 @@
+{"cert": "c62_frees_C1_z55a3_u01v01_none.json", "hyps": 1, "cuts": 23, "norow": "REJECTED: AssertionError", "nohyp": "REJECTED: AssertionError"}
+{"cert": "c62_frees_C2_t22c4_z55r5.json", "hyps": 1, "cuts": 30, "norow": "REJECTED: AssertionError", "nohyp": "REJECTED: AssertionError"}
+{"cert": "c129_frees_C1_z55a3_u01v01_ac.json", "hyps": 2, "cuts": 196, "norow": "REJECTED: AssertionError", "nohyp": "REJECTED: AssertionError"}
+{"cert": "c8492_frees_C1_z44a1_u02v02_ac.json", "hyps": 2, "cuts": 92, "norow": "REJECTED: AssertionError", "nohyp": "REJECTED: AssertionError"}
+{"cert": "c8492_frees_C2_t33c5_z44r4.json", "hyps": 2, "cuts": 34, "norow": "REJECTED: AssertionError", "nohyp": "REJECTED: AssertionError"}
+{"cert": "c417_frees_C1_z55a3_u02_ac.json", "hyps": 0, "cuts": 267, "norow": "REJECTED: AssertionError", "nohyp": "no hypothesis in the certificate"}
+{"cert": "c417_frees_C2_t13c4_z55r5.json", "hyps": 0, "cuts": 36, "norow": "REJECTED: AssertionError", "nohyp": "no hypothesis in the certificate"}
+{"cert": "c84562_frees_C1_z33a0_u12v12_ac.json", "hyps": 0, "cuts": 144, "norow": "REJECTED: AssertionError", "nohyp": "no hypothesis in the certificate"}
+{"cert": "c84562_frees_C2_t44c5_z33r3.json", "hyps": 0, "cuts": 35, "norow": "REJECTED: AssertionError", "nohyp": "no hypothesis in the certificate"}

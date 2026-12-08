@@ -1,0 +1,4 @@
+{"cert": "pool_rgtest.json", "clauses_tested": 21063, "of": 21063}
+{"source": "random balanced words (design RG: the words of a diagonal cell are forced on one row)", "configurations": 120, "clause_evaluations": 2527560, "FALSE": 0, "control_false_without_neg_s": 799212, "control_false_without_guard_G": 2455, "control_false_without_pos_s": 1768, "skipped_missing_word": 0}
+{"cert": "pool_rgtest.json", "clauses_tested": 21063, "of": 21063}
+{"source": "random balanced words (design RG, NEGATIVE CONTROL: the words of a diagonal cell are on independent rows; false clauses are expected)", "configurations": 120, "clause_evaluations": 2527560, "FALSE": 5, "control_false_without_neg_s": 859380, "control_false_without_guard_G": 3081, "control_false_without_pos_s": 1939, "skipped_missing_word": 0}

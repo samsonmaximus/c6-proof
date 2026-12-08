@@ -1,0 +1,27 @@
+name: statement
+# Builds the target statement, its definitions, the sanity examples and the non-vacuity theorem
+# (`lean/Erdos811/Statement.lean`, `lean/Erdos811/Nonvacuous.lean`) and prints their axioms.
+# The full proof needs ~8 CPU-hours and 30 GB of disk; see README.md, "Level 3".
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  statement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch prebuilt Mathlib
+        run: lake exe cache get
+      - name: Build statement and non-vacuity
+        run: lake build Erdos811.Statement Erdos811.Nonvacuous 2>&1 | grep -v 'designed for use with the module system'
+      - name: Print axioms
+        run: lake env lean scripts/print_axioms.lean 2>&1 | grep -v 'designed for use with the module system'

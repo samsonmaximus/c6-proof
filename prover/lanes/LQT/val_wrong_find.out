@@ -1,0 +1,10 @@
+{
+ "weights": [
+  0.45,
+  0.39,
+  0.45
+ ],
+ "trials": 12000,
+ "counterexamples": {},
+ "examples": []
+}

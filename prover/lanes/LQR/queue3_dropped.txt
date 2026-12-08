@@ -1,0 +1,23 @@
+nice -n 10 timeout 1190 python3 rscan3.py 1055 act:3,4 25 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 300 python3 rscan3.py 2004 act:0,1 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 2004 act:1,2 25 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 2001 act:0,1 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 2001 act:0,3 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 2001 act:0,4 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 2001 act:1,2 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 1190 python3 rscan3.py 2001 act:1,4 20 fam=diag sym first export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+true
+./qfam.sh
+nice -n 10 timeout 500 python3 rwl3.py b1055_act12_L1 20 400 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rwl3.log 2>&1
+nice -n 10 timeout 500 python3 rwl3.py b1055_act23_L1 20 400 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rwl3.log 2>&1
+nice -n 10 timeout 500 python3 rwl3.py b1055_act34_L1 20 400 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/rwl3.log 2>&1
+nice -n 10 timeout 90 python3 rscan3.py 1055 act:1,2 30 xh='03<=04' fam=L1 export >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 360 python3 rgrow3.py 1055 act:1,2 '11>5' 300 resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 360 python3 rgrow3.py 1055 act:2,3 '00>5' 300 resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 360 python3 rgrow3.py 1055 act:3,4 '55>0' 300 resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 460 python3 rgrow3.py 1055 act:1,2 L1 400 resume maxnew=400 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 460 python3 rgrow3.py 1055 act:2,3 L1 400 resume maxnew=400 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 460 python3 rgrow3.py 1055 act:3,4 L1 400 resume maxnew=400 >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+nice -n 10 timeout 330 python3 rscan3.py 1055 act:3,4 300 fam=L2g export resume >> /tmp/claude-0/-home-user-erdos811-workspace/8d42b55d-bb73-54ec-a283-060cb67c94ac/scratchpad/lqr/scan3.out 2>&1
+./q4gc_b.sh
+./qL1b.sh

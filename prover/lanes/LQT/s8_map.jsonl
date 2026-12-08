@@ -1,0 +1,2 @@
+{"D": [1, 1, 4, 6], "mode": "out", "cap": 45.0, "cell": [0, 0], "c": 1, "result": "UNKNOWN", "rounds": [[2, "FEASIBLE"], [74, "UNKNOWN"]], "sec": 45.6}
+{"D": [1, 1, 4, 6], "mode": "out", "cap": 45.0, "cell": [0, 0], "c": 2, "result": "UNKNOWN", "rounds": [[2, "FEASIBLE"], [67, "UNKNOWN"]], "sec": 45.7}

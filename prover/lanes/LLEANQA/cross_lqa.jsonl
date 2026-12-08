@@ -1,0 +1,12 @@
+{"formula": "fb0", "lean_clauses": 178820, "lean_cell_only": 170045, "lqa_cell_only": 170045, "equal": true, "lqa_distinct_cube_images": 169488, "lqa_distinct_listed_images": 549}
+{"formula": "fb1", "lean_clauses": 179060, "lean_cell_only": 171560, "lqa_cell_only": 171560, "equal": true, "lqa_distinct_cube_images": 169764, "lqa_distinct_listed_images": 1788}
+{"formula": "p0", "lean_clauses": 132056, "lean_cell_only": 26, "lqa_cell_only": 26, "equal": true, "records": 0}
+{"formula": "p1", "lean_clauses": 125713, "lean_cell_only": 4509, "lqa_cell_only": 4509, "equal": true, "records": 4474}
+{"formula": "p2", "lean_clauses": 121851, "lean_cell_only": 958, "lqa_cell_only": 958, "equal": true, "records": 919}
+{"formula": "p57", "lean_clauses": 106833, "lean_cell_only": 4229, "lqa_cell_only": 4229, "equal": true, "records": 4184}
+{"formula": "p100", "lean_clauses": 82332, "lean_cell_only": 1884, "lqa_cell_only": 1884, "equal": true, "records": 1861}
+{"formula": "p150", "lean_clauses": 104001, "lean_cell_only": 4589, "lqa_cell_only": 4589, "equal": true, "records": 4566}
+{"formula": "p200", "lean_clauses": 97585, "lean_cell_only": 4870, "lqa_cell_only": 4870, "equal": true, "records": 4843}
+{"formula": "p250", "lean_clauses": 86303, "lean_cell_only": 2974, "lqa_cell_only": 2974, "equal": true, "records": 2951}
+{"formula": "p300", "lean_clauses": 117034, "lean_cell_only": 602, "lqa_cell_only": 602, "equal": true, "records": 520}
+{"formula": "p332", "lean_clauses": 152008, "lean_cell_only": 172, "lqa_cell_only": 172, "equal": true, "records": 0}

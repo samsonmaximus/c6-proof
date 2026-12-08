@@ -1,0 +1,2 @@
+{"cert": "certs/s8_X_grow_32.json", "cuts_tested": 150, "max_eps": 0.0, "invalid": 0, "with_mrow": 0, "ctrlA_tested": 0, "ctrlA_invalid_without_the_row": 0, "ctrlB_tested": 150, "ctrlB_invalid_with_a_literal_released": 79}
+{"cert": "certs/s8_Y_grow_21.json", "cuts_tested": 150, "max_eps": 0.0, "invalid": 0, "with_mrow": 0, "ctrlA_tested": 0, "ctrlA_invalid_without_the_row": 0, "ctrlB_tested": 150, "ctrlB_invalid_with_a_literal_released": 92}

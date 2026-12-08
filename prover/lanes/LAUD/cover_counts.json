@@ -1,0 +1,47 @@
+{
+ "classes": 532556,
+ "pairs": 52602685,
+ "covered_by_R34_cube": 521100,
+ "covered_by_R38_cube": 463396,
+ "covered_by_refereed_cube": 526441,
+ "covered_by_certified_cube": 532122,
+ "covered_only_by_unrefereed_certified": 5681,
+ "covered_only_by_uncertified": 19,
+ "covered_by_none": 415,
+ "not_covered_by_certified": 434,
+ "covered_by_certified_depth1": 531395,
+ "covered_by_certified_depth2": 37003,
+ "covered_by_certified_depth2_only": 727,
+ "by_shape_forcing": {
+  "6/0": {
+   "classes": 85157,
+   "refereed": 82389,
+   "certified": 84821
+  },
+  "6/1": {
+   "classes": 444498,
+   "refereed": 441188,
+   "certified": 444437
+  },
+  "51/0": {
+   "classes": 2778,
+   "refereed": 2769,
+   "certified": 2769
+  },
+  "42/0": {
+   "classes": 61,
+   "refereed": 42,
+   "certified": 42
+  },
+  "411/0": {
+   "classes": 61,
+   "refereed": 53,
+   "certified": 53
+  },
+  "222/0": {
+   "classes": 1,
+   "refereed": 0,
+   "certified": 0
+  }
+ }
+}

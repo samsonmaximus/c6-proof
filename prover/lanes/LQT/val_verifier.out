@@ -1,0 +1,38 @@
+{
+ "T0 genuine bundle": "TRIANGLE CERTIFIED [('s UNSATISFIABLE', 's VERIFIED'), ('s UNSATISFIABLE', 's VERIFIED'), ('s UNSATISFIABLE', 's VERIFIED')]",
+ "T1 wrong weights": {
+  "weights": [
+   110,
+   100,
+   110
+  ],
+  "q": 200,
+  "sum_over_q": 1.6,
+  "engine": [
+   "INFEASIBLE",
+   "INFEASIBLE",
+   "INFEASIBLE"
+  ],
+  "instances_alone (valid statements about one word each)": [
+   [
+    "s UNSATISFIABLE",
+    "s VERIFIED"
+   ],
+   [
+    "s UNSATISFIABLE",
+    "s VERIFIED"
+   ],
+   [
+    "s UNSATISFIABLE",
+    "s VERIFIED"
+   ]
+  ],
+  "tqbundle": "REJECTED (assertion: weights with sum > 1: the triangle rule does not hold for them)"
+ },
+ "T2 bundle weights differ from the rows of the instances": "REJECTED (assertion: mixed row (cells) differs from the row of the bundle)",
+ "T3 theta set to 0 in 3 cuts": "REJECTED (assertion: g_root > 0)",
+ "T4 row weakened in the file, cuts kept": "REJECTED (assertion: g_root > 0)",
+ "T5a colours not the six colours": "REJECTED (assertion: colours must be the six colours)",
+ "T5b class outside S": "REJECTED (assertion: class 1)",
+ "T6 a zero weight": "REJECTED (assertion: every weight must be positive (REF_30: with a zero weight the rule says nothing))"
+}

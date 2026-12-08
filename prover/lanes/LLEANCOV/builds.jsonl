@@ -1,0 +1,5 @@
+{"target": "Erdos811.Cover.Sound", "ok": true, "wall_build_s": 4.3, "note": "first attempt 2 errors fixed; second build ok"}
+{"target": "Erdos811.Cert.CoverSingles.{C1,C11,C8494}", "ok": true, "wall": 20.98, "maxrss_mb": 1154}
+{"target": "Erdos811.Cover.Axioms (14 other C modules, Test, All)", "ok": false, "wall": 40.43, "maxrss_mb": 4084, "note": "All.lean: unqualified RowDichSingles names; C modules: C8493 9.7s, C47639 10s, C47651 4.9s, C5103 15s, C47640 11s, C2 2.5s, C3 2.8s, C12 2.7s, C23 4.5s, C47645 2.8s, C47638 6.5s, C49934 16s, C54549 5.4s, C250988 5.0s, Test 6.2s"}
+{"target": "Erdos811.Cover.Axioms", "ok": true, "wall": 17.35, "maxrss_mb": 4102, "note": "All 4.3s, Axioms 4.9s"}
+{"target": "Erdos811", "ok": true, "wall": 12.67, "maxrss_mb": 4029}

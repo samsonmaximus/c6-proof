@@ -1,0 +1,1744 @@
+{
+ "note": "Classes whose every closure (cube or named file set) lacks a referee record, grouped by the batch or file list that would have to be refereed. Snapshot Sat Nov 28 21:41:22 UTC 2026",
+ "A_classes_in_certified_cubes_but_in_no_refereed_cube": 5681,
+ "A_of_these_with_a_refereed_named_finite_closure": [
+  4455,
+  5278,
+  5480,
+  8503,
+  43891,
+  45660,
+  50665,
+  52614,
+  84562,
+  135999
+ ],
+ "A_classes_all_of_whose_covering_cubes_lie_in_one_unrefereed_batch": 2884,
+ "A_unrefereed_batches": {
+  "epA_24 0..72": {
+   "design": "L1",
+   "classes_covered": 184,
+   "classes_covered_by_this_batch_only": 59
+  },
+  "epB_26 0..56": {
+   "design": "L1",
+   "classes_covered": 145,
+   "classes_covered_by_this_batch_only": 34
+  },
+  "s8 60..119": {
+   "design": "S",
+   "classes_covered": 141,
+   "classes_covered_by_this_batch_only": 84
+  },
+  "epB_24 0..57": {
+   "design": "L1",
+   "classes_covered": 137,
+   "classes_covered_by_this_batch_only": 49
+  },
+  "epH_3 0..42": {
+   "design": "L1",
+   "classes_covered": 136,
+   "classes_covered_by_this_batch_only": 41
+  },
+  "epE_6 0..39": {
+   "design": "L1",
+   "classes_covered": 134,
+   "classes_covered_by_this_batch_only": 35
+  },
+  "epJ_1 0..36": {
+   "design": "L1",
+   "classes_covered": 127,
+   "classes_covered_by_this_batch_only": 43
+  },
+  "epB_23 0..53": {
+   "design": "L1",
+   "classes_covered": 125,
+   "classes_covered_by_this_batch_only": 53
+  },
+  "epL_7 0..34": {
+   "design": "L1",
+   "classes_covered": 120,
+   "classes_covered_by_this_batch_only": 33
+  },
+  "epG_3 0..48": {
+   "design": "L1",
+   "classes_covered": 117,
+   "classes_covered_by_this_batch_only": 38
+  },
+  "epC_4 0..34": {
+   "design": "L1",
+   "classes_covered": 116,
+   "classes_covered_by_this_batch_only": 38
+  },
+  "epD_8 0..30": {
+   "design": "L1",
+   "classes_covered": 113,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epF_7 0..35": {
+   "design": "L1",
+   "classes_covered": 113,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epL_3 0..41": {
+   "design": "L1",
+   "classes_covered": 112,
+   "classes_covered_by_this_batch_only": 32
+  },
+  "epJ_4 0..40": {
+   "design": "L1",
+   "classes_covered": 110,
+   "classes_covered_by_this_batch_only": 35
+  },
+  "epJ_2 0..42": {
+   "design": "L1",
+   "classes_covered": 107,
+   "classes_covered_by_this_batch_only": 31
+  },
+  "epG_1 0..37": {
+   "design": "L1",
+   "classes_covered": 100,
+   "classes_covered_by_this_batch_only": 31
+  },
+  "s8 0..59": {
+   "design": "S",
+   "classes_covered": 99,
+   "classes_covered_by_this_batch_only": 72
+  },
+  "epB_25 0..43": {
+   "design": "L1",
+   "classes_covered": 98,
+   "classes_covered_by_this_batch_only": 55
+  },
+  "epK_1 0..50": {
+   "design": "L1",
+   "classes_covered": 96,
+   "classes_covered_by_this_batch_only": 25
+  },
+  "epL_2 0..37": {
+   "design": "L1",
+   "classes_covered": 96,
+   "classes_covered_by_this_batch_only": 35
+  },
+  "epJ_7 0..26": {
+   "design": "L1",
+   "classes_covered": 95,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epN_1 0..37": {
+   "design": "L1",
+   "classes_covered": 95,
+   "classes_covered_by_this_batch_only": 31
+  },
+  "epA_23 0..45": {
+   "design": "L1",
+   "classes_covered": 94,
+   "classes_covered_by_this_batch_only": 45
+  },
+  "epJ_8 0..28": {
+   "design": "L1",
+   "classes_covered": 92,
+   "classes_covered_by_this_batch_only": 16
+  },
+  "epN_4 0..37": {
+   "design": "L1",
+   "classes_covered": 92,
+   "classes_covered_by_this_batch_only": 34
+  },
+  "epG_2 0..34": {
+   "design": "L1",
+   "classes_covered": 89,
+   "classes_covered_by_this_batch_only": 27
+  },
+  "epF_2 0..37": {
+   "design": "L1",
+   "classes_covered": 87,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epI_8 0..35": {
+   "design": "L1",
+   "classes_covered": 86,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epL_8 0..26": {
+   "design": "L1",
+   "classes_covered": 86,
+   "classes_covered_by_this_batch_only": 14
+  },
+  "epI_6 0..30": {
+   "design": "L1",
+   "classes_covered": 84,
+   "classes_covered_by_this_batch_only": 35
+  },
+  "epD_3 0..24": {
+   "design": "L1",
+   "classes_covered": 82,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epG_7 0..40": {
+   "design": "L1",
+   "classes_covered": 82,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epK_4 0..26": {
+   "design": "L1",
+   "classes_covered": 82,
+   "classes_covered_by_this_batch_only": 25
+  },
+  "epA_25 0..34": {
+   "design": "L1",
+   "classes_covered": 81,
+   "classes_covered_by_this_batch_only": 30
+  },
+  "epE_10 0..21": {
+   "design": "L1",
+   "classes_covered": 81,
+   "classes_covered_by_this_batch_only": 4
+  },
+  "epE_1 0..42": {
+   "design": "L1",
+   "classes_covered": 80,
+   "classes_covered_by_this_batch_only": 28
+  },
+  "epE_9 0..32": {
+   "design": "L1",
+   "classes_covered": 80,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epI_2 0..31": {
+   "design": "L1",
+   "classes_covered": 79,
+   "classes_covered_by_this_batch_only": 26
+  },
+  "epI_7 0..39": {
+   "design": "L1",
+   "classes_covered": 79,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epD_1 0..40": {
+   "design": "L1",
+   "classes_covered": 78,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epI_5 0..28": {
+   "design": "L1",
+   "classes_covered": 78,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epD_9 0..28": {
+   "design": "L1",
+   "classes_covered": 77,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epH_6 0..33": {
+   "design": "L1",
+   "classes_covered": 77,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epL_9 0..26": {
+   "design": "L1",
+   "classes_covered": 77,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epH_4 0..36": {
+   "design": "L1",
+   "classes_covered": 76,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epD_5 0..33": {
+   "design": "L1",
+   "classes_covered": 75,
+   "classes_covered_by_this_batch_only": 18
+  },
+  "epH_9 0..23": {
+   "design": "L1",
+   "classes_covered": 75,
+   "classes_covered_by_this_batch_only": 9
+  },
+  "epK_9 0..24": {
+   "design": "L1",
+   "classes_covered": 75,
+   "classes_covered_by_this_batch_only": 19
+  },
+  "epM_1 0..33": {
+   "design": "L1",
+   "classes_covered": 75,
+   "classes_covered_by_this_batch_only": 26
+  },
+  "epN_3 0..32": {
+   "design": "L1",
+   "classes_covered": 75,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epE_8 0..29": {
+   "design": "L1",
+   "classes_covered": 74,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epN_2 0..32": {
+   "design": "L1",
+   "classes_covered": 74,
+   "classes_covered_by_this_batch_only": 16
+  },
+  "epC_6 0..24": {
+   "design": "L1",
+   "classes_covered": 73,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epE_4 0..31": {
+   "design": "L1",
+   "classes_covered": 73,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epF_8 0..35": {
+   "design": "L1",
+   "classes_covered": 73,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epL_5 0..36": {
+   "design": "L1",
+   "classes_covered": 73,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epG_5 0..35": {
+   "design": "L1",
+   "classes_covered": 72,
+   "classes_covered_by_this_batch_only": 22
+  },
+  "epH_1 0..32": {
+   "design": "L1",
+   "classes_covered": 72,
+   "classes_covered_by_this_batch_only": 16
+  },
+  "epI_1 0..28": {
+   "design": "L1",
+   "classes_covered": 72,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epK_6 0..32": {
+   "design": "L1",
+   "classes_covered": 72,
+   "classes_covered_by_this_batch_only": 31
+  },
+  "epN_9 0..18": {
+   "design": "L1",
+   "classes_covered": 72,
+   "classes_covered_by_this_batch_only": 6
+  },
+  "epD_4 0..29": {
+   "design": "L1",
+   "classes_covered": 71,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epF_3 0..32": {
+   "design": "L1",
+   "classes_covered": 71,
+   "classes_covered_by_this_batch_only": 25
+  },
+  "epC_7 0..23": {
+   "design": "L1",
+   "classes_covered": 70,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epJ_5 0..35": {
+   "design": "L1",
+   "classes_covered": 70,
+   "classes_covered_by_this_batch_only": 29
+  },
+  "epK_8 0..21": {
+   "design": "L1",
+   "classes_covered": 70,
+   "classes_covered_by_this_batch_only": 17
+  },
+  "epA_26 0..39": {
+   "design": "L1",
+   "classes_covered": 69,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epC_3 0..30": {
+   "design": "L1",
+   "classes_covered": 69,
+   "classes_covered_by_this_batch_only": 31
+  },
+  "epM_9 0..28": {
+   "design": "L1",
+   "classes_covered": 69,
+   "classes_covered_by_this_batch_only": 14
+  },
+  "epE_2 0..32": {
+   "design": "L1",
+   "classes_covered": 68,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epE_5 0..37": {
+   "design": "L1",
+   "classes_covered": 68,
+   "classes_covered_by_this_batch_only": 19
+  },
+  "epK_2 0..29": {
+   "design": "L1",
+   "classes_covered": 68,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epD_2 0..30": {
+   "design": "L1",
+   "classes_covered": 67,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epM_4 0..32": {
+   "design": "L1",
+   "classes_covered": 67,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epC_5 0..32": {
+   "design": "L1",
+   "classes_covered": 66,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epF_5 0..33": {
+   "design": "L1",
+   "classes_covered": 66,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epM_5 0..31": {
+   "design": "L1",
+   "classes_covered": 66,
+   "classes_covered_by_this_batch_only": 17
+  },
+  "epN_6 0..30": {
+   "design": "L1",
+   "classes_covered": 66,
+   "classes_covered_by_this_batch_only": 23
+  },
+  "epD_6 0..30": {
+   "design": "L1",
+   "classes_covered": 65,
+   "classes_covered_by_this_batch_only": 25
+  },
+  "epJ_6 0..26": {
+   "design": "L1",
+   "classes_covered": 65,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epC_9 0..26": {
+   "design": "L1",
+   "classes_covered": 64,
+   "classes_covered_by_this_batch_only": 17
+  },
+  "epM_2 0..31": {
+   "design": "L1",
+   "classes_covered": 64,
+   "classes_covered_by_this_batch_only": 14
+  },
+  "epM_6 0..26": {
+   "design": "L1",
+   "classes_covered": 64,
+   "classes_covered_by_this_batch_only": 22
+  },
+  "epE_3 0..30": {
+   "design": "L1",
+   "classes_covered": 63,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epZ_1 0..23": {
+   "design": "L1",
+   "classes_covered": 63,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epI_4 0..30": {
+   "design": "L1",
+   "classes_covered": 62,
+   "classes_covered_by_this_batch_only": 21
+  },
+  "epM_7 0..30": {
+   "design": "L1",
+   "classes_covered": 61,
+   "classes_covered_by_this_batch_only": 22
+  },
+  "epC_11 0..21": {
+   "design": "L1",
+   "classes_covered": 60,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epF_9 0..32": {
+   "design": "L1",
+   "classes_covered": 60,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epG_10 0..22": {
+   "design": "L1",
+   "classes_covered": 59,
+   "classes_covered_by_this_batch_only": 4
+  },
+  "epH_7 0..25": {
+   "design": "L1",
+   "classes_covered": 59,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epJ_9 0..25": {
+   "design": "L1",
+   "classes_covered": 59,
+   "classes_covered_by_this_batch_only": 14
+  },
+  "epK_5 0..30": {
+   "design": "L1",
+   "classes_covered": 59,
+   "classes_covered_by_this_batch_only": 16
+  },
+  "epM_8 0..25": {
+   "design": "L1",
+   "classes_covered": 59,
+   "classes_covered_by_this_batch_only": 14
+  },
+  "epH_2 0..27": {
+   "design": "L1",
+   "classes_covered": 58,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epI_10 0..18": {
+   "design": "L1",
+   "classes_covered": 58,
+   "classes_covered_by_this_batch_only": 7
+  },
+  "epJ_3 0..33": {
+   "design": "L1",
+   "classes_covered": 58,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epC_1 0..28": {
+   "design": "L1",
+   "classes_covered": 57,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epC_2 0..24": {
+   "design": "L1",
+   "classes_covered": 57,
+   "classes_covered_by_this_batch_only": 17
+  },
+  "epI_11 0..21": {
+   "design": "L1",
+   "classes_covered": 57,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epL_4 0..32": {
+   "design": "L1",
+   "classes_covered": 57,
+   "classes_covered_by_this_batch_only": 18
+  },
+  "epL_6 0..18": {
+   "design": "L1",
+   "classes_covered": 57,
+   "classes_covered_by_this_batch_only": 8
+  },
+  "epN_11 0..25": {
+   "design": "L1",
+   "classes_covered": 57,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epF_11 0..17": {
+   "design": "L1",
+   "classes_covered": 56,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epK_7 0..29": {
+   "design": "L1",
+   "classes_covered": 56,
+   "classes_covered_by_this_batch_only": 24
+  },
+  "epL_11 0..22": {
+   "design": "L1",
+   "classes_covered": 56,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epG_8 0..24": {
+   "design": "L1",
+   "classes_covered": 55,
+   "classes_covered_by_this_batch_only": 20
+  },
+  "epK_3 0..18": {
+   "design": "L1",
+   "classes_covered": 55,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epD_7 0..24": {
+   "design": "L1",
+   "classes_covered": 54,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epM_3 0..22": {
+   "design": "L1",
+   "classes_covered": 54,
+   "classes_covered_by_this_batch_only": 11
+  },
+  "epN_8 0..21": {
+   "design": "L1",
+   "classes_covered": 54,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epC_8 0..16": {
+   "design": "L1",
+   "classes_covered": 52,
+   "classes_covered_by_this_batch_only": 17
+  },
+  "epG_4 0..21": {
+   "design": "L1",
+   "classes_covered": 52,
+   "classes_covered_by_this_batch_only": 26
+  },
+  "epF_4 0..25": {
+   "design": "L1",
+   "classes_covered": 51,
+   "classes_covered_by_this_batch_only": 16
+  },
+  "epK_10 0..15": {
+   "design": "L1",
+   "classes_covered": 51,
+   "classes_covered_by_this_batch_only": 3
+  },
+  "epE_7 0..15": {
+   "design": "L1",
+   "classes_covered": 50,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "epG_9 0..25": {
+   "design": "L1",
+   "classes_covered": 50,
+   "classes_covered_by_this_batch_only": 14
+  },
+  "epH_11 0..18": {
+   "design": "L1",
+   "classes_covered": 49,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epJ_10 0..19": {
+   "design": "L1",
+   "classes_covered": 49,
+   "classes_covered_by_this_batch_only": 6
+  },
+  "epL_10 0..17": {
+   "design": "L1",
+   "classes_covered": 49,
+   "classes_covered_by_this_batch_only": 4
+  },
+  "epD_11 0..20": {
+   "design": "L1",
+   "classes_covered": 48,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epH_8 0..27": {
+   "design": "L1",
+   "classes_covered": 48,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epI_3 0..26": {
+   "design": "L1",
+   "classes_covered": 46,
+   "classes_covered_by_this_batch_only": 19
+  },
+  "epN_10 0..20": {
+   "design": "L1",
+   "classes_covered": 46,
+   "classes_covered_by_this_batch_only": 6
+  },
+  "epN_5 0..22": {
+   "design": "L1",
+   "classes_covered": 46,
+   "classes_covered_by_this_batch_only": 22
+  },
+  "epE_11 0..20": {
+   "design": "L1",
+   "classes_covered": 45,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epF_6 0..24": {
+   "design": "L1",
+   "classes_covered": 45,
+   "classes_covered_by_this_batch_only": 12
+  },
+  "epG_11 0..19": {
+   "design": "L1",
+   "classes_covered": 45,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epH_10 0..23": {
+   "design": "L1",
+   "classes_covered": 45,
+   "classes_covered_by_this_batch_only": 4
+  },
+  "epL_1 0..24": {
+   "design": "L1",
+   "classes_covered": 45,
+   "classes_covered_by_this_batch_only": 12
+  },
+  "epK_11 0..18": {
+   "design": "L1",
+   "classes_covered": 44,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epN_7 0..16": {
+   "design": "L1",
+   "classes_covered": 44,
+   "classes_covered_by_this_batch_only": 12
+  },
+  "epD_10 0..14": {
+   "design": "L1",
+   "classes_covered": 43,
+   "classes_covered_by_this_batch_only": 4
+  },
+  "epC_10 0..21": {
+   "design": "L1",
+   "classes_covered": 42,
+   "classes_covered_by_this_batch_only": 7
+  },
+  "epF_10 0..14": {
+   "design": "L1",
+   "classes_covered": 42,
+   "classes_covered_by_this_batch_only": 4
+  },
+  "epM_10 0..16": {
+   "design": "L1",
+   "classes_covered": 42,
+   "classes_covered_by_this_batch_only": 5
+  },
+  "epM_11 0..12": {
+   "design": "L1",
+   "classes_covered": 42,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epI_9 0..25": {
+   "design": "L1",
+   "classes_covered": 41,
+   "classes_covered_by_this_batch_only": 12
+  },
+  "epF_1 0..20": {
+   "design": "L1",
+   "classes_covered": 40,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epG_6 0..22": {
+   "design": "L1",
+   "classes_covered": 32,
+   "classes_covered_by_this_batch_only": 13
+  },
+  "unk2 0..13": {
+   "design": "L1",
+   "classes_covered": 30,
+   "classes_covered_by_this_batch_only": 12
+  },
+  "epH_5 0..18": {
+   "design": "L1",
+   "classes_covered": 28,
+   "classes_covered_by_this_batch_only": 9
+  },
+  "s8 120..129": {
+   "design": "S",
+   "classes_covered": 17,
+   "classes_covered_by_this_batch_only": 15
+  },
+  "epY_1 0..5": {
+   "design": "L1",
+   "classes_covered": 14,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "epJ_11 0..8": {
+   "design": "L1",
+   "classes_covered": 10,
+   "classes_covered_by_this_batch_only": 0
+  },
+  "rg3 0..1": {
+   "design": "RG",
+   "classes_covered": 2,
+   "classes_covered_by_this_batch_only": 2
+  }
+ },
+ "A_greedy_smallest_set_of_batches_covering_all": [
+  [
+   "epA_24 0..72",
+   184
+  ],
+  [
+   "epB_26 0..56",
+   141
+  ],
+  [
+   "s8 60..119",
+   141
+  ],
+  [
+   "epH_3 0..42",
+   131
+  ],
+  [
+   "epE_6 0..39",
+   127
+  ],
+  [
+   "epJ_1 0..36",
+   118
+  ],
+  [
+   "epB_24 0..57",
+   115
+  ],
+  [
+   "epB_23 0..53",
+   110
+  ],
+  [
+   "epL_7 0..34",
+   108
+  ],
+  [
+   "epJ_4 0..40",
+   102
+  ],
+  [
+   "epD_8 0..30",
+   99
+  ],
+  [
+   "epG_3 0..48",
+   97
+  ],
+  [
+   "s8 0..59",
+   93
+  ],
+  [
+   "epC_4 0..34",
+   91
+  ],
+  [
+   "epJ_2 0..42",
+   87
+  ],
+  [
+   "epF_7 0..35",
+   84
+  ],
+  [
+   "epB_25 0..43",
+   82
+  ],
+  [
+   "epA_23 0..45",
+   81
+  ],
+  [
+   "epL_3 0..41",
+   77
+  ],
+  [
+   "epI_6 0..30",
+   76
+  ],
+  [
+   "epD_9 0..28",
+   71
+  ],
+  [
+   "epG_1 0..37",
+   69
+  ],
+  [
+   "epI_8 0..35",
+   68
+  ],
+  [
+   "epK_1 0..50",
+   68
+  ],
+  [
+   "epN_1 0..37",
+   67
+  ],
+  [
+   "epN_4 0..37",
+   64
+  ],
+  [
+   "epE_9 0..32",
+   62
+  ],
+  [
+   "epL_2 0..37",
+   62
+  ],
+  [
+   "epE_1 0..42",
+   60
+  ],
+  [
+   "epJ_7 0..26",
+   59
+  ],
+  [
+   "epA_25 0..34",
+   58
+  ],
+  [
+   "epF_2 0..37",
+   57
+  ],
+  [
+   "epK_6 0..32",
+   56
+  ],
+  [
+   "epJ_8 0..28",
+   55
+  ],
+  [
+   "epG_2 0..34",
+   54
+  ],
+  [
+   "epK_9 0..24",
+   53
+  ],
+  [
+   "epJ_5 0..35",
+   52
+  ],
+  [
+   "epN_3 0..32",
+   51
+  ],
+  [
+   "epM_1 0..33",
+   50
+  ],
+  [
+   "epG_5 0..35",
+   49
+  ],
+  [
+   "epE_10 0..21",
+   48
+  ],
+  [
+   "epC_3 0..30",
+   47
+  ],
+  [
+   "epD_3 0..24",
+   47
+  ],
+  [
+   "epE_4 0..31",
+   46
+  ],
+  [
+   "epL_5 0..36",
+   46
+  ],
+  [
+   "epE_5 0..37",
+   45
+  ],
+  [
+   "epH_6 0..33",
+   44
+  ],
+  [
+   "epH_7 0..25",
+   44
+  ],
+  [
+   "epI_2 0..31",
+   44
+  ],
+  [
+   "epD_1 0..40",
+   43
+  ],
+  [
+   "epI_7 0..39",
+   43
+  ],
+  [
+   "epC_9 0..26",
+   42
+  ],
+  [
+   "epD_5 0..33",
+   41
+  ],
+  [
+   "epD_6 0..30",
+   41
+  ],
+  [
+   "epF_8 0..35",
+   41
+  ],
+  [
+   "epD_2 0..30",
+   39
+  ],
+  [
+   "epC_6 0..24",
+   38
+  ],
+  [
+   "epK_2 0..29",
+   38
+  ],
+  [
+   "epM_4 0..32",
+   37
+  ],
+  [
+   "epN_5 0..22",
+   37
+  ],
+  [
+   "epF_3 0..32",
+   36
+  ],
+  [
+   "epG_7 0..40",
+   36
+  ],
+  [
+   "epI_5 0..28",
+   36
+  ],
+  [
+   "epM_6 0..26",
+   35
+  ],
+  [
+   "epN_6 0..30",
+   35
+  ],
+  [
+   "epF_9 0..32",
+   34
+  ],
+  [
+   "epG_4 0..21",
+   33
+  ],
+  [
+   "epM_7 0..30",
+   33
+  ],
+  [
+   "epE_8 0..29",
+   32
+  ],
+  [
+   "epK_4 0..26",
+   31
+  ],
+  [
+   "epD_11 0..20",
+   30
+  ],
+  [
+   "epZ_1 0..23",
+   30
+  ],
+  [
+   "epD_4 0..29",
+   29
+  ],
+  [
+   "epI_4 0..30",
+   29
+  ],
+  [
+   "epM_8 0..25",
+   29
+  ],
+  [
+   "epI_10 0..18",
+   28
+  ],
+  [
+   "epM_9 0..28",
+   28
+  ],
+  [
+   "epE_2 0..32",
+   27
+  ],
+  [
+   "epH_1 0..32",
+   26
+  ],
+  [
+   "epH_4 0..36",
+   26
+  ],
+  [
+   "epN_2 0..32",
+   26
+  ],
+  [
+   "epF_5 0..33",
+   25
+  ],
+  [
+   "epI_3 0..26",
+   25
+  ],
+  [
+   "epK_7 0..29",
+   25
+  ],
+  [
+   "epC_5 0..32",
+   24
+  ],
+  [
+   "epL_9 0..26",
+   24
+  ],
+  [
+   "epM_5 0..31",
+   24
+  ],
+  [
+   "epG_8 0..24",
+   23
+  ],
+  [
+   "epL_4 0..32",
+   23
+  ],
+  [
+   "epC_2 0..24",
+   22
+  ],
+  [
+   "epE_3 0..30",
+   22
+  ],
+  [
+   "epH_8 0..27",
+   22
+  ],
+  [
+   "epI_1 0..28",
+   22
+  ],
+  [
+   "epH_2 0..27",
+   21
+  ],
+  [
+   "epJ_3 0..33",
+   20
+  ],
+  [
+   "epA_26 0..39",
+   19
+  ],
+  [
+   "epC_1 0..28",
+   19
+  ],
+  [
+   "epC_8 0..16",
+   19
+  ],
+  [
+   "epG_9 0..25",
+   19
+  ],
+  [
+   "epH_10 0..23",
+   19
+  ],
+  [
+   "epL_8 0..26",
+   19
+  ],
+  [
+   "epF_4 0..25",
+   18
+  ],
+  [
+   "epI_9 0..25",
+   18
+  ],
+  [
+   "epJ_6 0..26",
+   17
+  ],
+  [
+   "epJ_9 0..25",
+   17
+  ],
+  [
+   "epK_5 0..30",
+   17
+  ],
+  [
+   "epK_8 0..21",
+   17
+  ],
+  [
+   "epC_7 0..23",
+   16
+  ],
+  [
+   "epF_1 0..20",
+   16
+  ],
+  [
+   "epM_2 0..31",
+   16
+  ],
+  [
+   "epG_6 0..22",
+   15
+  ],
+  [
+   "s8 120..129",
+   15
+  ],
+  [
+   "epC_10 0..21",
+   14
+  ],
+  [
+   "epD_7 0..24",
+   14
+  ],
+  [
+   "epN_7 0..16",
+   14
+  ],
+  [
+   "epE_7 0..15",
+   13
+  ],
+  [
+   "epK_3 0..18",
+   13
+  ],
+  [
+   "epN_8 0..21",
+   13
+  ],
+  [
+   "unk2 0..13",
+   13
+  ],
+  [
+   "epF_6 0..24",
+   12
+  ],
+  [
+   "epG_10 0..22",
+   12
+  ],
+  [
+   "epH_9 0..23",
+   12
+  ],
+  [
+   "epL_1 0..24",
+   12
+  ],
+  [
+   "epL_11 0..22",
+   11
+  ],
+  [
+   "epM_3 0..22",
+   11
+  ],
+  [
+   "epJ_10 0..19",
+   10
+  ],
+  [
+   "epH_5 0..18",
+   9
+  ],
+  [
+   "epN_10 0..20",
+   9
+  ],
+  [
+   "epL_10 0..17",
+   8
+  ],
+  [
+   "epL_6 0..18",
+   8
+  ],
+  [
+   "epM_10 0..16",
+   6
+  ],
+  [
+   "epN_9 0..18",
+   6
+  ],
+  [
+   "epD_10 0..14",
+   5
+  ],
+  [
+   "epF_10 0..14",
+   4
+  ],
+  [
+   "epK_10 0..15",
+   3
+  ],
+  [
+   "rg3 0..1",
+   2
+  ]
+ ],
+ "A_unrefereed_certified_batches_in_all": 149,
+ "B_named_finite_closure_unrefereed": [
+  {
+   "cls": 8493,
+   "rows": "1.1.1./.1.1../1.1.11/.1.1../1...1./1....1",
+   "closure": [
+    {
+     "source": "LQT/ns_reg_closed.json (row dichotomy on a region cover)",
+     "files": 22,
+     "files_with_referee_record": 0,
+     "referees": []
+    }
+   ]
+  },
+  {
+   "cls": 8494,
+   "rows": "1.1.11/.1.1../1.1.11/.1.1../1...1./1....1",
+   "closure": [
+    {
+     "source": "LQT/ns_reg_closed.json (row dichotomy on a region cover + m-intervals of Proposition 12.4)",
+     "files": 22,
+     "files_with_referee_record": 0,
+     "referees": []
+    }
+   ]
+  }
+ ],
+ "C_sample_family_closure_unrefereed__by_list": {
+  "LQT/sf_closed_new.json (round 6, kind AW+pair, theta 1.02)": {
+   "classes": 200,
+   "cls": [
+    4267,
+    4275,
+    4278,
+    4279,
+    4281,
+    4292,
+    4321,
+    4324,
+    4342,
+    4474,
+    4484,
+    4487,
+    4490,
+    4492,
+    4705,
+    4719,
+    4726,
+    4749,
+    4819,
+    5105,
+    5106,
+    5108,
+    5109,
+    5110,
+    5115,
+    5121,
+    5204,
+    5226,
+    5230,
+    5233,
+    5237,
+    5240,
+    5242,
+    5406,
+    5407,
+    5413,
+    5419,
+    5517,
+    5519,
+    5520,
+    5522,
+    5528,
+    5706,
+    6137,
+    6150,
+    6308,
+    6320,
+    6359,
+    6800,
+    6829,
+    6830,
+    6835,
+    7276,
+    7757,
+    7764,
+    8229,
+    8232,
+    8235,
+    8495,
+    9078,
+    9753,
+    11381,
+    11382,
+    11463,
+    11466,
+    11469,
+    11471,
+    11474,
+    11610,
+    11690,
+    16537,
+    16558,
+    16580,
+    16639,
+    16928,
+    16930,
+    43043,
+    43064,
+    43445,
+    43447,
+    43474,
+    43519,
+    43545,
+    43791,
+    43828,
+    43854,
+    43917,
+    47654,
+    47655,
+    47656,
+    47724,
+    47726,
+    47730,
+    47732,
+    47739,
+    47740,
+    47741,
+    47846,
+    47855,
+    47859,
+    47864,
+    48222,
+    48335,
+    48342,
+    48356,
+    48357,
+    48657,
+    48665,
+    49366,
+    49936,
+    49937,
+    49938,
+    49973,
+    49978,
+    49981,
+    49982,
+    50034,
+    50040,
+    50044,
+    50045,
+    50046,
+    50709,
+    50710,
+    50720,
+    50731,
+    50842,
+    50865,
+    50881,
+    51199,
+    51205,
+    51475,
+    52100,
+    52213,
+    52214,
+    52223,
+    52232,
+    52261,
+    52402,
+    52413,
+    52422,
+    52458,
+    52657,
+    52721,
+    52723,
+    52915,
+    52917,
+    52919,
+    53316,
+    53517,
+    53747,
+    54261,
+    54262,
+    54550,
+    54551,
+    54552,
+    54553,
+    54818,
+    55169,
+    55986,
+    55988,
+    55989,
+    59171,
+    63586,
+    63615,
+    64111,
+    64112,
+    69497,
+    70206,
+    76727,
+    80087,
+    80095,
+    84495,
+    133521,
+    133523,
+    135959,
+    135970,
+    135971,
+    135997,
+    136001,
+    140187,
+    140236,
+    140258,
+    142428,
+    142429,
+    142972,
+    143020,
+    143028,
+    143036,
+    143047,
+    143048,
+    143065,
+    143377,
+    143701,
+    143749,
+    143783,
+    250989,
+    251113,
+    277033,
+    423478,
+    434606
+   ]
+  },
+  "LQT/sf_closed_new.json (round 6, kind AW+pair, theta 2.04)": {
+   "classes": 63,
+   "cls": [
+    4256,
+    4682,
+    4892,
+    5113,
+    5119,
+    5125,
+    5131,
+    6322,
+    6329,
+    11384,
+    11389,
+    11390,
+    11394,
+    11399,
+    11400,
+    11830,
+    11836,
+    16516,
+    47652,
+    47653,
+    47665,
+    47684,
+    47688,
+    47693,
+    47694,
+    47725,
+    47729,
+    47731,
+    47787,
+    47860,
+    47922,
+    47995,
+    48016,
+    48236,
+    49935,
+    49943,
+    49945,
+    49972,
+    50037,
+    50065,
+    50123,
+    50153,
+    50451,
+    50490,
+    50873,
+    52143,
+    52144,
+    52147,
+    52150,
+    52154,
+    53202,
+    54260,
+    55522,
+    58621,
+    59760,
+    113293,
+    135996,
+    136058,
+    140181,
+    140223,
+    250763,
+    280956,
+    495372
+   ]
+  },
+  "LQT/sf_closed_new.json (round 6, kind AW+AVG, theta 1.02)": {
+   "classes": 2,
+   "cls": [
+    43443,
+    43458
+   ]
+  },
+  "LQT/sf_new.jsonl (record of kind AW+AVG, theta 2.04; NOT in sf_closed_new.json, class still listed in sf_open_new.json)": {
+   "classes": 2,
+   "cls": [
+    52146,
+    53192
+   ]
+  },
+  "LQT/sf_closed.json (Theorem 13.1: average word on t >= 2.04 lam + cover of t <= 2.04 lam)": {
+   "classes": 1,
+   "cls": [
+    47651
+   ]
+  },
+  "LQT/sf_closed_new.json (round 6, kind AW+AVG, theta 2.04)": {
+   "classes": 1,
+   "cls": [
+    50129
+   ]
+  }
+ },
+ "D_uncertified_cubes_covering_classes_outside_certified_cubes": {
+  "3089": {
+   "cubes": 2,
+   "first": "s8 130",
+   "batch": [],
+   "design": null
+  },
+  "3091": {
+   "cubes": 1,
+   "first": "s8 131",
+   "batch": [],
+   "design": null
+  },
+  "3092": {
+   "cubes": 1,
+   "first": "s8 132",
+   "batch": [],
+   "design": null
+  },
+  "3094": {
+   "cubes": 1,
+   "first": "s8 133",
+   "batch": [],
+   "design": null
+  },
+  "3095": {
+   "cubes": 3,
+   "first": "s8 130",
+   "batch": [],
+   "design": null
+  },
+  "3098": {
+   "cubes": 1,
+   "first": "s8 134",
+   "batch": [],
+   "design": null
+  },
+  "3099": {
+   "cubes": 1,
+   "first": "s8 134",
+   "batch": [],
+   "design": null
+  },
+  "3201": {
+   "cubes": 1,
+   "first": "s8 135",
+   "batch": [],
+   "design": null
+  },
+  "3202": {
+   "cubes": 1,
+   "first": "s8 135",
+   "batch": [],
+   "design": null
+  },
+  "3203": {
+   "cubes": 1,
+   "first": "s8 136",
+   "batch": [],
+   "design": null
+  },
+  "3210": {
+   "cubes": 1,
+   "first": "s8 137",
+   "batch": [],
+   "design": null
+  },
+  "4256": {
+   "cubes": 1,
+   "first": "s8 138",
+   "batch": [],
+   "design": null
+  },
+  "4267": {
+   "cubes": 1,
+   "first": "s8 139",
+   "batch": [],
+   "design": null
+  },
+  "4275": {
+   "cubes": 1,
+   "first": "s8 140",
+   "batch": [],
+   "design": null
+  },
+  "4342": {
+   "cubes": 1,
+   "first": "s8 138",
+   "batch": [],
+   "design": null
+  },
+  "8231": {
+   "cubes": 2,
+   "first": "s8 130",
+   "batch": [],
+   "design": null
+  },
+  "11394": {
+   "cubes": 1,
+   "first": "s8 140",
+   "batch": [],
+   "design": null
+  },
+  "14085": {
+   "cubes": 1,
+   "first": "s8 136",
+   "batch": [],
+   "design": null
+  },
+  "14329": {
+   "cubes": 1,
+   "first": "s8 137",
+   "batch": [],
+   "design": null
+  }
+ }
+}

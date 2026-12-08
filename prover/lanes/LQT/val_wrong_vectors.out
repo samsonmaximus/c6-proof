@@ -1,0 +1,18 @@
+{
+ "full split family N=12": {
+  "trials": 9000,
+  "conclusion_false": {
+   "(0.51, 0.51, 0.51) sum 1.53": 147,
+   "(0.7, 0.7, 0.7) sum 2.10": 313,
+   "(1.0, 1.0, 1.0) sum 3.00": 1865
+  }
+ },
+ "covering split subfamily N=18 (150 words)": {
+  "trials": 9000,
+  "conclusion_false": {
+   "(1.0, 1.0, 1.0) sum 3.00": 2249,
+   "(0.7, 0.7, 0.7) sum 2.10": 276,
+   "(0.51, 0.51, 0.51) sum 1.53": 37
+  }
+ }
+}

@@ -1,0 +1,85 @@
+[
+ {
+  "cls": 0,
+  "mask": 34630553807,
+  "kind": "one instance, leaf-order hypotheses (S3c)",
+  "files": [
+   "prover/lanes/LQD/certs/starlem_12_123c_both_hand_vcol.json"
+  ],
+  "record_md5": [
+   "5f889a5bbac13ee67f0f767d3a9c8d92"
+  ],
+  "lean": "Cert.star12_check (existing) + RowDich.excluded_thrRegion_of_core",
+  "lrat": "lean/.lake/m1/starlem_12_123c_both_hand_vcol.lrat (existing)",
+  "md5": [
+   "5f889a5bbac13ee67f0f767d3a9c8d92"
+  ]
+ },
+ {
+  "cls": 10,
+  "mask": 34630558155,
+  "kind": "one instance, 4 nodes, no hypothesis",
+  "files": [
+   "prover/lanes/LQT/certs/s8_small_32_none.json"
+  ],
+  "record_md5": [
+   "f3fd89d12ac2713d60fc12059f294ebb"
+  ],
+  "lean": "check_f10",
+  "lrat": "lean/.lake/rd/s8_small_32_none.lrat",
+  "md5": [
+   "f3fd89d12ac2713d60fc12059f294ebb"
+  ]
+ },
+ {
+  "cls": 2839,
+  "mask": 35721072895,
+  "kind": "one instance, leaf-order hypotheses (S5c)",
+  "files": [
+   "prover/lanes/LQD/certs/starlem_12_12345c_both_hand_vcol.json"
+  ],
+  "record_md5": [
+   "5885c36c4ce564e128a31f775205424a"
+  ],
+  "lean": "check_f2839",
+  "lrat": "lean/.lake/rd/starlem_12_12345c_both_hand_vcol.lrat (kissat)",
+  "md5": [
+   "5885c36c4ce564e128a31f775205424a"
+  ]
+ },
+ {
+  "cls": 61,
+  "mask": 34647331039,
+  "kind": "row-dichotomy pair, leaf-order hypotheses (4-leaf star)",
+  "files": [
+   "prover/lanes/LQT/certs/star_g1_12_ac.json",
+   "prover/lanes/LQT/certs/star_am_34.json"
+  ],
+  "record_md5": [
+   "cea80117c4584dd171bde479529f0ec2",
+   "14dfc7d91d58ed9e274e6b15505d54e5"
+  ],
+  "lean": "check_f61",
+  "lrat": "lean/.lake/rd/star_g1_12_ac.lrat, star_am_34.lrat",
+  "md5": [
+   "cea80117c4584dd171bde479529f0ec2",
+   "14dfc7d91d58ed9e274e6b15505d54e5"
+  ]
+ },
+ {
+  "cls": 47637,
+  "mask": 35738666145,
+  "kind": "matching pattern, one instance, no hypothesis",
+  "files": [
+   "prover/lanes/LQD/certs/t3_c21_00_11.json"
+  ],
+  "record_md5": [
+   "412ed79c832c406d9890234ad482d045"
+  ],
+  "lean": "Cert.no_record_matching (existing, t3_check)",
+  "lrat": "lean/.lake/m1/t3_c21_00_11.lrat (existing)",
+  "md5": [
+   "412ed79c832c406d9890234ad482d045"
+  ]
+ }
+]

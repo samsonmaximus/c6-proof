@@ -1,0 +1,9 @@
+{
+ "family": "full split family N=12 (16200 words)",
+ "triangles": 12,
+ "valid weights: a link is realised by the family (Cor 1.3)": 12,
+ "valid weights: engine INFEASIBLE on a realised instance (must be 0)": 0,
+ "valid weights: all three instances INFEASIBLE (must be 0)": 0,
+ "wrong weights (sum > 1): engine \"kills\" the real pair": 0,
+ "examples_of_unsound_kills": []
+}

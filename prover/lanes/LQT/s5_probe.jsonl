@@ -1,0 +1,6 @@
+{"support": "S5", "D": "symmetric", "link": [1, 0, 2], "design": "one", "emax": 0.875, "status": "ok", "sec": 0.2}
+{"support": "S5", "D": "symmetric", "link": [1, 0, 2], "design": "sub", "emax": 0.875, "status": "ok", "sec": 27.1}
+{"support": "S5", "D": "symmetric", "link": [1, 2, 3], "design": "one", "emax": 0.875, "status": "ok", "sec": 0.3}
+{"support": "S5", "D": "symmetric", "link": [1, 2, 3], "design": "sub", "emax": -0.0625, "status": "dead", "sec": 10.4}
+{"support": "S5", "D": "symmetric", "link": [1, 0, 3], "design": "one", "emax": 0.875, "status": "ok", "sec": 0.2}
+{"support": "S5", "D": "symmetric", "link": [1, 0, 3], "design": "sub", "emax": 0.875, "status": "ok", "sec": 29.9}

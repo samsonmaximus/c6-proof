@@ -1,0 +1,5 @@
+{"tag": 2, "table": "M1", "images": 66, "cubes": 25, "solves": 820, "seconds": 0.3}
+{"tag": 4, "table": "M2off", "images": 6, "cubes": 5, "solves": 159, "seconds": 0.3}
+{"tag": 3, "table": "M2diag", "images": 1116, "cubes": 187, "solves": 5915, "seconds": 10.0}
+{"tag": 1, "table": "S1off", "images": 69909, "cubes": 2682, "solves": 52895, "seconds": 10.0}
+{"tag": 0, "table": "S1diag", "images": 666006, "cubes": 5822, "solves": 143018, "seconds": 49.7}

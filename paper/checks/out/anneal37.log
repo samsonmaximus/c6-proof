@@ -1,0 +1,2 @@
+annealed n=37 seed=1 (12000 steps) n=37 colour-degree range [6,6] rainbow_C6=1711821 (fraction of all 6-cycles 0.01227; uniform random colouring: 0.01543) nearest_split_bad_edges<=87
+annealed n=37 seed=2 (12000 steps) n=37 colour-degree range [6,6] rainbow_C6=1838175 (fraction of all 6-cycles 0.01318; uniform random colouring: 0.01543) nearest_split_bad_edges<=103

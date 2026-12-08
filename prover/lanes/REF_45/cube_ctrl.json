@@ -1,0 +1,51 @@
+{
+ "sc": {
+  "patterns": 47381,
+  "pattern_cube_matches": 0,
+  "pool_instances": 65992,
+  "pool_refuted": 0
+ },
+ "cubes": {
+  "cubes": 355,
+  "refuted_in_memory": 355,
+  "sat_without_standard_cell_literal": 355,
+  "minimal": 346,
+  "sizes": {
+   "7": 4,
+   "8": 6,
+   "9": 21,
+   "10": 40,
+   "11": 36,
+   "12": 38,
+   "13": 40,
+   "14": 38,
+   "15": 31,
+   "16": 34,
+   "17": 25,
+   "18": 17,
+   "19": 6,
+   "20": 7,
+   "21": 2,
+   "22": 5,
+   "23": 2,
+   "24": 2,
+   "27": 1
+  },
+  "level2_cubes_refuted_without_rule": 0
+ },
+ "listed": {
+  "listed": 179,
+  "admissible": 179,
+  "distinct_classes": 179,
+  "images_matching_a_cube": 0,
+  "same_set_as_REF_24_af_rows": true
+ },
+ "word_level": {
+  "counts": {
+   "level 1 UNSAT": 624,
+   "no small realisable support found": 8,
+   "level 2 UNSAT": 70
+  },
+  "not_unsat": []
+ }
+}

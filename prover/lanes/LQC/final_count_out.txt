@@ -1,0 +1,30 @@
+cubes learnt 3560 ; in certified batches 3559 ; certified batches 21
+cubes 3559 classes 532556 covered 516764
+shape 6 forcing 0: classes 85157 covered 79232
+shape 6 forcing 1: classes 444498 covered 434751
+shape 51 forcing 0: classes 2778 covered 2697
+shape 42 forcing 0: classes 61 covered 42
+shape 411 forcing 0: classes 61 covered 42
+shape 222 forcing 0: classes 1 covered 0
+
+driver bookkeeping: covered 516760 ; covered by certified cubes (recount) 516764 ; in driver but not certified 0 ; certified but not in driver 4
+classes with a FEASIBLE verdict in some run: 345 ; of these matched by a certified cube (must be 0): 0 ; marked covered by the driver in another run (must be 0): 0
+
+shape forcing | classes | Certified killed | FEASIBLE at depth 1 | UNKNOWN | open
+   6 0 |   85157 |   79232 |   216 |    5 |   5704
+   6 1 |  444498 |  434751 |    10 |    0 |   9737
+  51 0 |    2778 |    2697 |    81 |    0 |      0
+  42 0 |      61 |      42 |    19 |    0 |      0
+ 411 0 |      61 |      42 |    19 |    0 |      0
+ 222 0 |       1 |       0 |     0 |    1 |      0
+ all   |  532556 |  516764 |   345 |    6 |  15441
+
+vertex cover number of the off-diagonal graph | classes | Certified killed | FEASIBLE | UNKNOWN | open
+  1 |       3 |       0 |     3 |    0 |      0
+  2 |     674 |     429 |   245 |    0 |      0
+  3 |   83402 |   76779 |    96 |    6 |   6521
+  4 |  437928 |  429409 |     1 |    0 |   8518
+  5 |   10549 |   10147 |     0 |    0 |    402
+
+FEASIBLE at depth 1 by shape, vertex cover number, forcing: [(('411', 1, False), 1), (('411', 2, False), 18), (('42', 2, False), 1), (('42', 3, False), 18), (('51', 1, False), 1), (('51', 2, False), 67), (('51', 3, False), 13), (('6', 1, False), 1), (('6', 2, False), 159), (('6', 3, False), 56), (('6', 3, True), 9), (('6', 4, True), 1)]
+written: cubes_certified.txt, covered_certified.bin, final_status.npy, residue_depth1_feasible.json (345), residue_unknown.json (6), residue_open.bin (15441)

@@ -1,0 +1,3 @@
+annealed n=13 seed=1 (300000 steps) n=13 colour-degree range [2,2] rainbow_C6=1397 (fraction of all 6-cycles 0.01357; uniform random colouring: 0.01543) nearest_split_bad_edges<=9
+annealed n=13 seed=2 (300000 steps) n=13 colour-degree range [2,2] rainbow_C6=1568 (fraction of all 6-cycles 0.01523; uniform random colouring: 0.01543) nearest_split_bad_edges<=9
+annealed n=13 seed=3 (300000 steps) n=13 colour-degree range [2,2] rainbow_C6=1105 (fraction of all 6-cycles 0.01073; uniform random colouring: 0.01543) nearest_split_bad_edges<=9

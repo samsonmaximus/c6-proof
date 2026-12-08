@@ -1,0 +1,23 @@
+stratum (cells, b1/b2) | population | sampled | universal engine: killed / FEASIBLE / UNKNOWN / not processed
+ 19     b1 |     56 |   8 |   8 / 0 / 0 / 0
+ 20     b1 |     34 |   8 |   8 / 0 / 0 / 0
+ 21     b1 |     11 |   8 |   8 / 0 / 0 / 0
+ 22     b1 |      5 |   5 |   5 / 0 / 0 / 0
+ 23     b1 |      1 |   1 |   1 / 0 / 0 / 0
+ <=16   b1 |     90 |   8 |   8 / 0 / 0 / 0
+ 17-18  b1 |    155 |   8 |   8 / 0 / 0 / 0
+ 24-25  b1 |      1 |   1 |   1 / 0 / 0 / 0
+ 19     b2 |  26938 |  15 |  15 / 0 / 0 / 0
+ 20     b2 |  47901 |  26 |  26 / 0 / 0 / 0
+ 21     b2 |  67733 |  37 |  37 / 0 / 0 / 0
+ 22     b2 |  77434 |  42 |  42 / 0 / 0 / 0
+ 23     b2 |  72609 |  39 |  39 / 0 / 0 / 0
+ <=16   b2 |   1288 |   8 |   8 / 0 / 0 / 0
+ >=26   b2 |  39401 |  21 |  21 / 0 / 0 / 0
+ 17-18  b2 |  15998 |   9 |   9 / 0 / 0 / 0
+ 24-25  b2 |  94843 |  51 |  51 / 0 / 0 / 0
+all: {'killed (inside a cube)': 295}
+population-weighted estimate for the 444,498 forcing classes: {'killed (inside a cube)': '100.0%'}
+existing engine (dq.py, cap 45 s wall) vs universal engine, on the 64 supports run with both:
+  dq INFEASIBLE | universal killed (inside a cube) | 44
+  dq UNKNOWN    | universal killed (inside a cube) | 20

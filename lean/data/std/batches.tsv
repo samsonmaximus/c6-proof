@@ -1,0 +1,39 @@
+# idx table cubes md5(cube file) note (written by scripts/std_driver.py plan)
+0	M1	25	9a6aaea8f0f8fe6d2a03ab41a468192b	cover of the M1 records, cubes 0..24 of 25
+1	M2off	5	f1c35d01fb0024166c2c4453420df7bc	cover of the M2off records, cubes 0..4 of 5
+2	M2diag	100	b5be1b8d29bcce5ee8e480833ce39360	cover of the M2diag records, cubes 0..99 of 187
+3	M2diag	87	c84f9f3d716ab01ec1a212b094684cf5	cover of the M2diag records, cubes 100..186 of 187
+4	S1off	300	944145d6b9d3491584e8dc1992c2c7d7	cover of the S1off records, cubes 0..299 of 2682
+5	S1off	300	d4e5a8a0154b15d6878dff852717f77d	cover of the S1off records, cubes 300..599 of 2682
+6	S1off	300	7e44282006960fb03f43abebb24dd30d	cover of the S1off records, cubes 600..899 of 2682
+7	S1off	300	673e75cbb15f1840b7396b16cd2f196f	cover of the S1off records, cubes 900..1199 of 2682
+8	S1off	300	a76bd1b0a363f0a71b207714c543c7e7	cover of the S1off records, cubes 1200..1499 of 2682
+9	S1off	300	133cac89f5143d651943b52bb6e1f764	cover of the S1off records, cubes 1500..1799 of 2682
+10	S1off	300	2e1d835cc6a0acd2674cc5d25143de0c	cover of the S1off records, cubes 1800..2099 of 2682
+11	S1off	300	6d36a4cecfcf915d2055838ed2a5fdb4	cover of the S1off records, cubes 2100..2399 of 2682
+12	S1off	282	239df3ac8cc4f27d494302bc81d53824	cover of the S1off records, cubes 2400..2681 of 2682
+13	S1diag	300	4ad5bd4e96ccd0f86a23ba6c3a580f73	cover of the S1diag records, cubes 0..299 of 5822
+14	S1diag	300	09f8512042659d421a132be214a7537b	cover of the S1diag records, cubes 300..599 of 5822
+15	S1diag	300	c62ae609ce8edf486fdf62842861799d	cover of the S1diag records, cubes 600..899 of 5822
+16	S1diag	300	b015729ddce58fbc893b3f6d6de2114f	cover of the S1diag records, cubes 900..1199 of 5822
+17	S1diag	300	14962b2c3b981f91340b98684e709838	cover of the S1diag records, cubes 1200..1499 of 5822
+18	S1diag	300	1f80177416994e4bdf622fdea05d3d76	cover of the S1diag records, cubes 1500..1799 of 5822
+19	S1diag	300	bf6bc09f328950ab4b01cc9b2a37df4b	cover of the S1diag records, cubes 1800..2099 of 5822
+20	S1diag	300	1ffca51f5923d7ab22cbad9d05b30729	cover of the S1diag records, cubes 2100..2399 of 5822
+21	S1diag	300	0d418111d5a6332a3c724b288ad9f9a0	cover of the S1diag records, cubes 2400..2699 of 5822
+22	S1diag	300	c418e24d3c356b5f71b009609227c1b8	cover of the S1diag records, cubes 2700..2999 of 5822
+23	S1diag	300	fc971cddda337e786fb11d0392cb0987	cover of the S1diag records, cubes 3000..3299 of 5822
+24	S1diag	300	c05d14895bf8eb13686bbddcd23a0ce7	cover of the S1diag records, cubes 3300..3599 of 5822
+25	S1diag	300	d3624ec4bb8b9eb29f037ecb9b75704e	cover of the S1diag records, cubes 3600..3899 of 5822
+26	S1diag	300	fa935bc02c6c9664e272b393adafeadc	cover of the S1diag records, cubes 3900..4199 of 5822
+27	S1diag	300	40825c50bfb24945912547948f8a1231	cover of the S1diag records, cubes 4200..4499 of 5822
+28	S1diag	300	3fb954e7d9bd9b9786e2c6f895d487fc	cover of the S1diag records, cubes 4500..4799 of 5822
+29	S1diag	300	6453b1c5c3964191b0460e679a830d49	cover of the S1diag records, cubes 4800..5099 of 5822
+30	S1diag	300	b52a61ced7359ed95c72b4fad8c1cfea	cover of the S1diag records, cubes 5100..5399 of 5822
+31	S1diag	300	5bf7ee649bc336bf52dfcbe874011af0	cover of the S1diag records, cubes 5400..5699 of 5822
+32	S1diag	122	d129234a4713651bf5ad2d4edb783c66	cover of the S1diag records, cubes 5700..5821 of 5822
+33	AFoffL1	85	4e0fed21a89bdfcd8478d8cae40e67f6	the 85 cubes of cubesA with off = true, level 1
+34	AFdiagL1	235	c1c73c2a3614b53aeceac04c65a77987	the 235 cubes of cubesA with off = false, level 1
+35	AFdiagL2	35	7c7d748eb0dcaaa52af4357937a09416	the 35 cubes of cubesA with off = false, level 2
+36	S2diag	173	319a393ceb1094aed10be3d7f940bcce	standard images of the listed supports (S2diag)
+37	S2off	6	da0b516673f73904c811e2cd76129948	standard images of the listed supports (S2off)

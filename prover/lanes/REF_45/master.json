@@ -1,0 +1,41 @@
+{
+ "lane_layout": {
+  "header": "p cnf 1492 734681",
+  "my_md5": "d15e1cc43b9ae597b0217785fd5308c2",
+  "lane_md5": "d15e1cc43b9ae597b0217785fd5308c2",
+  "lane_header": "p cnf 1492 734681",
+  "md5_equal": true,
+  "adm_clauses": 5771,
+  "blocking_clauses": 728910,
+  "distinct_cube_images": 501840,
+  "distinct_listed_images": 227070
+ },
+ "P33": {
+  "name": "P33",
+  "header": "p cnf 1492 734687",
+  "md5": "1de5269f49fa68edbc72eed0e2324c4d",
+  "clauses_in_file": 734687,
+  "header_clauses": 734687,
+  "result": "s UNSATISFIABLE",
+  "check": "s VERIFIED",
+  "solve_s": 2.4,
+  "check_s": 39.8,
+  "proof_bytes": 64484310,
+  "without_listed": "s SATISFIABLE",
+  "without_cubes": "s SATISFIABLE"
+ },
+ "P6": {
+  "name": "P6",
+  "header": "p cnf 1492 734687",
+  "md5": "bf4ea7d7740cd91f1dc711796c551ee0",
+  "clauses_in_file": 734687,
+  "header_clauses": 734687,
+  "result": "s UNSATISFIABLE",
+  "check": "s VERIFIED",
+  "solve_s": 2.3,
+  "check_s": 41.2,
+  "proof_bytes": 63688355,
+  "without_listed": "s SATISFIABLE",
+  "without_cubes": "s SATISFIABLE"
+ }
+}

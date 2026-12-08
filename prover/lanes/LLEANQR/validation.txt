@@ -1,0 +1,16 @@
+L-LEAN-QR validation (29 Nov 2026)
+
+* qr_list.py: 51 of 51 supports covered by the quantity-order cover (mode 'exact'), 170 of the 280 files of
+  record used; md5 of every file recorded in covers.json; 240 of the 280 cross-checked against
+  REF_32/rproof_rows.json (md5 of the decompressed JSON text): all equal (the other 40 are not listed there).
+* qr_list.py --neg: for each of the 51 minimal covers, dropping any one region breaks the cover (Python mirror).
+* qr_make.py --lrat: 170 pruned files (44,547 of 484,853 cuts kept), each refuted (CaDiCaL / kissat for 12,
+  drat-trim VERIFIED) and accepted by `engine check` (compiled Engine.check) before Lean.
+* Lean, Erdos811/Cert/ClassAQR/Drops.lean: 51 #guard, every cover with any one region dropped is rejected.
+* Lean, Erdos811/Cert/ClassAQR/Test.lean: 27 #guard: enumeration sizes; covers of record accepted; a wrong
+  line multiplier / wrong constant / wrong list length / opposite hypothesis rejected by hcertOk; missing
+  certificates rejected; residue 7 without its strict relations, or with them reversed, rejected; each half of
+  the split D(0,4) <= D(4,4) needed; residue 51 with c := 0, a quantity changed, a quantity missing rejected;
+  checkCertH accepts r0_diag_45 and rejects it with one proof byte changed, the proof truncated, a hypothesis
+  left out, another support.
+* Sanity: a false #guard (residue 7 without strict relations, asserted true) fails to elaborate.

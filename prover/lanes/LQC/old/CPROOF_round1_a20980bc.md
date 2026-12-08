@@ -1,0 +1,223 @@
+# L-QC: soundness of the universal depth-1 instance and of the cube rule (class (b) of Q′)
+
+Status: written by the lane, unrefereed. Labels used for results: Proved (hand proof) / Certified (standard of §6) /
+Evidence / Open. Files: engine `cq.py`, cover driver `cover.py`, independent verifier `cqverify.py`, semantic tests
+`cutval.py`, census `census.c`.
+
+This document extends `LQD/DPROOF.md` (the measure-coupled engine for ONE support) to a single instance that is valid for
+EVERY support. It implements DPROOF §7. Nothing here uses the "non-forcing" hypothesis.
+
+## 0. Setting and the statement of a kill
+
+- Words are balanced maps w : [N] → [6], N = 6λ, λ ≥ 1 (each colour on exactly λ rows).
+- A family Π is **RF** if it has no rainbow hexagon: no rows x, y, z and words p, q, s ∈ Π with the six colours
+  p(x), p(y), q(y), q(z), s(z), s(x) distinct. Π is **covering** if for every row x and colour c some w ∈ Π has w(x) = c.
+- D_pq(a,b) = #{x : p(x) = a, q(x) = b}; agr(p,q) = Σ_a D_pq(a,a). A pair is **sc** if supp D_pq lies inside one of the 20
+  masks B×B ∪ Bᶜ×Bᶜ or B×Bᶜ ∪ Bᶜ×B (|B| = 3).
+- **Rule of record.** If Π has a non-sc pair, (u, v) is a non-sc pair of MINIMUM agreement among all non-sc pairs of Π.
+  Then for any two words p, q of Π: sc(p,q) or agr(p,q) ≥ agr(u,v).
+- A **cell** is a pair (a,b) ∈ [6]²; S = supp D_uv. A **cube** is a pair (pos, neg) of disjoint sets of cells; a support S
+  **matches** the cube if pos ⊆ S and neg ∩ S = ∅.
+
+> **Statement proved by a certified cube (pos, neg).** For every N there is no covering RF family Π of balanced N-words
+> with a pair (u, v) such that (i) every two words p, q of Π satisfy sc(p,q) or agr(p,q) ≥ agr(u,v), and
+> (ii) supp D_uv matches the cube.
+
+In particular no support matching the cube is the support of the pair of record. Hypothesis (i) is used only for the pairs
+(u, w) and (v, w), w one of the coverage words below.
+
+## 1. The universal depth-1 configuration
+
+**Labels.** There are 150 labels m = (a, b, c) with a, b, c ∈ [6], c ∉ {a, b}; (a,b) is the **base cell** of m.
+
+**Lemma 1.1 (existence).** Let Π be covering and u, v ∈ Π. For every label m = (a,b,c) with D_uv(a,b) > 0 there is a
+word w_m ∈ Π and a row x with u(x) = a, v(x) = b, w_m(x) = c.
+*Proof.* Take a row x of type (a,b) and, by covering, a word of Π with colour c at x. ∎
+
+For such m put μ_m(x,y,z) = #{rows r : u(r) = x, v(r) = y, w_m(r) = z} (a measure on the 216 **types**). We say the node m
+**exists** if D_uv(a,b) > 0. No word is required to be different from another one. Nothing is assumed about N.
+
+**Facts for an existing node m = (a,b,c).**
+- F1 (marginal). Σ_z μ_m(x,y,z) = D_uv(x,y) for all 36 cells (x,y). In particular μ_m(x,y,z) > 0 implies D_uv(x,y) > 0.
+- F2 (balance). Σ_{x,y} μ_m(x,y,z) = λ for every z; Σ_b D_uv(a,b) = λ and Σ_a D_uv(a,b) = λ.
+- F3 (requirement). μ_m(a,b,c) ≥ 1. And D_uv(s) ≥ 1 for every cell s ∈ supp D_uv (integrality).
+- F4 (rule of record). sc(u, w_m) or Σ_τ μ_m(τ)([τ_x = τ_z] − [τ_x = τ_y]) = agr(u,w_m) − agr(u,v) ≥ 0; the same for v with
+  [τ_y = τ_z].
+- F5 (RF on the triple u, v, w_m). For every ordering (c1,…,c6) of the six colours, not all of: (c1,c6) ∈ supp D_{u,w_m},
+  (c2,c3) ∈ supp D_uv, (c4,c5) ∈ supp D_{v,w_m}. (A hexagon on three words uses one row for each pair of words.)
+
+The pair matrix D = D_uv is the same in F1 for all nodes: this is the coupling ("through D").
+
+## 2. The cut rule with the support free
+
+A **cut** consists of integers
+- β_a, γ_b (a, b ∈ [6]); ζ_s ≥ 0 for the 36 cells s;
+- a non-empty set X of labels, and for each m ∈ X: α_m(s) for the 36 cells s (any sign), y_m(z) for z ∈ [6] (any sign),
+  z_m ≥ 0, ωu_m ≥ 0, ωv_m ≥ 0.
+
+Define, for a cell s = (x,y) and a type τ = (x,y,z), with m = (a,b,c):
+
+    g_0(s)   = β_x + γ_y + ζ_s − Σ_{m ∈ X} α_m(s)
+    g_m(τ)   = α_m(x,y) + y_m(z) + z_m·[τ = (a,b,c)] + ωu_m·([x = z] − [x = y]) + ωv_m·([y = z] − [x = y])
+    c_λ      = Σ_a β_a + Σ_b γ_b + Σ_{m ∈ X} Σ_z y_m(z)
+    Z        = Σ_s ζ_s + Σ_{m ∈ X} z_m
+
+**Side conditions:** c_λ ≥ 0, and (Z > 0 or c_λ > 0). There is NO condition on g_0.
+
+> **Cut rule.** Let u, v be balanced words and suppose: every node m ∈ X exists and has its word w_m as in Lemma 1.1;
+> D_uv(s) > 0 for every cell s with ζ_s > 0; agr(u,w_m) ≥ agr(u,v) whenever ωu_m > 0; agr(v,w_m) ≥ agr(u,v) whenever
+> ωv_m > 0. Then
+> (a) some cell s has g_0(s) > 0 and D_uv(s) > 0, or
+> (b) some m ∈ X and type τ have g_m(τ) > 0 and μ_m(τ) > 0.
+
+*Proof.* Put Σ := Σ_s D(s) g_0(s) + Σ_{m ∈ X} Σ_τ μ_m(τ) g_m(τ) and expand.
+- α: Σ_τ μ_m(τ) α_m(τ_x,τ_y) = Σ_s α_m(s) D(s) by F1; it cancels against the term −α_m(s) D(s) of the root. (F1 holds on all 36
+  cells; no support is involved.)
+- β, γ: Σ_s D(s)(β_x + γ_y) = λ(Σβ + Σγ) by F2. y: Σ_τ μ_m(τ) y_m(τ_z) = λ Σ_z y_m(z) by F2.
+- ζ: Σ_s ζ_s D(s) ≥ Σ_s ζ_s, because D(s) ≥ 1 where ζ_s > 0 (hypothesis, F3). z: z_m μ_m(a,b,c) ≥ z_m (F3, m exists).
+- ω: ωu_m (agr(u,w_m) − agr(u,v)) ≥ 0 and the same for v (hypothesis).
+
+So Σ ≥ λ c_λ + Z > 0, because λ ≥ 1, c_λ ≥ 0 and (Z > 0 or c_λ > 0). All D(s) and μ_m(τ) are ≥ 0, so one product
+D(s) g_0(s) or μ_m(τ) g_m(τ) is positive. ∎
+
+The rule is a counting statement about balanced words. It uses neither RF nor covering nor the rule of record (these enter
+through the hypotheses "the node exists" and "agr ≥ agr(u,v)", which become literals of the clause). Compared with DPROOF
+§2: the condition "g_0 ≤ 0 on S" is dropped and alternative (a) is added; ζ is allowed on every cell, at the price of the
+hypothesis D(s) > 0.
+
+**The clause of a cut** (variables of §3):
+
+    ⋁_{m ∈ X, g_m(τ) > 0} A_m(τ)  ∨  ⋁_{g_0(s) > 0} s(s)  ∨  ⋁_{ζ_s > 0} ¬s(s)  ∨  ⋁_{m ∈ X} ¬s(base cell of m)
+       ∨  ⋁_{ωu_m > 0} ¬Gu_m  ∨  ⋁_{ωv_m > 0} ¬Gv_m .
+
+It depends on the integers of the cut only. In particular it does not depend on the support for which the engine found the
+cut. This is the point of the whole design: **a cut found while working on one support is a valid clause for every
+support, because its guards are computed on all 36 cells from the multipliers.** A clause that contains both s(s) and
+¬s(s) is a tautology (harmless).
+
+*How the engine chooses the multipliers (irrelevant for soundness).* For the current support S and a Boolean model it solves
+a Farkas LP in which g_0 ≤ 0 is required on S and g_m ≤ 0 on the types allowed by the model. On the cells outside S the
+α_m(s) are free; the engine picks them so that as few cells as possible give a literal s(s) (`fix_absent`: if possible,
+all types over s with g_m > 0 are types already forbidden by P or R in the model, and g_0(s) ≤ 0). This only affects how
+large the learnt cubes are.
+
+**Images.** For a colour permutation π and sw ∈ {0,1} the image of a cut relabels all indices (cells (x,y) ↦ (πx,πy),
+transposed if sw = 1; labels (a,b,c) ↦ (πa,πb,πc), with a, b exchanged if sw = 1; β ↔ γ and ωu ↔ ωv if sw = 1). The image
+is again a list of integers of the same form. The verifier computes the image of the MULTIPLIERS and verifies it as an
+ordinary cut; no symmetry argument is used for cut clauses.
+
+## 3. The CNF F_univ
+
+Variables (the numbering is a convention of the certificate format; engine and verifier each implement it):
+
+| variable | number | meaning in a real configuration |
+|---|---|---|
+| s(a,b) | 1 + 6a + b | D_uv(a,b) > 0 |
+| P_m(x,z) | base_m + 6x + z | (x,z) ∈ supp D_{u,w_m} |
+| R_m(y,z) | base_m + 36 + 6y + z | (y,z) ∈ supp D_{v,w_m} |
+| Gu_m, Gv_m | base_m + 72, base_m + 73 | agr(u,w_m) ≥ agr(u,v), agr(v,w_m) ≥ agr(u,v) |
+| selu_m,k, selv_m,k | base_m + 74 + k, base_m + 94 + k | supp D_{u,w_m} (resp. v) lies in sc mask k (k = 0..19) |
+| A_m(x,y,z) | base_m + 114 + 36x + 6y + z | μ_m(x,y,z) > 0 |
+
+base_m = 37 + 330·(index of m in the lexicographic list of the 150 labels). 49,536 variables.
+
+Clauses, for every label m = (a,b,c) (313,650 in all):
+1. RF (720): ¬P_m(c1,c6) ∨ ¬s(c2,c3) ∨ ¬R_m(c4,c5) for every ordering (c1..c6) of the colours.
+2. Rule of record (2 × 361): Gu_m ∨ ⋁_k selu_m,k ∨ ¬s(a,b); selu_m,k → ¬P_m(x,z) for (x,z) outside mask k; the same for v, R.
+3. Presence (648): A_m(x,y,z) → P_m(x,z); A_m(x,y,z) → R_m(y,z); A_m(x,y,z) → s(x,y).
+4. Requirement (1): A_m(a,b,c) ∨ ¬s(a,b).
+5. Cut clauses (§2), any number.
+
+**Truth assignment of a real configuration.** Let Π be covering and RF, u, v ∈ Π, and suppose hypothesis (i) of §0. Choose
+w_m for every existing node (Lemma 1.1). Set s(a,b) = [D_uv(a,b) > 0]. For an existing node m set P, R, Gu, Gv, sel, A to
+the truth values in the table. For a node that does not exist set ALL its variables false.
+
+**Lemma 3.1.** This assignment satisfies every clause of 1–5.
+*Proof.* 1: for an existing node this is F5 (with s(c2,c3) = [(c2,c3) ∈ supp D_uv]); otherwise P_m(c1,c6) is false.
+2: if m exists, hypothesis (i) for the pair (u, w_m) gives Gu_m or a selector (if w_m = u the support is diagonal, hence sc);
+if not, ¬s(a,b) is true. A true selector means the support lies in the mask. 3: μ_m(τ) > 0 gives the two projections and,
+by F1, D_uv(x,y) > 0; for a non-existing node A is false. 4: F3, or ¬s(a,b) is true. 5: if some m ∈ X does not exist, the
+literal ¬s(base cell of m) is true. If some ζ_s > 0 has D(s) = 0, ¬s(s) is true. If a guard needed by ω is false, its
+negative literal is true. Otherwise the hypotheses of the cut rule hold and it gives a true literal s(s) with g_0(s) > 0 or a
+true A_m(τ) with g_m(τ) > 0. ∎
+
+**Theorem 3.2 (cube kill).** Let 𝒞 be a set of cut clauses, each derived from integers satisfying the side conditions of
+§2. If F_univ ∧ 𝒞 ∧ ⋀_{s ∈ pos} s(s) ∧ ⋀_{s ∈ neg} ¬s(s) is unsatisfiable, the statement of §0 holds for the cube (pos, neg).
+*Proof.* A family as in the statement gives, by Lemma 3.1, an assignment satisfying F_univ ∧ 𝒞, and (ii) says that it
+satisfies the cube literals. ∎
+
+**Why a cube kill is a statement about ALL supports in the cube.** The CNF of Theorem 3.2 contains no clause that depends
+on a particular support: F_univ is fixed, and each cut clause is recomputed by the verifier from its integers on all 36
+cells and all 216 types (§2). The support S on which the engine was working when it found a cut enters nowhere. The cube
+is the set of support literals in an UNSAT core; the certificate contains only these literals as assumptions, so the
+refutation is valid for every assignment of the remaining support variables.
+
+**Batches.** For cubes c_1..c_B the verifier writes F_univ ∧ 𝒞 ∧ (t_1 ∨ … ∨ t_B) ∧ ⋀_i ⋀_{ℓ ∈ c_i} (¬t_i ∨ ℓ) with new variables
+t_i. This is unsatisfiable iff every F_univ ∧ 𝒞 ∧ c_i is (if one were satisfiable, extend its model by t_i true, the other
+t false).
+
+## 4. From cubes to classes of supports
+
+**Symmetry of the statement (Proved, as in QPROOF §6b and REF_24).** Let π be a colour permutation. Renaming the colours
+of all words by π maps covering RF families to covering RF families, preserves balance, all agreements and sc (the 20
+masks are permuted), hence the rule of record, and maps supp D_uv to its image. Exchanging the names u and v transposes
+supp D_uv. So the set of supports that can occur as the support of a pair satisfying (i) in a covering RF family is
+invariant under the group Γ of order 1440. Consequently: **if one member of a Γ-class of supports matches a certified
+cube, no member of the class is the support of the pair of record.** The cover driver marks a class as covered when some
+member matches the cube, equivalently when the canonical member matches one of the (at most 1440) images of the cube. No
+image of a cube is ever given to the SAT solver; this bookkeeping is redone by `covercheck.c` (own code for the group
+images, driven by `final_count.py`, which keeps only cubes that lie in a certified batch).
+
+**Engine devices that play no role in soundness.** (i) The engine adds to every clause of label m a selector literal ¬a_m
+and assumes all a_m; the UNSAT core then names the labels used, and the cube is first shrunk in a small solver holding the
+clauses of these labels only, then in the full solver. Certificates never contain selectors: the verifier rebuilds
+F_univ and the cut clauses itself and refutes the final cubes. (ii) Images of cuts are added lazily (only images that are
+violated by a model); each image that entered the solver is listed in the certificate and re-derived from integers.
+(iii) The LP objective prefers cuts whose guards lie on cells already used in the current kill (`boost`).
+
+**Class (b) and the census (Proved + computed).** Class (b) = supports that contain the six diagonal cells, have total
+support and are not sc. Write E for the off-diagonal part, read as arcs a → b on the six colours.
+- With the full diagonal, S has total support iff every arc of E lies on a directed cycle (complete the cycle by fixed
+  points to a permutation inside S; conversely a permutation through (a,b) has a cycle through a → b), iff no arc joins
+  two different strong components.
+- S ⊇ diagonal is sc iff it lies in a block mask B×B ∪ Bᶜ×Bᶜ, iff no arc joins B and Bᶜ.
+- S is forcing iff it contains a permutation of cycle type (6) or (3,3), iff E has a Hamiltonian cycle or two disjoint
+  directed triangles.
+`census.c` scans all 2³⁰ arc sets, keeps the minimum of each Γ-orbit, and counts the orbits a second time by Burnside's
+lemma (fixed arc sets of each of the 1440 group elements). Both counts agree in every category (REPORT §1).
+The total support of the pair matrix of two balanced words always holds (D/λ is doubly stochastic; Birkhoff), so every
+non-sc pair with all six diagonal cells has a support in the list.
+
+## 5. What the verifier does (`cqverify.py`; pure Python, no numpy, no import from the engine)
+
+Input: base cuts (integers), a list of clause descriptors (k, π, sw), cubes, and optionally the clauses the engine used.
+1. For every descriptor it applies (π, sw) to the multipliers of base cut k and checks the image as an ordinary cut: signs
+   (ζ, z, ωu, ωv ≥ 0), c_λ ≥ 0, (Z > 0 or c_λ > 0); it recomputes g_0 on the 36 cells and g_m on the 216 types of every node
+   and writes the clause of §2 from these numbers. If the engine's clause is supplied it must be the same set of literals
+   (this catches an engine clause with a missing guard); the verifier's own clause is the one written to the CNF.
+2. It rebuilds F_univ from the definitions (§3, items 1–4).
+3. It writes the batch CNF, runs CaDiCaL with a DRAT proof and drat-trim, and records md5, header, the number of clauses
+   in the file, both verdicts.
+
+## 6. Standard for "Certified"
+
+A cube is **Certified** if it belongs to a batch for which: step 1 passed for every clause descriptor, the header equals
+the clause count of the file, CaDiCaL printed `s UNSATISFIABLE` and drat-trim printed `s VERIFIED`. Records:
+`results_cert.jsonl`. A class of supports is Certified-killed if a member matches a Certified cube (§4).
+
+## 7. What a FEASIBLE or UNKNOWN answer means
+
+FEASIBLE: for one Boolean model of F_univ ∧ 𝒞 ∧ [s = S] the joint LP (all existing nodes, D shared, D > 0 on S, every
+requirement positive, agreement inequality for every true guard) has a solution. It says that the depth-1 design (one word
+per coverage cell, rule of record on (u,w), (v,w) only, RF on triples (u,v,w) only) cannot refute S. It is a statement
+about a relaxation and it is not certified; where stated it is backed by explicit words (`realise_c.py`, checked by brute
+force). UNKNOWN: time cap, or no exact integer certificate was found for an infeasible LP (the engine never adds a clause
+without one).
+
+## 8. Known limits of this document
+
+- Depth 1 only: no word is chosen relative to another coverage word, there are no join nodes, and RF is used only on the
+  triples (u, v, w_m). The deeper designs of DPROOF §6.4 are run with the engine of lane L-QD on single supports.
+- The cover bookkeeping relies on the census list being complete (two counts agree; the non-forcing part equals lane
+  L-QH's list after canonicalisation).
+- Hypothesis (i) of §0 is used for the 300 pairs (u, w_m), (v, w_m) only.

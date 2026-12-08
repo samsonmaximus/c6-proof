@@ -1,0 +1,104 @@
+merged status over runs ['small', 'ab20', 'six2', 'fs', 'unk', 'opensample', 'epA_1', 'epB_1', 'epA_2', 'epB_2']
+shape forcing | classes | covered by cubes | FEASIBLE at depth 1 | UNKNOWN (cap) | not processed
+   6 0 |   85157 |   79232 |   216 |     5 |    5704
+   6 1 |  444498 |  434747 |    10 |     0 |    9741
+  51 0 |    2778 |    2697 |    81 |     0 |       0
+  42 0 |      61 |      42 |    19 |     0 |       0
+ 411 0 |      61 |      42 |    19 |     0 |       0
+ 222 0 |       1 |       0 |     0 |     1 |       0
+ all   |  532556 |  516760 |   345 |     6 |   15445
+
+run small : supports processed 175 {'FEASIBLE': 119, 'KILLED': 51, 'UNKNOWN': 5} engine CPU sec (sum over supports) 1250 process CPU None pool 2095 clauses 35183
+  cube literals (off-diagonal cells fixed, of 30): min 11 median 25 max 30
+  classes matched per cube: median 8 mean 471 max 2433;  newly covered per cube: mean 55.2
+  CPU sec per support: KILLED median 1.14 mean 8.02;  others mean 6.78
+
+run ab20 : supports processed 2887 {'KILLED': 2680, 'FEASIBLE': 199, 'UNKNOWN': 8} engine CPU sec (sum over supports) 4418 process CPU 8135.8 pool 10039 clauses 118186
+  cube literals (off-diagonal cells fixed, of 30): min 10 median 16 max 28
+  classes matched per cube: median 5122 mean 10012 max 71024;  newly covered per cube: mean 184.7
+  CPU sec per support: KILLED median 0.26 mean 1.07;  others mean 7.48
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       99 |    58 |    58 |  155864 |    0 |    0
+      299 |   200 |   200 |  258053 |    0 |    0
+      600 |   382 |   381 |  326735 |    1 |    0
+     1189 |   773 |   770 |  394437 |    3 |    0
+     1799 |  1126 |  1122 |  431308 |    4 |    0
+     2699 |  1518 |  1507 |  456380 |   11 |    0
+     3598 |  1846 |  1830 |  470261 |   15 |    1
+     5379 |  2326 |  2297 |  485954 |   27 |    2
+     7196 |  2768 |  2572 |  492325 |  190 |    6
+     8135 |  2887 |  2680 |  494864 |  199 |    8
+
+run six2 : supports processed 555 {'FEASIBLE': 170, 'KILLED': 384, 'UNKNOWN': 1} engine CPU sec (sum over supports) 704 process CPU 962.7 pool 3069 clauses 39621
+  cube literals (off-diagonal cells fixed, of 30): min 12 median 19 max 30
+  classes matched per cube: median 950 mean 5843 max 42749;  newly covered per cube: mean 65.9
+  CPU sec per support: KILLED median 0.21 mean 1.13;  others mean 1.58
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       99 |    71 |    38 |     940 |   33 |    0
+      299 |   279 |   118 |    3565 |  161 |    0
+      599 |   407 |   241 |   14696 |  165 |    1
+      962 |   555 |   384 |   25314 |  170 |    1
+
+run fs : supports processed 47 {'KILLED': 47} engine CPU sec (sum over supports) 128 process CPU 154.5 pool 1021 clauses 19736
+  cube literals (off-diagonal cells fixed, of 30): min 16 median 26 max 30
+  classes matched per cube: median 2 mean 172 max 512;  newly covered per cube: mean 6.3
+  CPU sec per support: KILLED median 0.62 mean 2.73;  others mean 0.00
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       99 |    24 |    24 |      87 |    0 |    0
+      154 |    47 |    47 |     298 |    0 |    0
+
+run unk : supports processed 9 {'FEASIBLE': 2, 'KILLED': 6, 'UNKNOWN': 1} engine CPU sec (sum over supports) 1034 process CPU 1038.8 pool 2274 clauses 23901
+  cube literals (off-diagonal cells fixed, of 30): min 23 median 29 max 30
+  classes matched per cube: median 63 mean 63 max 63;  newly covered per cube: mean 12.3
+  CPU sec per support: KILLED median 60.87 mean 79.68;  others mean 185.15
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       46 |     2 |     1 |      63 |    1 |    0
+       46 |     2 |     1 |      63 |    1 |    0
+      453 |     5 |     3 |      65 |    1 |    1
+     1038 |     9 |     6 |      74 |    2 |    1
+
+run opensample : supports processed 78 {'KILLED': 73, 'FEASIBLE': 5} engine CPU sec (sum over supports) 299 process CPU 368.0 pool 1818 clauses 23366
+  cube literals (off-diagonal cells fixed, of 30): min 12 median 19 max 27
+  classes matched per cube: median 2696 mean 4711 max 12606;  newly covered per cube: mean 2728.9
+  CPU sec per support: KILLED median 1.05 mean 2.42;  others mean 24.46
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       88 |    21 |    20 |   32332 |    1 |    0
+      300 |    55 |    50 |  180646 |    5 |    0
+      368 |    78 |    73 |  199213 |    5 |    0
+
+run epA_1 : supports processed 98 {'KILLED': 90, 'FEASIBLE': 8} engine CPU sec (sum over supports) 351 process CPU 400.1 pool 2063 clauses 24445
+  cube literals (off-diagonal cells fixed, of 30): min 13 median 20 max 29
+  classes matched per cube: median 104 mean 1071 max 3714;  newly covered per cube: mean 10.3
+  CPU sec per support: KILLED median 1.38 mean 3.06;  others mean 9.45
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       97 |    16 |    14 |     109 |    2 |    0
+      293 |    72 |    65 |     583 |    7 |    0
+      400 |    98 |    90 |     928 |    8 |    0
+
+run epB_1 : supports processed 82 {'KILLED': 78, 'FEASIBLE': 4} engine CPU sec (sum over supports) 366 process CPU 409.9 pool 2109 clauses 25957
+  cube literals (off-diagonal cells fixed, of 30): min 16 median 21 max 27
+  classes matched per cube: median 859 mean 1423 max 3466;  newly covered per cube: mean 6.2
+  CPU sec per support: KILLED median 1.71 mean 3.37;  others mean 25.74
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       72 |    16 |    15 |     100 |    1 |    0
+      295 |    72 |    69 |     433 |    3 |    0
+      409 |    82 |    78 |     484 |    4 |    0
+
+run epA_2 : supports processed 80 {'KILLED': 74, 'FEASIBLE': 6} engine CPU sec (sum over supports) 381 process CPU 422.7 pool 2239 clauses 24884
+  cube literals (off-diagonal cells fixed, of 30): min 16 median 21 max 27
+  classes matched per cube: median 829 mean 1274 max 3187;  newly covered per cube: mean 7.2
+  CPU sec per support: KILLED median 1.64 mean 4.05;  others mean 13.62
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       93 |    16 |    16 |      66 |    0 |    0
+      299 |    63 |    61 |     435 |    2 |    0
+      422 |    80 |    74 |     530 |    6 |    0
+
+run epB_2 : supports processed 72 {'KILLED': 70, 'FEASIBLE': 2} engine CPU sec (sum over supports) 377 process CPU 418.1 pool 1964 clauses 25703
+  cube literals (off-diagonal cells fixed, of 30): min 14 median 21 max 29
+  classes matched per cube: median 365 mean 381 max 762;  newly covered per cube: mean 6.2
+  CPU sec per support: KILLED median 2.48 mean 4.94;  others mean 15.65
+  series: process CPU sec | supports | cubes | classes covered (this run) | FEASIBLE | UNKNOWN
+       97 |    13 |    11 |      87 |    2 |    0
+      293 |    44 |    42 |     225 |    2 |    0
+      418 |    72 |    70 |     433 |    2 |    0
+

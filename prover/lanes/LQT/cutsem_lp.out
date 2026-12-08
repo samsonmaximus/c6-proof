@@ -1,0 +1,5 @@
+{"cert": "certs/S4c_sub_n35_50_i2_55.json", "cuts_tested": 300, "max_eps": 0.0, "invalid": 0, "with_mrow": 271, "ctrlA_tested": 271, "ctrlA_invalid_without_the_row": 191, "ctrlB_tested": 200, "ctrlB_invalid_with_a_literal_released": 78}
+{"cert": "certs/S4c_sub_n50_60_i3_22.json", "cuts_tested": 300, "max_eps": 0.0, "invalid": 0, "with_mrow": 269, "ctrlA_tested": 269, "ctrlA_invalid_without_the_row": 174, "ctrlB_tested": 200, "ctrlB_invalid_with_a_literal_released": 95}
+{"cert": "certs/S4c_one_n34_35_i1_11.json", "cuts_tested": 36, "max_eps": 0.0, "invalid": 0, "with_mrow": 12, "ctrlA_tested": 12, "ctrlA_invalid_without_the_row": 10, "ctrlB_tested": 34, "ctrlB_invalid_with_a_literal_released": 20}
+{"cert": "certs/S4c_one_n34_35_i2_55.json", "cuts_tested": 36, "max_eps": 0.0, "invalid": 0, "with_mrow": 14, "ctrlA_tested": 14, "ctrlA_invalid_without_the_row": 12, "ctrlB_tested": 34, "ctrlB_invalid_with_a_literal_released": 21}
+{"cert": "certs/S4c_one_n34_35_i3_22.json", "cuts_tested": 34, "max_eps": 0.0, "invalid": 0, "with_mrow": 6, "ctrlA_tested": 6, "ctrlA_invalid_without_the_row": 6, "ctrlB_tested": 30, "ctrlB_invalid_with_a_literal_released": 17}

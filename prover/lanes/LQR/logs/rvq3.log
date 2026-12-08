@@ -1,0 +1,125 @@
+b1055_act01_00c1.json p cnf 2262 32519 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b1055_act02_00c1.json p cnf 2262 32519 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b1055_act03_00c1.json p cnf 2262 32519 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b1055_act13_00c1.json p cnf 2262 32519 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b1055_act12_33c5g5.json p cnf 2277 21984 s UNSATISFIABLE s VERIFIED
+b2001_act01_44c1g1.json p cnf 1757 18714 s UNSATISFIABLE s VERIFIED
+b2001_act04_11c4g4.json p cnf 1749 18677 s UNSATISFIABLE s VERIFIED
+b2001_act12_44c1g1.json p cnf 2906 25912 s UNSATISFIABLE s VERIFIED
+b2001_act14_11c4g4.json p cnf 2542 23642 s UNSATISFIABLE s VERIFIED
+b1055_act23_44c2g5.json p cnf 3025 28200 s UNSATISFIABLE s VERIFIED
+b2001_act03_11c4g14.json p cnf 2826 33486 s UNSATISFIABLE s VERIFIED
+b2001_act03_11c2x.json p cnf 15074 141880 s UNSATISFIABLE s VERIFIED
+b2001_act03_11c2.json p cnf 5903 55705 s UNSATISFIABLE s VERIFIED
+b1055_act34_22c3g5.json p cnf 3150 30272 s UNSATISFIABLE s VERIFIED
+b100017_free_22c3x0123.json p cnf 1068 10807 s UNSATISFIABLE s VERIFIED
+b100000_act01_l2none_00c1.json p cnf 186 957 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100001_act01_l2none_00c1.json p cnf 180 968 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100001_act03_l2none_00c1.json p cnf 180 968 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100002_act01_l2none_00c1.json p cnf 186 981 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100002_act02_l2none_00c1.json p cnf 186 981 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100002_act03_l2none_00c1.json p cnf 186 981 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100002_act23_l2none_00c1.json p cnf 186 981 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100003_act01_l2none_00c1.json p cnf 192 994 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100003_act03_l2none_00c1.json p cnf 192 994 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100010_act01_l2none_00c1.json p cnf 186 957 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100010_act02_l2none_00c1.json p cnf 186 957 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100011_act01_l2none_00c1.json p cnf 186 981 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100012_act01_l2none_00c1.json p cnf 192 994 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100012_act02_l2none_00c1.json p cnf 192 994 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100012_act13_l2none_00c1.json p cnf 192 994 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100017_act01_l2none_00c1.json p cnf 186 1005 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100017_act02_l2none_00c1.json p cnf 186 1005 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100019_act01_l2none_00c1.json p cnf 192 1018 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100019_act02_l2none_00c1.json p cnf 192 1018 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100019_act03_l2none_00c1.json p cnf 192 1018 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100019_act13_l2none_00c1.json p cnf 192 1018 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100023_act01_l2none_00c1.json p cnf 198 1007 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b100053_act01_l2none_00c1.json p cnf 210 1057 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100061_act01_l2none_00c1.json p cnf 198 1007 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b102839_act01_l2none_00c1.json p cnf 210 1057 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b102867_act01_l2none_00c1.json p cnf 198 1007 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b102867_act03_l2none_00c1.json p cnf 198 1007 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105103_act01_l2none_00c1.json p cnf 192 1018 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105103_act02_l2none_00c1.json p cnf 192 1018 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105103_act05_l2none_00c1.json p cnf 192 1018 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105104_act01_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105104_act02_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105104_act04_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105104_act05_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105104_act14_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105104_act45_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105405_act01_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105405_act02_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b105405_act05_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108492_act01_l2none_00c1.json p cnf 198 1055 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b108492_act02_l2none_00c1.json p cnf 198 1055 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b108492_act04_l2none_00c1.json p cnf 198 1055 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108493_act01_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108493_act02_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108493_act04_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108493_act05_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108493_act12_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108493_act24_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108494_act01_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108494_act02_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b108494_act04_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b147638_act01_l2none_00c1.json p cnf 198 1007 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b147638_act02_l2none_00c1.json p cnf 198 1007 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147638_act04_l2none_00c1.json p cnf 198 1007 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147639_act01_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147639_act02_l2none_00c1.json p cnf 198 1031 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147640_act01_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147640_act02_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147640_act04_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147640_act12_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147640_act15_l2none_00c1.json p cnf 204 1044 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147645_act01_l2none_00c1.json p cnf 198 1055 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147645_act02_l2none_00c1.json p cnf 198 1055 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b147645_act04_l2none_00c1.json p cnf 198 1055 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b147647_act01_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147647_act02_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147647_act04_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147647_act05_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147647_act12_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147647_act15_l2none_00c1.json p cnf 204 1068 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147650_act01_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147650_act02_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b147650_act04_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b149934_act01_l2none_00c1.json p cnf 210 1057 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b149934_act02_l2none_00c1.json p cnf 210 1057 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b154549_act01_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b154549_act02_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b154549_act03_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b155976_act01_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b155976_act02_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b155976_act03_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b155977_act01_l2none_00c1.json p cnf 210 1081 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b155977_act02_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b155977_act03_l2none_00c1.json p cnf 210 1081 REGION EMPTY: a verified cut has an empty clause (hypotheses contradict balance and the support) not needed
+b155979_act01_l2none_00c1.json p cnf 216 1094 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b155979_act02_l2none_00c1.json p cnf 216 1094 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b155979_act03_l2none_00c1.json p cnf 216 1094 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b350988_act12_l2none_00c1.json p cnf 222 1107 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100001_act12_L1.json p cnf 9000 48455 s UNSATISFIABLE s VERIFIED
+b100002_act12_L1.json p cnf 10044 53025 s UNSATISFIABLE s VERIFIED
+b100003_act12_L1.json p cnf 11136 57707 s UNSATISFIABLE s VERIFIED
+b100010_act03_L1.json p cnf 10044 51950 s UNSATISFIABLE s VERIFIED
+b100011_act12_L1.json p cnf 10044 53030 s UNSATISFIABLE s VERIFIED
+b100012_act12_L1.json p cnf 11136 57704 s UNSATISFIABLE s VERIFIED
+b100019_act12_L1.json p cnf 11136 59080 s UNSATISFIABLE s VERIFIED
+b100023_act12_L1.json p cnf 12276 62492 s UNSATISFIABLE s VERIFIED
+b100053_act02_L1.json p cnf 14700 74032 s UNSATISFIABLE s VERIFIED
+b2004_act01_L1.json p cnf 12276 62434 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b2004_free_11le00_l2none_00c1.json p cnf 198 1007 INFEASIBLE BY ONE CUT: a verified cut has an empty clause not needed
+b100001_act13_44c5g45.json p cnf 2770 32696 s UNSATISFIABLE s VERIFIED
+b100011_act03_44c5g45.json p cnf 2892 33416 s UNSATISFIABLE s VERIFIED
+b100011_act13_44c5g45.json p cnf 2686 32101 s UNSATISFIABLE s VERIFIED
+b100012_act03_44c5g45.json p cnf 2931 33576 s UNSATISFIABLE s VERIFIED
+b100019_act23_44c5g45.json p cnf 2912 33725 s UNSATISFIABLE s VERIFIED
+b100023_act03_44c5g45.json p cnf 3345 36362 s UNSATISFIABLE s VERIFIED
+b100053_act23_44c5g45.json p cnf 3118 34951 s UNSATISFIABLE s VERIFIED
+b100002_act13_44c5g45.json p cnf 3499 37230 s UNSATISFIABLE s VERIFIED
+b100003_act13_44c5g45.json p cnf 3813 39045 s UNSATISFIABLE s VERIFIED
+b100012_act23_44c5g45.json p cnf 3563 37499 s UNSATISFIABLE s VERIFIED
+b100023_act13_44c5g45.json p cnf 3980 40234 s UNSATISFIABLE s VERIFIED
